@@ -1,0 +1,167 @@
+[
+  {
+    "iteration": 0,
+    "validation": [
+      {
+        "margin": 0.0,
+        "n": 48,
+        "hits": 0,
+        "success": 0.0,
+        "mean_iou": 0.021525133401155472
+      },
+      {
+        "margin": 0.1,
+        "n": 48,
+        "hits": 0,
+        "success": 0.0,
+        "mean_iou": 0.011166348122060299
+      },
+      {
+        "margin": 0.25,
+        "n": 48,
+        "hits": 1,
+        "success": 0.02083333395421505,
+        "mean_iou": 0.04256659746170044
+      },
+      {
+        "margin": 0.5,
+        "n": 48,
+        "hits": 13,
+        "success": 0.2708333432674408,
+        "mean_iou": 0.23815791308879852
+      }
+    ]
+  },
+  {
+    "iteration": 500,
+    "validation": [
+      {
+        "margin": 0.0,
+        "n": 48,
+        "hits": 12,
+        "success": 0.25,
+        "mean_iou": 0.28583166003227234
+      },
+      {
+        "margin": 0.1,
+        "n": 48,
+        "hits": 12,
+        "success": 0.25,
+        "mean_iou": 0.3362477421760559
+      },
+      {
+        "margin": 0.25,
+        "n": 48,
+        "hits": 12,
+        "success": 0.25,
+        "mean_iou": 0.3362477421760559
+      },
+      {
+        "margin": 0.5,
+        "n": 48,
+        "hits": 12,
+        "success": 0.25,
+        "mean_iou": 0.3362477421760559
+      }
+    ]
+  },
+  {
+    "iteration": 1000,
+    "validation": [
+      {
+        "margin": 0.0,
+        "n": 48,
+        "hits": 12,
+        "success": 0.25,
+        "mean_iou": 0.2724595367908478
+      },
+      {
+        "margin": 0.1,
+        "n": 48,
+        "hits": 12,
+        "success": 0.25,
+        "mean_iou": 0.33690786361694336
+      },
+      {
+        "margin": 0.25,
+        "n": 48,
+        "hits": 12,
+        "success": 0.25,
+        "mean_iou": 0.3362477421760559
+      },
+      {
+        "margin": 0.5,
+        "n": 48,
+        "hits": 12,
+        "success": 0.25,
+        "mean_iou": 0.3362477421760559
+      }
+    ]
+  },
+  {
+    "iteration": 1500,
+    "validation": [
+      {
+        "margin": 0.0,
+        "n": 48,
+        "hits": 5,
+        "success": 0.1041666716337204,
+        "mean_iou": 0.11069272458553314
+      },
+      {
+        "margin": 0.1,
+        "n": 48,
+        "hits": 6,
+        "success": 0.125,
+        "mean_iou": 0.25640952587127686
+      },
+      {
+        "margin": 0.25,
+        "n": 48,
+        "hits": 12,
+        "success": 0.25,
+        "mean_iou": 0.33690786361694336
+      },
+      {
+        "margin": 0.5,
+        "n": 48,
+        "hits": 12,
+        "success": 0.25,
+        "mean_iou": 0.3362477421760559
+      }
+    ]
+  },
+  {
+    "iteration": 2000,
+    "validation": [
+      {
+        "margin": 0.0,
+        "n": 48,
+        "hits": 1,
+        "success": 0.02083333395421505,
+        "mean_iou": 0.11525308340787888
+      },
+      {
+        "margin": 0.1,
+        "n": 48,
+        "hits": 9,
+        "success": 0.1875,
+        "mean_iou": 0.25097325444221497
+      },
+      {
+        "margin": 0.25,
+        "n": 48,
+        "hits": 12,
+        "success": 0.25,
+        "mean_iou": 0.3335026204586029
+      },
+      {
+        "margin": 0.5,
+        "n": 48,
+        "hits": 12,
+        "success": 0.25,
+        "mean_iou": 0.3362477421760559
+      }
+    ]
+  }
+]

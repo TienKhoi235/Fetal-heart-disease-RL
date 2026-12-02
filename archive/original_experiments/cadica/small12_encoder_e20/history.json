@@ -1,0 +1,112 @@
+[
+  {
+    "epoch": 1,
+    "loss": 0.2502301876482211,
+    "validation": {
+      "sensitivity": 0.6816326530612244,
+      "specificity": 0.0,
+      "balanced_accuracy": 0.3408163265306122,
+      "auc": 0.2749099639855943
+    },
+    "learning_rate": 0.0001
+  },
+  {
+    "epoch": 2,
+    "loss": 0.034096875479199776,
+    "validation": {
+      "sensitivity": 0.6244897959183674,
+      "specificity": 0.0,
+      "balanced_accuracy": 0.3122448979591837,
+      "auc": 0.10460184073629451
+    },
+    "learning_rate": 9.939057285945933e-05
+  },
+  {
+    "epoch": 3,
+    "loss": 0.018627225611309865,
+    "validation": {
+      "sensitivity": 0.7877551020408163,
+      "specificity": 0.0,
+      "balanced_accuracy": 0.39387755102040817,
+      "auc": 0.3101240496198479
+    },
+    "learning_rate": 9.757729755661012e-05
+  },
+  {
+    "epoch": 4,
+    "loss": 0.008567774028051645,
+    "validation": {
+      "sensitivity": 0.7959183673469388,
+      "specificity": 0.0,
+      "balanced_accuracy": 0.3979591836734694,
+      "auc": 0.19183673469387758
+    },
+    "learning_rate": 9.460482294732422e-05
+  },
+  {
+    "epoch": 5,
+    "loss": 0.011903339207684008,
+    "validation": {
+      "sensitivity": 0.8448979591836735,
+      "specificity": 0.0,
+      "balanced_accuracy": 0.42244897959183675,
+      "auc": 0.21304521808723487
+    },
+    "learning_rate": 9.054634122155992e-05
+  },
+  {
+    "epoch": 6,
+    "loss": 0.005457414803554696,
+    "validation": {
+      "sensitivity": 0.673469387755102,
+      "specificity": 0.0,
+      "balanced_accuracy": 0.336734693877551,
+      "auc": 0.19183673469387758
+    },
+    "learning_rate": 8.550178566873411e-05
+  },
+  {
+    "epoch": 7,
+    "loss": 0.004299044980526608,
+    "validation": {
+      "sensitivity": 0.7387755102040816,
+      "specificity": 0.0196078431372549,
+      "balanced_accuracy": 0.3791916766706683,
+      "auc": 0.3134853941576631
+    },
+    "learning_rate": 7.959536998847744e-05
+  },
+  {
+    "epoch": 8,
+    "loss": 0.0046469460890205625,
+    "validation": {
+      "sensitivity": 0.6571428571428571,
+      "specificity": 0.0,
+      "balanced_accuracy": 0.32857142857142857,
+      "auc": 0.23401360544217686
+    },
+    "learning_rate": 7.297252973710758e-05
+  },
+  {
+    "epoch": 9,
+    "loss": 0.0028289364977114786,
+    "validation": {
+      "sensitivity": 0.6571428571428571,
+      "specificity": 0.0,
+      "balanced_accuracy": 0.32857142857142857,
+      "auc": 0.20064025610244096
+    },
+    "learning_rate": 6.579634122155991e-05
+  },
+  {
+    "epoch": 10,
+    "loss": 0.0034706080908730847,
+    "validation": {
+      "sensitivity": 0.6979591836734694,
+      "specificity": 0.0,
+      "balanced_accuracy": 0.3489795918367347,
+      "auc": 0.20984393757503
+    },
+    "learning_rate": 5.824350601949144e-05
+  }
+]

@@ -1,0 +1,4545 @@
+{
+  "metadata_sha256": "480373e840c48d7cad45aede92bdc8fa5a7c0064e6b22470d38af9f2032642f5",
+  "seed": 0,
+  "cap_per_video": 12,
+  "items": [
+    {
+      "filename": "64440803f87b4843_18235.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Angiectasia\\64440803f87b4843_18235.jpg",
+      "video": "64440803f87b4843",
+      "frame": 18235,
+      "classes": [
+        "Angiectasia"
+      ],
+      "boxes": [
+        [
+          203.0,
+          301.0,
+          260.0,
+          336
+        ]
+      ],
+      "split": "test"
+    },
+    {
+      "filename": "64440803f87b4843_28145.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erythema\\64440803f87b4843_28145.jpg",
+      "video": "64440803f87b4843",
+      "frame": 28145,
+      "classes": [
+        "Erythema"
+      ],
+      "boxes": [
+        [
+          249.0,
+          128.0,
+          293.0,
+          176.0
+        ]
+      ],
+      "split": "test"
+    },
+    {
+      "filename": "64440803f87b4843_13729.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Lymphangiectasia\\64440803f87b4843_13729.jpg",
+      "video": "64440803f87b4843",
+      "frame": 13729,
+      "classes": [
+        "Lymphangiectasia"
+      ],
+      "boxes": [
+        [
+          127.0,
+          313.0,
+          197.0,
+          336
+        ]
+      ],
+      "split": "test"
+    },
+    {
+      "filename": "64440803f87b4843_18481.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Angiectasia\\64440803f87b4843_18481.jpg",
+      "video": "64440803f87b4843",
+      "frame": 18481,
+      "classes": [
+        "Angiectasia"
+      ],
+      "boxes": [
+        [
+          273.0,
+          253.0,
+          321.0,
+          299.0
+        ]
+      ],
+      "split": "test"
+    },
+    {
+      "filename": "64440803f87b4843_28147.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erythema\\64440803f87b4843_28147.jpg",
+      "video": "64440803f87b4843",
+      "frame": 28147,
+      "classes": [
+        "Erythema"
+      ],
+      "boxes": [
+        [
+          215.0,
+          141.0,
+          280.0,
+          193.0
+        ]
+      ],
+      "split": "test"
+    },
+    {
+      "filename": "64440803f87b4843_13743.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Lymphangiectasia\\64440803f87b4843_13743.jpg",
+      "video": "64440803f87b4843",
+      "frame": 13743,
+      "classes": [
+        "Lymphangiectasia"
+      ],
+      "boxes": [
+        [
+          210.0,
+          220.0,
+          299.0,
+          306.0
+        ]
+      ],
+      "split": "test"
+    },
+    {
+      "filename": "64440803f87b4843_18547.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Angiectasia\\64440803f87b4843_18547.jpg",
+      "video": "64440803f87b4843",
+      "frame": 18547,
+      "classes": [
+        "Angiectasia"
+      ],
+      "boxes": [
+        [
+          201.0,
+          185.0,
+          261.0,
+          238.0
+        ]
+      ],
+      "split": "test"
+    },
+    {
+      "filename": "64440803f87b4843_28150.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erythema\\64440803f87b4843_28150.jpg",
+      "video": "64440803f87b4843",
+      "frame": 28150,
+      "classes": [
+        "Erythema"
+      ],
+      "boxes": [
+        [
+          212.0,
+          132.0,
+          257.0,
+          180.0
+        ]
+      ],
+      "split": "test"
+    },
+    {
+      "filename": "64440803f87b4843_13756.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Lymphangiectasia\\64440803f87b4843_13756.jpg",
+      "video": "64440803f87b4843",
+      "frame": 13756,
+      "classes": [
+        "Lymphangiectasia"
+      ],
+      "boxes": [
+        [
+          165.0,
+          227.0,
+          263.0,
+          316.0
+        ]
+      ],
+      "split": "test"
+    },
+    {
+      "filename": "64440803f87b4843_18607.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Angiectasia\\64440803f87b4843_18607.jpg",
+      "video": "64440803f87b4843",
+      "frame": 18607,
+      "classes": [
+        "Angiectasia"
+      ],
+      "boxes": [
+        [
+          206.0,
+          153.0,
+          261.0,
+          217.0
+        ]
+      ],
+      "split": "test"
+    },
+    {
+      "filename": "64440803f87b4843_28152.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erythema\\64440803f87b4843_28152.jpg",
+      "video": "64440803f87b4843",
+      "frame": 28152,
+      "classes": [
+        "Erythema"
+      ],
+      "boxes": [
+        [
+          208.0,
+          165.0,
+          267.0,
+          217.0
+        ]
+      ],
+      "split": "test"
+    },
+    {
+      "filename": "64440803f87b4843_17826.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Lymphangiectasia\\64440803f87b4843_17826.jpg",
+      "video": "64440803f87b4843",
+      "frame": 17826,
+      "classes": [
+        "Lymphangiectasia"
+      ],
+      "boxes": [
+        [
+          274.0,
+          222.0,
+          334.0,
+          327.0
+        ]
+      ],
+      "split": "test"
+    },
+    {
+      "filename": "ad91cf7ca91440aa_872.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Angiectasia\\ad91cf7ca91440aa_872.jpg",
+      "video": "ad91cf7ca91440aa",
+      "frame": 872,
+      "classes": [
+        "Angiectasia"
+      ],
+      "boxes": [
+        [
+          59.0,
+          29.0,
+          131.0,
+          83.0
+        ]
+      ],
+      "split": "test"
+    },
+    {
+      "filename": "ad91cf7ca91440aa_873.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Angiectasia\\ad91cf7ca91440aa_873.jpg",
+      "video": "ad91cf7ca91440aa",
+      "frame": 873,
+      "classes": [
+        "Angiectasia"
+      ],
+      "boxes": [
+        [
+          143.0,
+          75.0,
+          215.0,
+          133.0
+        ]
+      ],
+      "split": "test"
+    },
+    {
+      "filename": "ad91cf7ca91440aa_4753.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Angiectasia\\ad91cf7ca91440aa_4753.jpg",
+      "video": "ad91cf7ca91440aa",
+      "frame": 4753,
+      "classes": [
+        "Angiectasia"
+      ],
+      "boxes": [
+        [
+          109.0,
+          124.0,
+          165.0,
+          182.0
+        ]
+      ],
+      "split": "test"
+    },
+    {
+      "filename": "ad91cf7ca91440aa_4754.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Angiectasia\\ad91cf7ca91440aa_4754.jpg",
+      "video": "ad91cf7ca91440aa",
+      "frame": 4754,
+      "classes": [
+        "Angiectasia"
+      ],
+      "boxes": [
+        [
+          116.0,
+          122.0,
+          170.0,
+          177.0
+        ]
+      ],
+      "split": "test"
+    },
+    {
+      "filename": "ad91cf7ca91440aa_5955.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Angiectasia\\ad91cf7ca91440aa_5955.jpg",
+      "video": "ad91cf7ca91440aa",
+      "frame": 5955,
+      "classes": [
+        "Angiectasia"
+      ],
+      "boxes": [
+        [
+          21.0,
+          37.0,
+          64.0,
+          68.0
+        ]
+      ],
+      "split": "test"
+    },
+    {
+      "filename": "ad91cf7ca91440aa_5956.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Angiectasia\\ad91cf7ca91440aa_5956.jpg",
+      "video": "ad91cf7ca91440aa",
+      "frame": 5956,
+      "classes": [
+        "Angiectasia"
+      ],
+      "boxes": [
+        [
+          31.0,
+          15.0,
+          87.0,
+          51.0
+        ]
+      ],
+      "split": "test"
+    },
+    {
+      "filename": "ad91cf7ca91440aa_5957.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Angiectasia\\ad91cf7ca91440aa_5957.jpg",
+      "video": "ad91cf7ca91440aa",
+      "frame": 5957,
+      "classes": [
+        "Angiectasia"
+      ],
+      "boxes": [
+        [
+          52.0,
+          1.0,
+          117.0,
+          31.0
+        ]
+      ],
+      "split": "test"
+    },
+    {
+      "filename": "ad91cf7ca91440aa_5958.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Angiectasia\\ad91cf7ca91440aa_5958.jpg",
+      "video": "ad91cf7ca91440aa",
+      "frame": 5958,
+      "classes": [
+        "Angiectasia"
+      ],
+      "boxes": [
+        [
+          64.0,
+          0,
+          131.0,
+          28.0
+        ]
+      ],
+      "split": "test"
+    },
+    {
+      "filename": "ad91cf7ca91440aa_5959.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Angiectasia\\ad91cf7ca91440aa_5959.jpg",
+      "video": "ad91cf7ca91440aa",
+      "frame": 5959,
+      "classes": [
+        "Angiectasia"
+      ],
+      "boxes": [
+        [
+          70.0,
+          0,
+          143.0,
+          19.0
+        ]
+      ],
+      "split": "test"
+    },
+    {
+      "filename": "ad91cf7ca91440aa_5960.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Angiectasia\\ad91cf7ca91440aa_5960.jpg",
+      "video": "ad91cf7ca91440aa",
+      "frame": 5960,
+      "classes": [
+        "Angiectasia"
+      ],
+      "boxes": [
+        [
+          66.0,
+          0,
+          128.0,
+          25.0
+        ]
+      ],
+      "split": "test"
+    },
+    {
+      "filename": "ad91cf7ca91440aa_5961.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Angiectasia\\ad91cf7ca91440aa_5961.jpg",
+      "video": "ad91cf7ca91440aa",
+      "frame": 5961,
+      "classes": [
+        "Angiectasia"
+      ],
+      "boxes": [
+        [
+          43.0,
+          0,
+          100.0,
+          30.0
+        ]
+      ],
+      "split": "test"
+    },
+    {
+      "filename": "fb86bc87d3874cd7_356.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\fb86bc87d3874cd7_356.jpg",
+      "video": "fb86bc87d3874cd7",
+      "frame": 356,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          101.0,
+          63.0,
+          159.0,
+          118.0
+        ]
+      ],
+      "split": "test"
+    },
+    {
+      "filename": "fb86bc87d3874cd7_360.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\fb86bc87d3874cd7_360.jpg",
+      "video": "fb86bc87d3874cd7",
+      "frame": 360,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          59.0,
+          43.0,
+          119.0,
+          105.0
+        ]
+      ],
+      "split": "test"
+    },
+    {
+      "filename": "fb86bc87d3874cd7_363.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\fb86bc87d3874cd7_363.jpg",
+      "video": "fb86bc87d3874cd7",
+      "frame": 363,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          19.0,
+          35.0,
+          78.0,
+          102.0
+        ]
+      ],
+      "split": "test"
+    },
+    {
+      "filename": "fb86bc87d3874cd7_453.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\fb86bc87d3874cd7_453.jpg",
+      "video": "fb86bc87d3874cd7",
+      "frame": 453,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          103.0,
+          23.0,
+          155.0,
+          70.0
+        ]
+      ],
+      "split": "test"
+    },
+    {
+      "filename": "fb86bc87d3874cd7_675.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\fb86bc87d3874cd7_675.jpg",
+      "video": "fb86bc87d3874cd7",
+      "frame": 675,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          46.0,
+          116.0,
+          115.0,
+          187.0
+        ]
+      ],
+      "split": "test"
+    },
+    {
+      "filename": "fb86bc87d3874cd7_682.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\fb86bc87d3874cd7_682.jpg",
+      "video": "fb86bc87d3874cd7",
+      "frame": 682,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          7.0,
+          144.0,
+          66.0,
+          217.0
+        ]
+      ],
+      "split": "test"
+    },
+    {
+      "filename": "fb86bc87d3874cd7_686.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\fb86bc87d3874cd7_686.jpg",
+      "video": "fb86bc87d3874cd7",
+      "frame": 686,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          1.0,
+          67.0,
+          48.0,
+          128.0
+        ]
+      ],
+      "split": "test"
+    },
+    {
+      "filename": "fb86bc87d3874cd7_689.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\fb86bc87d3874cd7_689.jpg",
+      "video": "fb86bc87d3874cd7",
+      "frame": 689,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          1.0,
+          30.0,
+          50.0,
+          92.0
+        ]
+      ],
+      "split": "test"
+    },
+    {
+      "filename": "fb86bc87d3874cd7_726.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\fb86bc87d3874cd7_726.jpg",
+      "video": "fb86bc87d3874cd7",
+      "frame": 726,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          155.0,
+          180.0,
+          201.0,
+          235.0
+        ]
+      ],
+      "split": "test"
+    },
+    {
+      "filename": "fb86bc87d3874cd7_728.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\fb86bc87d3874cd7_728.jpg",
+      "video": "fb86bc87d3874cd7",
+      "frame": 728,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          100.0,
+          142.0,
+          173.0,
+          219.0
+        ]
+      ],
+      "split": "test"
+    },
+    {
+      "filename": "fb86bc87d3874cd7_731.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\fb86bc87d3874cd7_731.jpg",
+      "video": "fb86bc87d3874cd7",
+      "frame": 731,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          22.0,
+          48.0,
+          110.0,
+          134.0
+        ]
+      ],
+      "split": "test"
+    },
+    {
+      "filename": "fb86bc87d3874cd7_3660.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\fb86bc87d3874cd7_3660.jpg",
+      "video": "fb86bc87d3874cd7",
+      "frame": 3660,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          0,
+          85.0,
+          68.0,
+          156.0
+        ]
+      ],
+      "split": "test"
+    },
+    {
+      "filename": "0531325b64674948_232.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\0531325b64674948_232.jpg",
+      "video": "0531325b64674948",
+      "frame": 232,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          165.0,
+          75.0,
+          287.0,
+          130.0
+        ]
+      ],
+      "split": "test"
+    },
+    {
+      "filename": "0531325b64674948_233.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\0531325b64674948_233.jpg",
+      "video": "0531325b64674948",
+      "frame": 233,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          152.0,
+          96.0,
+          292.0,
+          150.0
+        ]
+      ],
+      "split": "test"
+    },
+    {
+      "filename": "0531325b64674948_235.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\0531325b64674948_235.jpg",
+      "video": "0531325b64674948",
+      "frame": 235,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          161.0,
+          90.0,
+          292.0,
+          161.0
+        ]
+      ],
+      "split": "test"
+    },
+    {
+      "filename": "0531325b64674948_236.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\0531325b64674948_236.jpg",
+      "video": "0531325b64674948",
+      "frame": 236,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          171.0,
+          86.0,
+          301.0,
+          152.0
+        ]
+      ],
+      "split": "test"
+    },
+    {
+      "filename": "0531325b64674948_237.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\0531325b64674948_237.jpg",
+      "video": "0531325b64674948",
+      "frame": 237,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          178.0,
+          88.0,
+          301.0,
+          148.0
+        ]
+      ],
+      "split": "test"
+    },
+    {
+      "filename": "0531325b64674948_239.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\0531325b64674948_239.jpg",
+      "video": "0531325b64674948",
+      "frame": 239,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          189.0,
+          73.0,
+          322.0,
+          141.0
+        ]
+      ],
+      "split": "test"
+    },
+    {
+      "filename": "0531325b64674948_240.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\0531325b64674948_240.jpg",
+      "video": "0531325b64674948",
+      "frame": 240,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          191.0,
+          50.0,
+          314.0,
+          122.0
+        ]
+      ],
+      "split": "test"
+    },
+    {
+      "filename": "0531325b64674948_242.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\0531325b64674948_242.jpg",
+      "video": "0531325b64674948",
+      "frame": 242,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          200.0,
+          38.0,
+          313.0,
+          94.0
+        ]
+      ],
+      "split": "test"
+    },
+    {
+      "filename": "0531325b64674948_243.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\0531325b64674948_243.jpg",
+      "video": "0531325b64674948",
+      "frame": 243,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          207.0,
+          18.0,
+          303.0,
+          63.0
+        ]
+      ],
+      "split": "test"
+    },
+    {
+      "filename": "0531325b64674948_244.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\0531325b64674948_244.jpg",
+      "video": "0531325b64674948",
+      "frame": 244,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          188.0,
+          1.0,
+          283.0,
+          42.0
+        ]
+      ],
+      "split": "test"
+    },
+    {
+      "filename": "0531325b64674948_246.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\0531325b64674948_246.jpg",
+      "video": "0531325b64674948",
+      "frame": 246,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          167.0,
+          0,
+          271.0,
+          25.0
+        ]
+      ],
+      "split": "test"
+    },
+    {
+      "filename": "0531325b64674948_248.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\0531325b64674948_248.jpg",
+      "video": "0531325b64674948",
+      "frame": 248,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          158.0,
+          0,
+          271.0,
+          28.0
+        ]
+      ],
+      "split": "test"
+    },
+    {
+      "filename": "8885668afb844852_8090.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Foreign body\\8885668afb844852_8090.jpg",
+      "video": "8885668afb844852",
+      "frame": 8090,
+      "classes": [
+        "Foreign Body"
+      ],
+      "boxes": [
+        [
+          121.0,
+          59.0,
+          334.0,
+          310.0
+        ]
+      ],
+      "split": "test"
+    },
+    {
+      "filename": "8885668afb844852_8106.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Foreign body\\8885668afb844852_8106.jpg",
+      "video": "8885668afb844852",
+      "frame": 8106,
+      "classes": [
+        "Foreign Body"
+      ],
+      "boxes": [
+        [
+          108.0,
+          111.0,
+          266.0,
+          206.0
+        ]
+      ],
+      "split": "test"
+    },
+    {
+      "filename": "8885668afb844852_8123.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Foreign body\\8885668afb844852_8123.jpg",
+      "video": "8885668afb844852",
+      "frame": 8123,
+      "classes": [
+        "Foreign Body"
+      ],
+      "boxes": [
+        [
+          1.0,
+          7.0,
+          336,
+          316.0
+        ]
+      ],
+      "split": "test"
+    },
+    {
+      "filename": "8885668afb844852_8140.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Foreign body\\8885668afb844852_8140.jpg",
+      "video": "8885668afb844852",
+      "frame": 8140,
+      "classes": [
+        "Foreign Body"
+      ],
+      "boxes": [
+        [
+          148.0,
+          64.0,
+          329.0,
+          328.0
+        ]
+      ],
+      "split": "test"
+    },
+    {
+      "filename": "8885668afb844852_8156.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Foreign body\\8885668afb844852_8156.jpg",
+      "video": "8885668afb844852",
+      "frame": 8156,
+      "classes": [
+        "Foreign Body"
+      ],
+      "boxes": [
+        [
+          180.0,
+          113.0,
+          336,
+          332.0
+        ]
+      ],
+      "split": "test"
+    },
+    {
+      "filename": "8885668afb844852_8180.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Foreign body\\8885668afb844852_8180.jpg",
+      "video": "8885668afb844852",
+      "frame": 8180,
+      "classes": [
+        "Foreign Body"
+      ],
+      "boxes": [
+        [
+          3.0,
+          78.0,
+          263.0,
+          332.0
+        ]
+      ],
+      "split": "test"
+    },
+    {
+      "filename": "8885668afb844852_8210.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Foreign body\\8885668afb844852_8210.jpg",
+      "video": "8885668afb844852",
+      "frame": 8210,
+      "classes": [
+        "Foreign Body"
+      ],
+      "boxes": [
+        [
+          16.0,
+          63.0,
+          333.0,
+          328.0
+        ]
+      ],
+      "split": "test"
+    },
+    {
+      "filename": "8885668afb844852_15789.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Foreign body\\8885668afb844852_15789.jpg",
+      "video": "8885668afb844852",
+      "frame": 15789,
+      "classes": [
+        "Foreign Body"
+      ],
+      "boxes": [
+        [
+          117.0,
+          52.0,
+          295.0,
+          266.0
+        ]
+      ],
+      "split": "test"
+    },
+    {
+      "filename": "8885668afb844852_15854.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Foreign body\\8885668afb844852_15854.jpg",
+      "video": "8885668afb844852",
+      "frame": 15854,
+      "classes": [
+        "Foreign Body"
+      ],
+      "boxes": [
+        [
+          118.0,
+          124.0,
+          252.0,
+          275.0
+        ]
+      ],
+      "split": "test"
+    },
+    {
+      "filename": "8885668afb844852_15870.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Foreign body\\8885668afb844852_15870.jpg",
+      "video": "8885668afb844852",
+      "frame": 15870,
+      "classes": [
+        "Foreign Body"
+      ],
+      "boxes": [
+        [
+          124.0,
+          118.0,
+          292.0,
+          311.0
+        ]
+      ],
+      "split": "test"
+    },
+    {
+      "filename": "8885668afb844852_15887.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Foreign body\\8885668afb844852_15887.jpg",
+      "video": "8885668afb844852",
+      "frame": 15887,
+      "classes": [
+        "Foreign Body"
+      ],
+      "boxes": [
+        [
+          77.0,
+          108.0,
+          262.0,
+          297.0
+        ]
+      ],
+      "split": "test"
+    },
+    {
+      "filename": "8885668afb844852_15903.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Foreign body\\8885668afb844852_15903.jpg",
+      "video": "8885668afb844852",
+      "frame": 15903,
+      "classes": [
+        "Foreign Body"
+      ],
+      "boxes": [
+        [
+          32.0,
+          137.0,
+          280.0,
+          297.0
+        ]
+      ],
+      "split": "test"
+    },
+    {
+      "filename": "7ad22d50ebaf4596_10419.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Lymphangiectasia\\7ad22d50ebaf4596_10419.jpg",
+      "video": "7ad22d50ebaf4596",
+      "frame": 10419,
+      "classes": [
+        "Lymphangiectasia"
+      ],
+      "boxes": [
+        [
+          0,
+          213.0,
+          74.0,
+          315.0
+        ]
+      ],
+      "split": "val"
+    },
+    {
+      "filename": "7ad22d50ebaf4596_10459.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Lymphangiectasia\\7ad22d50ebaf4596_10459.jpg",
+      "video": "7ad22d50ebaf4596",
+      "frame": 10459,
+      "classes": [
+        "Lymphangiectasia"
+      ],
+      "boxes": [
+        [
+          0,
+          218.0,
+          46.0,
+          287.0
+        ]
+      ],
+      "split": "val"
+    },
+    {
+      "filename": "7ad22d50ebaf4596_10573.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Lymphangiectasia\\7ad22d50ebaf4596_10573.jpg",
+      "video": "7ad22d50ebaf4596",
+      "frame": 10573,
+      "classes": [
+        "Lymphangiectasia"
+      ],
+      "boxes": [
+        [
+          62.0,
+          261.0,
+          128.0,
+          336
+        ]
+      ],
+      "split": "val"
+    },
+    {
+      "filename": "7ad22d50ebaf4596_27219.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Lymphangiectasia\\7ad22d50ebaf4596_27219.jpg",
+      "video": "7ad22d50ebaf4596",
+      "frame": 27219,
+      "classes": [
+        "Lymphangiectasia"
+      ],
+      "boxes": [
+        [
+          1.0,
+          151.0,
+          94.0,
+          262.0
+        ]
+      ],
+      "split": "val"
+    },
+    {
+      "filename": "7ad22d50ebaf4596_27287.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Lymphangiectasia\\7ad22d50ebaf4596_27287.jpg",
+      "video": "7ad22d50ebaf4596",
+      "frame": 27287,
+      "classes": [
+        "Lymphangiectasia"
+      ],
+      "boxes": [
+        [
+          10.0,
+          138.0,
+          118.0,
+          239.0
+        ]
+      ],
+      "split": "val"
+    },
+    {
+      "filename": "7ad22d50ebaf4596_27489.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Lymphangiectasia\\7ad22d50ebaf4596_27489.jpg",
+      "video": "7ad22d50ebaf4596",
+      "frame": 27489,
+      "classes": [
+        "Lymphangiectasia"
+      ],
+      "boxes": [
+        [
+          1.0,
+          119.0,
+          110.0,
+          256.0
+        ]
+      ],
+      "split": "val"
+    },
+    {
+      "filename": "7ad22d50ebaf4596_27594.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Lymphangiectasia\\7ad22d50ebaf4596_27594.jpg",
+      "video": "7ad22d50ebaf4596",
+      "frame": 27594,
+      "classes": [
+        "Lymphangiectasia"
+      ],
+      "boxes": [
+        [
+          96.0,
+          66.0,
+          190.0,
+          176.0
+        ]
+      ],
+      "split": "val"
+    },
+    {
+      "filename": "7ad22d50ebaf4596_29110.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Lymphangiectasia\\7ad22d50ebaf4596_29110.jpg",
+      "video": "7ad22d50ebaf4596",
+      "frame": 29110,
+      "classes": [
+        "Lymphangiectasia"
+      ],
+      "boxes": [
+        [
+          48.0,
+          308.0,
+          120.0,
+          335.0
+        ]
+      ],
+      "split": "val"
+    },
+    {
+      "filename": "7ad22d50ebaf4596_29253.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Lymphangiectasia\\7ad22d50ebaf4596_29253.jpg",
+      "video": "7ad22d50ebaf4596",
+      "frame": 29253,
+      "classes": [
+        "Lymphangiectasia"
+      ],
+      "boxes": [
+        [
+          89.0,
+          7.0,
+          186.0,
+          106.0
+        ]
+      ],
+      "split": "val"
+    },
+    {
+      "filename": "7ad22d50ebaf4596_31175.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Lymphangiectasia\\7ad22d50ebaf4596_31175.jpg",
+      "video": "7ad22d50ebaf4596",
+      "frame": 31175,
+      "classes": [
+        "Lymphangiectasia"
+      ],
+      "boxes": [
+        [
+          161.0,
+          114.0,
+          246.0,
+          192.0
+        ]
+      ],
+      "split": "val"
+    },
+    {
+      "filename": "7ad22d50ebaf4596_31209.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Lymphangiectasia\\7ad22d50ebaf4596_31209.jpg",
+      "video": "7ad22d50ebaf4596",
+      "frame": 31209,
+      "classes": [
+        "Lymphangiectasia"
+      ],
+      "boxes": [
+        [
+          280.0,
+          86.0,
+          333.0,
+          193.0
+        ]
+      ],
+      "split": "val"
+    },
+    {
+      "filename": "7ad22d50ebaf4596_31292.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Lymphangiectasia\\7ad22d50ebaf4596_31292.jpg",
+      "video": "7ad22d50ebaf4596",
+      "frame": 31292,
+      "classes": [
+        "Lymphangiectasia"
+      ],
+      "boxes": [
+        [
+          301.0,
+          247.0,
+          334.0,
+          312.0
+        ]
+      ],
+      "split": "val"
+    },
+    {
+      "filename": "b2134f4a6f864613_18022.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Angiectasia\\b2134f4a6f864613_18022.jpg",
+      "video": "b2134f4a6f864613",
+      "frame": 18022,
+      "classes": [
+        "Angiectasia"
+      ],
+      "boxes": [
+        [
+          291.0,
+          275.0,
+          333.0,
+          312.0
+        ]
+      ],
+      "split": "val"
+    },
+    {
+      "filename": "b2134f4a6f864613_18037.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Angiectasia\\b2134f4a6f864613_18037.jpg",
+      "video": "b2134f4a6f864613",
+      "frame": 18037,
+      "classes": [
+        "Angiectasia"
+      ],
+      "boxes": [
+        [
+          182.0,
+          211.0,
+          212.0,
+          247.0
+        ]
+      ],
+      "split": "val"
+    },
+    {
+      "filename": "b2134f4a6f864613_18041.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Angiectasia\\b2134f4a6f864613_18041.jpg",
+      "video": "b2134f4a6f864613",
+      "frame": 18041,
+      "classes": [
+        "Angiectasia"
+      ],
+      "boxes": [
+        [
+          215.0,
+          189.0,
+          246.0,
+          245.0
+        ]
+      ],
+      "split": "val"
+    },
+    {
+      "filename": "b2134f4a6f864613_18044.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Angiectasia\\b2134f4a6f864613_18044.jpg",
+      "video": "b2134f4a6f864613",
+      "frame": 18044,
+      "classes": [
+        "Angiectasia"
+      ],
+      "boxes": [
+        [
+          259.0,
+          231.0,
+          298.0,
+          276.0
+        ]
+      ],
+      "split": "val"
+    },
+    {
+      "filename": "b2134f4a6f864613_18048.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Angiectasia\\b2134f4a6f864613_18048.jpg",
+      "video": "b2134f4a6f864613",
+      "frame": 18048,
+      "classes": [
+        "Angiectasia"
+      ],
+      "boxes": [
+        [
+          246.0,
+          313.0,
+          280.0,
+          335.0
+        ]
+      ],
+      "split": "val"
+    },
+    {
+      "filename": "b2134f4a6f864613_21032.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Angiectasia\\b2134f4a6f864613_21032.jpg",
+      "video": "b2134f4a6f864613",
+      "frame": 21032,
+      "classes": [
+        "Angiectasia"
+      ],
+      "boxes": [
+        [
+          52.0,
+          1.0,
+          108.0,
+          21.0
+        ]
+      ],
+      "split": "val"
+    },
+    {
+      "filename": "b2134f4a6f864613_21036.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Angiectasia\\b2134f4a6f864613_21036.jpg",
+      "video": "b2134f4a6f864613",
+      "frame": 21036,
+      "classes": [
+        "Angiectasia"
+      ],
+      "boxes": [
+        [
+          147.0,
+          4.0,
+          206.0,
+          42.0
+        ]
+      ],
+      "split": "val"
+    },
+    {
+      "filename": "b2134f4a6f864613_21057.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Angiectasia\\b2134f4a6f864613_21057.jpg",
+      "video": "b2134f4a6f864613",
+      "frame": 21057,
+      "classes": [
+        "Angiectasia"
+      ],
+      "boxes": [
+        [
+          71.0,
+          1.0,
+          133.0,
+          39.0
+        ]
+      ],
+      "split": "val"
+    },
+    {
+      "filename": "b2134f4a6f864613_21068.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Angiectasia\\b2134f4a6f864613_21068.jpg",
+      "video": "b2134f4a6f864613",
+      "frame": 21068,
+      "classes": [
+        "Angiectasia"
+      ],
+      "boxes": [
+        [
+          89.0,
+          2.0,
+          152.0,
+          33.0
+        ]
+      ],
+      "split": "val"
+    },
+    {
+      "filename": "b2134f4a6f864613_21074.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Angiectasia\\b2134f4a6f864613_21074.jpg",
+      "video": "b2134f4a6f864613",
+      "frame": 21074,
+      "classes": [
+        "Angiectasia"
+      ],
+      "boxes": [
+        [
+          81.0,
+          8.0,
+          142.0,
+          41.0
+        ]
+      ],
+      "split": "val"
+    },
+    {
+      "filename": "b2134f4a6f864613_21099.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Angiectasia\\b2134f4a6f864613_21099.jpg",
+      "video": "b2134f4a6f864613",
+      "frame": 21099,
+      "classes": [
+        "Angiectasia"
+      ],
+      "boxes": [
+        [
+          80.0,
+          1.0,
+          136.0,
+          33.0
+        ]
+      ],
+      "split": "val"
+    },
+    {
+      "filename": "b2134f4a6f864613_21102.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Angiectasia\\b2134f4a6f864613_21102.jpg",
+      "video": "b2134f4a6f864613",
+      "frame": 21102,
+      "classes": [
+        "Angiectasia"
+      ],
+      "boxes": [
+        [
+          94.0,
+          7.0,
+          141.0,
+          38.0
+        ]
+      ],
+      "split": "val"
+    },
+    {
+      "filename": "dac1e27f7e4d4ef5_1728.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\dac1e27f7e4d4ef5_1728.jpg",
+      "video": "dac1e27f7e4d4ef5",
+      "frame": 1728,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          67.0,
+          114.0,
+          149.0,
+          198.0
+        ]
+      ],
+      "split": "val"
+    },
+    {
+      "filename": "dac1e27f7e4d4ef5_1757.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\dac1e27f7e4d4ef5_1757.jpg",
+      "video": "dac1e27f7e4d4ef5",
+      "frame": 1757,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          34.0,
+          78.0,
+          72.0,
+          125.0
+        ]
+      ],
+      "split": "val"
+    },
+    {
+      "filename": "dac1e27f7e4d4ef5_2400.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\dac1e27f7e4d4ef5_2400.jpg",
+      "video": "dac1e27f7e4d4ef5",
+      "frame": 2400,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          298.0,
+          72.0,
+          334.0,
+          129.0
+        ]
+      ],
+      "split": "val"
+    },
+    {
+      "filename": "dac1e27f7e4d4ef5_2929.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\dac1e27f7e4d4ef5_2929.jpg",
+      "video": "dac1e27f7e4d4ef5",
+      "frame": 2929,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          192.0,
+          109.0,
+          249.0,
+          173.0
+        ]
+      ],
+      "split": "val"
+    },
+    {
+      "filename": "dac1e27f7e4d4ef5_3381.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\dac1e27f7e4d4ef5_3381.jpg",
+      "video": "dac1e27f7e4d4ef5",
+      "frame": 3381,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          291.0,
+          85.0,
+          324.0,
+          136.0
+        ]
+      ],
+      "split": "val"
+    },
+    {
+      "filename": "dac1e27f7e4d4ef5_3385.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\dac1e27f7e4d4ef5_3385.jpg",
+      "video": "dac1e27f7e4d4ef5",
+      "frame": 3385,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          303.0,
+          112.0,
+          334.0,
+          161.0
+        ]
+      ],
+      "split": "val"
+    },
+    {
+      "filename": "dac1e27f7e4d4ef5_3391.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\dac1e27f7e4d4ef5_3391.jpg",
+      "video": "dac1e27f7e4d4ef5",
+      "frame": 3391,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          294.0,
+          69.0,
+          332.0,
+          126.0
+        ]
+      ],
+      "split": "val"
+    },
+    {
+      "filename": "dac1e27f7e4d4ef5_3395.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\dac1e27f7e4d4ef5_3395.jpg",
+      "video": "dac1e27f7e4d4ef5",
+      "frame": 3395,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          301.0,
+          95.0,
+          333.0,
+          148.0
+        ]
+      ],
+      "split": "val"
+    },
+    {
+      "filename": "dac1e27f7e4d4ef5_3398.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\dac1e27f7e4d4ef5_3398.jpg",
+      "video": "dac1e27f7e4d4ef5",
+      "frame": 3398,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          276.0,
+          66.0,
+          316.0,
+          117.0
+        ]
+      ],
+      "split": "val"
+    },
+    {
+      "filename": "dac1e27f7e4d4ef5_3402.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\dac1e27f7e4d4ef5_3402.jpg",
+      "video": "dac1e27f7e4d4ef5",
+      "frame": 3402,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          258.0,
+          65.0,
+          298.0,
+          111.0
+        ]
+      ],
+      "split": "val"
+    },
+    {
+      "filename": "dac1e27f7e4d4ef5_3405.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\dac1e27f7e4d4ef5_3405.jpg",
+      "video": "dac1e27f7e4d4ef5",
+      "frame": 3405,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          205.0,
+          30.0,
+          244.0,
+          76.0
+        ]
+      ],
+      "split": "val"
+    },
+    {
+      "filename": "dac1e27f7e4d4ef5_3408.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\dac1e27f7e4d4ef5_3408.jpg",
+      "video": "dac1e27f7e4d4ef5",
+      "frame": 3408,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          160.0,
+          17.0,
+          194.0,
+          65.0
+        ]
+      ],
+      "split": "val"
+    },
+    {
+      "filename": "48579eec79784294_28679.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erythema\\48579eec79784294_28679.jpg",
+      "video": "48579eec79784294",
+      "frame": 28679,
+      "classes": [
+        "Erythema"
+      ],
+      "boxes": [
+        [
+          25.0,
+          76.0,
+          103.0,
+          286.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "48579eec79784294_1592.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Foreign body\\48579eec79784294_1592.jpg",
+      "video": "48579eec79784294",
+      "frame": 1592,
+      "classes": [
+        "Foreign Body"
+      ],
+      "boxes": [
+        [
+          183.0,
+          64.0,
+          249.0,
+          145.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "48579eec79784294_28680.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erythema\\48579eec79784294_28680.jpg",
+      "video": "48579eec79784294",
+      "frame": 28680,
+      "classes": [
+        "Erythema"
+      ],
+      "boxes": [
+        [
+          44.0,
+          90.0,
+          122.0,
+          247.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "48579eec79784294_1593.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Foreign body\\48579eec79784294_1593.jpg",
+      "video": "48579eec79784294",
+      "frame": 1593,
+      "classes": [
+        "Foreign Body"
+      ],
+      "boxes": [
+        [
+          167.0,
+          79.0,
+          250.0,
+          169.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "48579eec79784294_28681.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erythema\\48579eec79784294_28681.jpg",
+      "video": "48579eec79784294",
+      "frame": 28681,
+      "classes": [
+        "Erythema"
+      ],
+      "boxes": [
+        [
+          86.0,
+          136.0,
+          149.0,
+          201.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "48579eec79784294_1595.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Foreign body\\48579eec79784294_1595.jpg",
+      "video": "48579eec79784294",
+      "frame": 1595,
+      "classes": [
+        "Foreign Body"
+      ],
+      "boxes": [
+        [
+          105.0,
+          224.0,
+          335.0,
+          336
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "48579eec79784294_29036.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erythema\\48579eec79784294_29036.jpg",
+      "video": "48579eec79784294",
+      "frame": 29036,
+      "classes": [
+        "Erythema"
+      ],
+      "boxes": [
+        [
+          35.0,
+          242.0,
+          166.0,
+          323.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "48579eec79784294_1596.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Foreign body\\48579eec79784294_1596.jpg",
+      "video": "48579eec79784294",
+      "frame": 1596,
+      "classes": [
+        "Foreign Body"
+      ],
+      "boxes": [
+        [
+          55.0,
+          260.0,
+          250.0,
+          336
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "48579eec79784294_29037.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erythema\\48579eec79784294_29037.jpg",
+      "video": "48579eec79784294",
+      "frame": 29037,
+      "classes": [
+        "Erythema"
+      ],
+      "boxes": [
+        [
+          55.0,
+          241.0,
+          187.0,
+          323.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "48579eec79784294_1598.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Foreign body\\48579eec79784294_1598.jpg",
+      "video": "48579eec79784294",
+      "frame": 1598,
+      "classes": [
+        "Foreign Body"
+      ],
+      "boxes": [
+        [
+          0,
+          191.0,
+          84.0,
+          336
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "48579eec79784294_29038.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erythema\\48579eec79784294_29038.jpg",
+      "video": "48579eec79784294",
+      "frame": 29038,
+      "classes": [
+        "Erythema"
+      ],
+      "boxes": [
+        [
+          77.0,
+          239.0,
+          210.0,
+          322.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "48579eec79784294_1599.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Foreign body\\48579eec79784294_1599.jpg",
+      "video": "48579eec79784294",
+      "frame": 1599,
+      "classes": [
+        "Foreign Body"
+      ],
+      "boxes": [
+        [
+          0,
+          237.0,
+          98.0,
+          336
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "eb0203196e284797_1673.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Angiectasia\\eb0203196e284797_1673.jpg",
+      "video": "eb0203196e284797",
+      "frame": 1673,
+      "classes": [
+        "Angiectasia"
+      ],
+      "boxes": [
+        [
+          28.0,
+          135.0,
+          83.0,
+          227.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "eb0203196e284797_1125.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\eb0203196e284797_1125.jpg",
+      "video": "eb0203196e284797",
+      "frame": 1125,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          21.0,
+          222.0,
+          55.0,
+          267.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "eb0203196e284797_1676.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Angiectasia\\eb0203196e284797_1676.jpg",
+      "video": "eb0203196e284797",
+      "frame": 1676,
+      "classes": [
+        "Angiectasia"
+      ],
+      "boxes": [
+        [
+          49.0,
+          170.0,
+          120.0,
+          268.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "eb0203196e284797_1136.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\eb0203196e284797_1136.jpg",
+      "video": "eb0203196e284797",
+      "frame": 1136,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          95.0,
+          123.0,
+          123.0,
+          175.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "eb0203196e284797_2032.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Angiectasia\\eb0203196e284797_2032.jpg",
+      "video": "eb0203196e284797",
+      "frame": 2032,
+      "classes": [
+        "Angiectasia"
+      ],
+      "boxes": [
+        [
+          16.0,
+          42.0,
+          70.0,
+          91.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "eb0203196e284797_2380.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\eb0203196e284797_2380.jpg",
+      "video": "eb0203196e284797",
+      "frame": 2380,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          1.0,
+          190.0,
+          61.0,
+          244.0
+        ],
+        [
+          208.0,
+          178.0,
+          260.0,
+          226.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "eb0203196e284797_10009.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Angiectasia\\eb0203196e284797_10009.jpg",
+      "video": "eb0203196e284797",
+      "frame": 10009,
+      "classes": [
+        "Angiectasia"
+      ],
+      "boxes": [
+        [
+          50.0,
+          113.0,
+          97.0,
+          159.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "eb0203196e284797_6176.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\eb0203196e284797_6176.jpg",
+      "video": "eb0203196e284797",
+      "frame": 6176,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          81.0,
+          32.0,
+          156.0,
+          94.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "eb0203196e284797_10012.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Angiectasia\\eb0203196e284797_10012.jpg",
+      "video": "eb0203196e284797",
+      "frame": 10012,
+      "classes": [
+        "Angiectasia"
+      ],
+      "boxes": [
+        [
+          192.0,
+          107.0,
+          242.0,
+          156.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "eb0203196e284797_6181.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\eb0203196e284797_6181.jpg",
+      "video": "eb0203196e284797",
+      "frame": 6181,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          106.0,
+          70.0,
+          185.0,
+          138.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "eb0203196e284797_10015.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Angiectasia\\eb0203196e284797_10015.jpg",
+      "video": "eb0203196e284797",
+      "frame": 10015,
+      "classes": [
+        "Angiectasia"
+      ],
+      "boxes": [
+        [
+          156.0,
+          110.0,
+          209.0,
+          162.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "eb0203196e284797_6186.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\eb0203196e284797_6186.jpg",
+      "video": "eb0203196e284797",
+      "frame": 6186,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          93.0,
+          44.0,
+          166.0,
+          105.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "2fc3db471f9d44c0_1252.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Ulcer\\2fc3db471f9d44c0_1252.jpg",
+      "video": "2fc3db471f9d44c0",
+      "frame": 1252,
+      "classes": [
+        "Ulcer"
+      ],
+      "boxes": [
+        [
+          132.0,
+          4.0,
+          219.0,
+          48.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "2fc3db471f9d44c0_1729.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Ulcer\\2fc3db471f9d44c0_1729.jpg",
+      "video": "2fc3db471f9d44c0",
+      "frame": 1729,
+      "classes": [
+        "Ulcer"
+      ],
+      "boxes": [
+        [
+          1.0,
+          22.0,
+          61.0,
+          126.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "2fc3db471f9d44c0_2539.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Ulcer\\2fc3db471f9d44c0_2539.jpg",
+      "video": "2fc3db471f9d44c0",
+      "frame": 2539,
+      "classes": [
+        "Ulcer"
+      ],
+      "boxes": [
+        [
+          82.0,
+          85.0,
+          172.0,
+          144.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "2fc3db471f9d44c0_2553.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Ulcer\\2fc3db471f9d44c0_2553.jpg",
+      "video": "2fc3db471f9d44c0",
+      "frame": 2553,
+      "classes": [
+        "Ulcer"
+      ],
+      "boxes": [
+        [
+          127.0,
+          28.0,
+          236.0,
+          97.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "2fc3db471f9d44c0_2565.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Ulcer\\2fc3db471f9d44c0_2565.jpg",
+      "video": "2fc3db471f9d44c0",
+      "frame": 2565,
+      "classes": [
+        "Ulcer"
+      ],
+      "boxes": [
+        [
+          142.0,
+          8.0,
+          230.0,
+          72.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "2fc3db471f9d44c0_5442.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Ulcer\\2fc3db471f9d44c0_5442.jpg",
+      "video": "2fc3db471f9d44c0",
+      "frame": 5442,
+      "classes": [
+        "Ulcer"
+      ],
+      "boxes": [
+        [
+          128.0,
+          186.0,
+          175.0,
+          237.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "2fc3db471f9d44c0_5454.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Ulcer\\2fc3db471f9d44c0_5454.jpg",
+      "video": "2fc3db471f9d44c0",
+      "frame": 5454,
+      "classes": [
+        "Ulcer"
+      ],
+      "boxes": [
+        [
+          158.0,
+          161.0,
+          201.0,
+          209.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "2fc3db471f9d44c0_5465.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Ulcer\\2fc3db471f9d44c0_5465.jpg",
+      "video": "2fc3db471f9d44c0",
+      "frame": 5465,
+      "classes": [
+        "Ulcer"
+      ],
+      "boxes": [
+        [
+          138.0,
+          157.0,
+          176.0,
+          205.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "2fc3db471f9d44c0_5477.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Ulcer\\2fc3db471f9d44c0_5477.jpg",
+      "video": "2fc3db471f9d44c0",
+      "frame": 5477,
+      "classes": [
+        "Ulcer"
+      ],
+      "boxes": [
+        [
+          185.0,
+          185.0,
+          238.0,
+          251.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "2fc3db471f9d44c0_5488.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Ulcer\\2fc3db471f9d44c0_5488.jpg",
+      "video": "2fc3db471f9d44c0",
+      "frame": 5488,
+      "classes": [
+        "Ulcer"
+      ],
+      "boxes": [
+        [
+          150.0,
+          168.0,
+          194.0,
+          222.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "2fc3db471f9d44c0_5500.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Ulcer\\2fc3db471f9d44c0_5500.jpg",
+      "video": "2fc3db471f9d44c0",
+      "frame": 5500,
+      "classes": [
+        "Ulcer"
+      ],
+      "boxes": [
+        [
+          132.0,
+          173.0,
+          176.0,
+          222.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "2fc3db471f9d44c0_5511.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Ulcer\\2fc3db471f9d44c0_5511.jpg",
+      "video": "2fc3db471f9d44c0",
+      "frame": 5511,
+      "classes": [
+        "Ulcer"
+      ],
+      "boxes": [
+        [
+          9.0,
+          178.0,
+          46.0,
+          222.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "0728084c8da942d9_27118.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\0728084c8da942d9_27118.jpg",
+      "video": "0728084c8da942d9",
+      "frame": 27118,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          301.0,
+          254.0,
+          335.0,
+          292.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "0728084c8da942d9_27177.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\0728084c8da942d9_27177.jpg",
+      "video": "0728084c8da942d9",
+      "frame": 27177,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          160.0,
+          269.0,
+          244.0,
+          316.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "0728084c8da942d9_28692.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\0728084c8da942d9_28692.jpg",
+      "video": "0728084c8da942d9",
+      "frame": 28692,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          58.0,
+          287.0,
+          132.0,
+          329.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "0728084c8da942d9_28699.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\0728084c8da942d9_28699.jpg",
+      "video": "0728084c8da942d9",
+      "frame": 28699,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          59.0,
+          206.0,
+          118.0,
+          264.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "0728084c8da942d9_28743.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\0728084c8da942d9_28743.jpg",
+      "video": "0728084c8da942d9",
+      "frame": 28743,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          175.0,
+          168.0,
+          236.0,
+          273.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "0728084c8da942d9_28750.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\0728084c8da942d9_28750.jpg",
+      "video": "0728084c8da942d9",
+      "frame": 28750,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          13.0,
+          170.0,
+          75.0,
+          286.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "0728084c8da942d9_28760.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\0728084c8da942d9_28760.jpg",
+      "video": "0728084c8da942d9",
+      "frame": 28760,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          5.0,
+          165.0,
+          81.0,
+          269.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "0728084c8da942d9_28787.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\0728084c8da942d9_28787.jpg",
+      "video": "0728084c8da942d9",
+      "frame": 28787,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          96.0,
+          197.0,
+          176.0,
+          294.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "0728084c8da942d9_28921.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\0728084c8da942d9_28921.jpg",
+      "video": "0728084c8da942d9",
+      "frame": 28921,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          171.0,
+          254.0,
+          223.0,
+          293.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "0728084c8da942d9_29983.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\0728084c8da942d9_29983.jpg",
+      "video": "0728084c8da942d9",
+      "frame": 29983,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          138.0,
+          3.0,
+          311.0,
+          73.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "0728084c8da942d9_29991.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\0728084c8da942d9_29991.jpg",
+      "video": "0728084c8da942d9",
+      "frame": 29991,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          25.0,
+          2.0,
+          135.0,
+          80.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "0728084c8da942d9_29998.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\0728084c8da942d9_29998.jpg",
+      "video": "0728084c8da942d9",
+      "frame": 29998,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          112.0,
+          0,
+          178.0,
+          29.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "3ada4222967f421d_27.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Foreign body\\3ada4222967f421d_27.jpg",
+      "video": "3ada4222967f421d",
+      "frame": 27,
+      "classes": [
+        "Foreign Body"
+      ],
+      "boxes": [
+        [
+          222.0,
+          112.0,
+          335.0,
+          203.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "3ada4222967f421d_1905.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Foreign body\\3ada4222967f421d_1905.jpg",
+      "video": "3ada4222967f421d",
+      "frame": 1905,
+      "classes": [
+        "Foreign Body"
+      ],
+      "boxes": [
+        [
+          169.0,
+          97.0,
+          295.0,
+          208.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "3ada4222967f421d_2372.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Foreign body\\3ada4222967f421d_2372.jpg",
+      "video": "3ada4222967f421d",
+      "frame": 2372,
+      "classes": [
+        "Foreign Body"
+      ],
+      "boxes": [
+        [
+          0,
+          156.0,
+          48.0,
+          326.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "3ada4222967f421d_2478.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Foreign body\\3ada4222967f421d_2478.jpg",
+      "video": "3ada4222967f421d",
+      "frame": 2478,
+      "classes": [
+        "Foreign Body"
+      ],
+      "boxes": [
+        [
+          0,
+          122.0,
+          89.0,
+          302.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "3ada4222967f421d_2530.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Foreign body\\3ada4222967f421d_2530.jpg",
+      "video": "3ada4222967f421d",
+      "frame": 2530,
+      "classes": [
+        "Foreign Body"
+      ],
+      "boxes": [
+        [
+          18.0,
+          225.0,
+          225.0,
+          332.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "3ada4222967f421d_2599.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Foreign body\\3ada4222967f421d_2599.jpg",
+      "video": "3ada4222967f421d",
+      "frame": 2599,
+      "classes": [
+        "Foreign Body"
+      ],
+      "boxes": [
+        [
+          1.0,
+          241.0,
+          84.0,
+          336
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "3ada4222967f421d_3434.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Foreign body\\3ada4222967f421d_3434.jpg",
+      "video": "3ada4222967f421d",
+      "frame": 3434,
+      "classes": [
+        "Foreign Body"
+      ],
+      "boxes": [
+        [
+          194.0,
+          237.0,
+          335.0,
+          336
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "3ada4222967f421d_10701.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Foreign body\\3ada4222967f421d_10701.jpg",
+      "video": "3ada4222967f421d",
+      "frame": 10701,
+      "classes": [
+        "Foreign Body"
+      ],
+      "boxes": [
+        [
+          4.0,
+          207.0,
+          96.0,
+          305.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "3ada4222967f421d_10753.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Foreign body\\3ada4222967f421d_10753.jpg",
+      "video": "3ada4222967f421d",
+      "frame": 10753,
+      "classes": [
+        "Foreign Body"
+      ],
+      "boxes": [
+        [
+          4.0,
+          246.0,
+          111.0,
+          336
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "3ada4222967f421d_10805.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Foreign body\\3ada4222967f421d_10805.jpg",
+      "video": "3ada4222967f421d",
+      "frame": 10805,
+      "classes": [
+        "Foreign Body"
+      ],
+      "boxes": [
+        [
+          2.0,
+          254.0,
+          131.0,
+          336
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "3ada4222967f421d_11466.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Foreign body\\3ada4222967f421d_11466.jpg",
+      "video": "3ada4222967f421d",
+      "frame": 11466,
+      "classes": [
+        "Foreign Body"
+      ],
+      "boxes": [
+        [
+          64.0,
+          3.0,
+          227.0,
+          123.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "3ada4222967f421d_12313.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Foreign body\\3ada4222967f421d_12313.jpg",
+      "video": "3ada4222967f421d",
+      "frame": 12313,
+      "classes": [
+        "Foreign Body"
+      ],
+      "boxes": [
+        [
+          166.0,
+          3.0,
+          252.0,
+          50.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "d369e4f163df4aba_22360.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Angiectasia\\d369e4f163df4aba_22360.jpg",
+      "video": "d369e4f163df4aba",
+      "frame": 22360,
+      "classes": [
+        "Angiectasia"
+      ],
+      "boxes": [
+        [
+          134.0,
+          20.0,
+          193.0,
+          59.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "d369e4f163df4aba_2099.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Blood - fresh\\d369e4f163df4aba_2099.jpg",
+      "video": "d369e4f163df4aba",
+      "frame": 2099,
+      "classes": [
+        "Blood - fresh"
+      ],
+      "boxes": [
+        [
+          160.0,
+          124.0,
+          269.0,
+          174.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "d369e4f163df4aba_22362.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Angiectasia\\d369e4f163df4aba_22362.jpg",
+      "video": "d369e4f163df4aba",
+      "frame": 22362,
+      "classes": [
+        "Angiectasia"
+      ],
+      "boxes": [
+        [
+          135.0,
+          36.0,
+          188.0,
+          69.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "d369e4f163df4aba_12021.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Blood - fresh\\d369e4f163df4aba_12021.jpg",
+      "video": "d369e4f163df4aba",
+      "frame": 12021,
+      "classes": [
+        "Blood - fresh"
+      ],
+      "boxes": [
+        [
+          1.0,
+          37.0,
+          129.0,
+          280.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "d369e4f163df4aba_26323.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Angiectasia\\d369e4f163df4aba_26323.jpg",
+      "video": "d369e4f163df4aba",
+      "frame": 26323,
+      "classes": [
+        "Angiectasia"
+      ],
+      "boxes": [
+        [
+          189.0,
+          66.0,
+          231.0,
+          124.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "d369e4f163df4aba_12060.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Blood - fresh\\d369e4f163df4aba_12060.jpg",
+      "video": "d369e4f163df4aba",
+      "frame": 12060,
+      "classes": [
+        "Blood - fresh"
+      ],
+      "boxes": [
+        [
+          0,
+          3.0,
+          336,
+          335.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "d369e4f163df4aba_26324.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Angiectasia\\d369e4f163df4aba_26324.jpg",
+      "video": "d369e4f163df4aba",
+      "frame": 26324,
+      "classes": [
+        "Angiectasia"
+      ],
+      "boxes": [
+        [
+          178.0,
+          94.0,
+          221.0,
+          151.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "d369e4f163df4aba_13319.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Blood - fresh\\d369e4f163df4aba_13319.jpg",
+      "video": "d369e4f163df4aba",
+      "frame": 13319,
+      "classes": [
+        "Blood - fresh"
+      ],
+      "boxes": [
+        [
+          20.0,
+          19.0,
+          303.0,
+          253.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "d369e4f163df4aba_26326.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Angiectasia\\d369e4f163df4aba_26326.jpg",
+      "video": "d369e4f163df4aba",
+      "frame": 26326,
+      "classes": [
+        "Angiectasia"
+      ],
+      "boxes": [
+        [
+          190.0,
+          118.0,
+          233.0,
+          173.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "d369e4f163df4aba_13369.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Blood - fresh\\d369e4f163df4aba_13369.jpg",
+      "video": "d369e4f163df4aba",
+      "frame": 13369,
+      "classes": [
+        "Blood - fresh"
+      ],
+      "boxes": [
+        [
+          9.0,
+          16.0,
+          326.0,
+          319.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "d369e4f163df4aba_26328.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Angiectasia\\d369e4f163df4aba_26328.jpg",
+      "video": "d369e4f163df4aba",
+      "frame": 26328,
+      "classes": [
+        "Angiectasia"
+      ],
+      "boxes": [
+        [
+          206.0,
+          147.0,
+          248.0,
+          209.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "d369e4f163df4aba_13417.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Blood - fresh\\d369e4f163df4aba_13417.jpg",
+      "video": "d369e4f163df4aba",
+      "frame": 13417,
+      "classes": [
+        "Blood - fresh"
+      ],
+      "boxes": [
+        [
+          82.0,
+          113.0,
+          330.0,
+          331.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "7a47e8eacea04e64_8375.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Foreign body\\7a47e8eacea04e64_8375.jpg",
+      "video": "7a47e8eacea04e64",
+      "frame": 8375,
+      "classes": [
+        "Foreign Body"
+      ],
+      "boxes": [
+        [
+          219.0,
+          1.0,
+          335.0,
+          66.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "7a47e8eacea04e64_51285.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Ulcer\\7a47e8eacea04e64_51285.jpg",
+      "video": "7a47e8eacea04e64",
+      "frame": 51285,
+      "classes": [
+        "Ulcer"
+      ],
+      "boxes": [
+        [
+          239.0,
+          246.0,
+          274.0,
+          276.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "7a47e8eacea04e64_8376.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Foreign body\\7a47e8eacea04e64_8376.jpg",
+      "video": "7a47e8eacea04e64",
+      "frame": 8376,
+      "classes": [
+        "Foreign Body"
+      ],
+      "boxes": [
+        [
+          144.0,
+          1.0,
+          332.0,
+          145.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "7a47e8eacea04e64_51319.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Ulcer\\7a47e8eacea04e64_51319.jpg",
+      "video": "7a47e8eacea04e64",
+      "frame": 51319,
+      "classes": [
+        "Ulcer"
+      ],
+      "boxes": [
+        [
+          107.0,
+          15.0,
+          155.0,
+          55.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "7a47e8eacea04e64_8377.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Foreign body\\7a47e8eacea04e64_8377.jpg",
+      "video": "7a47e8eacea04e64",
+      "frame": 8377,
+      "classes": [
+        "Foreign Body"
+      ],
+      "boxes": [
+        [
+          129.0,
+          16.0,
+          294.0,
+          164.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "7a47e8eacea04e64_51616.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Ulcer\\7a47e8eacea04e64_51616.jpg",
+      "video": "7a47e8eacea04e64",
+      "frame": 51616,
+      "classes": [
+        "Ulcer"
+      ],
+      "boxes": [
+        [
+          3.0,
+          166.0,
+          71.0,
+          288.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "7a47e8eacea04e64_8378.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Foreign body\\7a47e8eacea04e64_8378.jpg",
+      "video": "7a47e8eacea04e64",
+      "frame": 8378,
+      "classes": [
+        "Foreign Body"
+      ],
+      "boxes": [
+        [
+          108.0,
+          3.0,
+          274.0,
+          152.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "7a47e8eacea04e64_51629.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Ulcer\\7a47e8eacea04e64_51629.jpg",
+      "video": "7a47e8eacea04e64",
+      "frame": 51629,
+      "classes": [
+        "Ulcer"
+      ],
+      "boxes": [
+        [
+          0,
+          179.0,
+          64.0,
+          315.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "7a47e8eacea04e64_8379.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Foreign body\\7a47e8eacea04e64_8379.jpg",
+      "video": "7a47e8eacea04e64",
+      "frame": 8379,
+      "classes": [
+        "Foreign Body"
+      ],
+      "boxes": [
+        [
+          108.0,
+          3.0,
+          275.0,
+          112.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "7a47e8eacea04e64_51982.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Ulcer\\7a47e8eacea04e64_51982.jpg",
+      "video": "7a47e8eacea04e64",
+      "frame": 51982,
+      "classes": [
+        "Ulcer"
+      ],
+      "boxes": [
+        [
+          27.0,
+          24.0,
+          71.0,
+          68.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "7a47e8eacea04e64_8380.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Foreign body\\7a47e8eacea04e64_8380.jpg",
+      "video": "7a47e8eacea04e64",
+      "frame": 8380,
+      "classes": [
+        "Foreign Body"
+      ],
+      "boxes": [
+        [
+          6.0,
+          5.0,
+          178.0,
+          131.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "7a47e8eacea04e64_52017.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Ulcer\\7a47e8eacea04e64_52017.jpg",
+      "video": "7a47e8eacea04e64",
+      "frame": 52017,
+      "classes": [
+        "Ulcer"
+      ],
+      "boxes": [
+        [
+          290.0,
+          82.0,
+          332.0,
+          122.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "5e59c7fdb16c4228_32325.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\5e59c7fdb16c4228_32325.jpg",
+      "video": "5e59c7fdb16c4228",
+      "frame": 32325,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          132.0,
+          75.0,
+          189.0,
+          127.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "5e59c7fdb16c4228_26124.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erythema\\5e59c7fdb16c4228_26124.jpg",
+      "video": "5e59c7fdb16c4228",
+      "frame": 26124,
+      "classes": [
+        "Erythema"
+      ],
+      "boxes": [
+        [
+          46.0,
+          1.0,
+          135.0,
+          32.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "5e59c7fdb16c4228_32336.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\5e59c7fdb16c4228_32336.jpg",
+      "video": "5e59c7fdb16c4228",
+      "frame": 32336,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          208.0,
+          113.0,
+          266.0,
+          176.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "5e59c7fdb16c4228_26131.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erythema\\5e59c7fdb16c4228_26131.jpg",
+      "video": "5e59c7fdb16c4228",
+      "frame": 26131,
+      "classes": [
+        "Erythema"
+      ],
+      "boxes": [
+        [
+          102.0,
+          15.0,
+          178.0,
+          91.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "5e59c7fdb16c4228_36152.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\5e59c7fdb16c4228_36152.jpg",
+      "video": "5e59c7fdb16c4228",
+      "frame": 36152,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          237.0,
+          117.0,
+          292.0,
+          191.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "5e59c7fdb16c4228_26139.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erythema\\5e59c7fdb16c4228_26139.jpg",
+      "video": "5e59c7fdb16c4228",
+      "frame": 26139,
+      "classes": [
+        "Erythema"
+      ],
+      "boxes": [
+        [
+          100.0,
+          19.0,
+          166.0,
+          82.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "5e59c7fdb16c4228_37513.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\5e59c7fdb16c4228_37513.jpg",
+      "video": "5e59c7fdb16c4228",
+      "frame": 37513,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          182.0,
+          42.0,
+          259.0,
+          106.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "5e59c7fdb16c4228_26146.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erythema\\5e59c7fdb16c4228_26146.jpg",
+      "video": "5e59c7fdb16c4228",
+      "frame": 26146,
+      "classes": [
+        "Erythema"
+      ],
+      "boxes": [
+        [
+          106.0,
+          8.0,
+          165.0,
+          59.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "5e59c7fdb16c4228_37750.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\5e59c7fdb16c4228_37750.jpg",
+      "video": "5e59c7fdb16c4228",
+      "frame": 37750,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          217.0,
+          12.0,
+          274.0,
+          67.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "5e59c7fdb16c4228_26153.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erythema\\5e59c7fdb16c4228_26153.jpg",
+      "video": "5e59c7fdb16c4228",
+      "frame": 26153,
+      "classes": [
+        "Erythema"
+      ],
+      "boxes": [
+        [
+          102.0,
+          17.0,
+          162.0,
+          62.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "5e59c7fdb16c4228_37753.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\5e59c7fdb16c4228_37753.jpg",
+      "video": "5e59c7fdb16c4228",
+      "frame": 37753,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          190.0,
+          82.0,
+          238.0,
+          137.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "5e59c7fdb16c4228_26160.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erythema\\5e59c7fdb16c4228_26160.jpg",
+      "video": "5e59c7fdb16c4228",
+      "frame": 26160,
+      "classes": [
+        "Erythema"
+      ],
+      "boxes": [
+        [
+          104.0,
+          15.0,
+          158.0,
+          67.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "d626f4f4a5ac4785_13420.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\d626f4f4a5ac4785_13420.jpg",
+      "video": "d626f4f4a5ac4785",
+      "frame": 13420,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          71.0,
+          182.0,
+          131.0,
+          244.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "d626f4f4a5ac4785_25805.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Ulcer\\d626f4f4a5ac4785_25805.jpg",
+      "video": "d626f4f4a5ac4785",
+      "frame": 25805,
+      "classes": [
+        "Ulcer"
+      ],
+      "boxes": [
+        [
+          211.0,
+          138.0,
+          257.0,
+          178.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "d626f4f4a5ac4785_13423.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\d626f4f4a5ac4785_13423.jpg",
+      "video": "d626f4f4a5ac4785",
+      "frame": 13423,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          185.0,
+          236.0,
+          230.0,
+          295.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "d626f4f4a5ac4785_44886.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Ulcer\\d626f4f4a5ac4785_44886.jpg",
+      "video": "d626f4f4a5ac4785",
+      "frame": 44886,
+      "classes": [
+        "Ulcer"
+      ],
+      "boxes": [
+        [
+          157.0,
+          94.0,
+          230.0,
+          176.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "d626f4f4a5ac4785_50040.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\d626f4f4a5ac4785_50040.jpg",
+      "video": "d626f4f4a5ac4785",
+      "frame": 50040,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          107.0,
+          5.0,
+          154.0,
+          42.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "d626f4f4a5ac4785_48396.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Ulcer\\d626f4f4a5ac4785_48396.jpg",
+      "video": "d626f4f4a5ac4785",
+      "frame": 48396,
+      "classes": [
+        "Ulcer"
+      ],
+      "boxes": [
+        [
+          180.0,
+          38.0,
+          238.0,
+          103.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "d626f4f4a5ac4785_50055.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\d626f4f4a5ac4785_50055.jpg",
+      "video": "d626f4f4a5ac4785",
+      "frame": 50055,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          154.0,
+          1.0,
+          210.0,
+          27.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "d626f4f4a5ac4785_48461.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Ulcer\\d626f4f4a5ac4785_48461.jpg",
+      "video": "d626f4f4a5ac4785",
+      "frame": 48461,
+      "classes": [
+        "Ulcer"
+      ],
+      "boxes": [
+        [
+          197.0,
+          44.0,
+          258.0,
+          120.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "d626f4f4a5ac4785_50084.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\d626f4f4a5ac4785_50084.jpg",
+      "video": "d626f4f4a5ac4785",
+      "frame": 50084,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          139.0,
+          47.0,
+          192.0,
+          85.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "d626f4f4a5ac4785_48535.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Ulcer\\d626f4f4a5ac4785_48535.jpg",
+      "video": "d626f4f4a5ac4785",
+      "frame": 48535,
+      "classes": [
+        "Ulcer"
+      ],
+      "boxes": [
+        [
+          209.0,
+          15.0,
+          281.0,
+          88.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "d626f4f4a5ac4785_50090.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\d626f4f4a5ac4785_50090.jpg",
+      "video": "d626f4f4a5ac4785",
+      "frame": 50090,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          99.0,
+          122.0,
+          147.0,
+          166.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "d626f4f4a5ac4785_48601.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Ulcer\\d626f4f4a5ac4785_48601.jpg",
+      "video": "d626f4f4a5ac4785",
+      "frame": 48601,
+      "classes": [
+        "Ulcer"
+      ],
+      "boxes": [
+        [
+          233.0,
+          49.0,
+          318.0,
+          129.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "131368cc17e44240_28955.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Polyp\\131368cc17e44240_28955.jpg",
+      "video": "131368cc17e44240",
+      "frame": 28955,
+      "classes": [
+        "Polyp"
+      ],
+      "boxes": [
+        [
+          14.0,
+          2.0,
+          305.0,
+          332.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "131368cc17e44240_28960.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Polyp\\131368cc17e44240_28960.jpg",
+      "video": "131368cc17e44240",
+      "frame": 28960,
+      "classes": [
+        "Polyp"
+      ],
+      "boxes": [
+        [
+          34.0,
+          1.0,
+          310.0,
+          212.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "131368cc17e44240_28965.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Polyp\\131368cc17e44240_28965.jpg",
+      "video": "131368cc17e44240",
+      "frame": 28965,
+      "classes": [
+        "Polyp"
+      ],
+      "boxes": [
+        [
+          10.0,
+          1.0,
+          320.0,
+          204.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "131368cc17e44240_28970.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Polyp\\131368cc17e44240_28970.jpg",
+      "video": "131368cc17e44240",
+      "frame": 28970,
+      "classes": [
+        "Polyp"
+      ],
+      "boxes": [
+        [
+          19.0,
+          6.0,
+          336,
+          327.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "131368cc17e44240_28975.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Polyp\\131368cc17e44240_28975.jpg",
+      "video": "131368cc17e44240",
+      "frame": 28975,
+      "classes": [
+        "Polyp"
+      ],
+      "boxes": [
+        [
+          75.0,
+          75.0,
+          334.0,
+          332.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "131368cc17e44240_28980.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Polyp\\131368cc17e44240_28980.jpg",
+      "video": "131368cc17e44240",
+      "frame": 28980,
+      "classes": [
+        "Polyp"
+      ],
+      "boxes": [
+        [
+          68.0,
+          27.0,
+          336,
+          336
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "131368cc17e44240_28984.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Polyp\\131368cc17e44240_28984.jpg",
+      "video": "131368cc17e44240",
+      "frame": 28984,
+      "classes": [
+        "Polyp"
+      ],
+      "boxes": [
+        [
+          21.0,
+          1.0,
+          336,
+          336
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "131368cc17e44240_28995.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Polyp\\131368cc17e44240_28995.jpg",
+      "video": "131368cc17e44240",
+      "frame": 28995,
+      "classes": [
+        "Polyp"
+      ],
+      "boxes": [
+        [
+          58.0,
+          49.0,
+          335.0,
+          334.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "131368cc17e44240_29000.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Polyp\\131368cc17e44240_29000.jpg",
+      "video": "131368cc17e44240",
+      "frame": 29000,
+      "classes": [
+        "Polyp"
+      ],
+      "boxes": [
+        [
+          39.0,
+          9.0,
+          311.0,
+          282.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "131368cc17e44240_29005.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Polyp\\131368cc17e44240_29005.jpg",
+      "video": "131368cc17e44240",
+      "frame": 29005,
+      "classes": [
+        "Polyp"
+      ],
+      "boxes": [
+        [
+          47.0,
+          64.0,
+          331.0,
+          311.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "131368cc17e44240_29010.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Polyp\\131368cc17e44240_29010.jpg",
+      "video": "131368cc17e44240",
+      "frame": 29010,
+      "classes": [
+        "Polyp"
+      ],
+      "boxes": [
+        [
+          88.0,
+          31.0,
+          336,
+          335.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "131368cc17e44240_29015.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Polyp\\131368cc17e44240_29015.jpg",
+      "video": "131368cc17e44240",
+      "frame": 29015,
+      "classes": [
+        "Polyp"
+      ],
+      "boxes": [
+        [
+          18.0,
+          34.0,
+          336,
+          336
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "04a78ef00c5245e0_887.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Angiectasia\\04a78ef00c5245e0_887.jpg",
+      "video": "04a78ef00c5245e0",
+      "frame": 887,
+      "classes": [
+        "Angiectasia"
+      ],
+      "boxes": [
+        [
+          245.0,
+          2.0,
+          279.0,
+          22.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "04a78ef00c5245e0_11213.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Blood - fresh\\04a78ef00c5245e0_11213.jpg",
+      "video": "04a78ef00c5245e0",
+      "frame": 11213,
+      "classes": [
+        "Blood - fresh"
+      ],
+      "boxes": [
+        [
+          216.0,
+          217.0,
+          321.0,
+          336
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "04a78ef00c5245e0_12345.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Lymphangiectasia\\04a78ef00c5245e0_12345.jpg",
+      "video": "04a78ef00c5245e0",
+      "frame": 12345,
+      "classes": [
+        "Lymphangiectasia"
+      ],
+      "boxes": [
+        [
+          225.0,
+          215.0,
+          261.0,
+          248.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "04a78ef00c5245e0_897.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Angiectasia\\04a78ef00c5245e0_897.jpg",
+      "video": "04a78ef00c5245e0",
+      "frame": 897,
+      "classes": [
+        "Angiectasia"
+      ],
+      "boxes": [
+        [
+          173.0,
+          126.0,
+          238.0,
+          190.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "04a78ef00c5245e0_11215.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Blood - fresh\\04a78ef00c5245e0_11215.jpg",
+      "video": "04a78ef00c5245e0",
+      "frame": 11215,
+      "classes": [
+        "Blood - fresh"
+      ],
+      "boxes": [
+        [
+          206.0,
+          211.0,
+          332.0,
+          311.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "04a78ef00c5245e0_12352.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Lymphangiectasia\\04a78ef00c5245e0_12352.jpg",
+      "video": "04a78ef00c5245e0",
+      "frame": 12352,
+      "classes": [
+        "Lymphangiectasia"
+      ],
+      "boxes": [
+        [
+          192.0,
+          237.0,
+          232.0,
+          274.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "04a78ef00c5245e0_2721.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Angiectasia\\04a78ef00c5245e0_2721.jpg",
+      "video": "04a78ef00c5245e0",
+      "frame": 2721,
+      "classes": [
+        "Angiectasia"
+      ],
+      "boxes": [
+        [
+          42.0,
+          97.0,
+          90.0,
+          141.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "04a78ef00c5245e0_11217.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Blood - fresh\\04a78ef00c5245e0_11217.jpg",
+      "video": "04a78ef00c5245e0",
+      "frame": 11217,
+      "classes": [
+        "Blood - fresh"
+      ],
+      "boxes": [
+        [
+          198.0,
+          223.0,
+          332.0,
+          292.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "04a78ef00c5245e0_12358.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Lymphangiectasia\\04a78ef00c5245e0_12358.jpg",
+      "video": "04a78ef00c5245e0",
+      "frame": 12358,
+      "classes": [
+        "Lymphangiectasia"
+      ],
+      "boxes": [
+        [
+          258.0,
+          189.0,
+          309.0,
+          237.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "04a78ef00c5245e0_4379.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Angiectasia\\04a78ef00c5245e0_4379.jpg",
+      "video": "04a78ef00c5245e0",
+      "frame": 4379,
+      "classes": [
+        "Angiectasia"
+      ],
+      "boxes": [
+        [
+          220.0,
+          70.0,
+          273.0,
+          120.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "04a78ef00c5245e0_11219.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Blood - fresh\\04a78ef00c5245e0_11219.jpg",
+      "video": "04a78ef00c5245e0",
+      "frame": 11219,
+      "classes": [
+        "Blood - fresh"
+      ],
+      "boxes": [
+        [
+          173.0,
+          197.0,
+          331.0,
+          261.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "04a78ef00c5245e0_12365.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Lymphangiectasia\\04a78ef00c5245e0_12365.jpg",
+      "video": "04a78ef00c5245e0",
+      "frame": 12365,
+      "classes": [
+        "Lymphangiectasia"
+      ],
+      "boxes": [
+        [
+          200.0,
+          232.0,
+          247.0,
+          276.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "bca26705313a4644_16010.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\bca26705313a4644_16010.jpg",
+      "video": "bca26705313a4644",
+      "frame": 16010,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          218.0,
+          191.0,
+          266.0,
+          237.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "bca26705313a4644_16052.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\bca26705313a4644_16052.jpg",
+      "video": "bca26705313a4644",
+      "frame": 16052,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          217.0,
+          276.0,
+          267.0,
+          305.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "bca26705313a4644_16138.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\bca26705313a4644_16138.jpg",
+      "video": "bca26705313a4644",
+      "frame": 16138,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          244.0,
+          195.0,
+          287.0,
+          238.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "bca26705313a4644_16146.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\bca26705313a4644_16146.jpg",
+      "video": "bca26705313a4644",
+      "frame": 16146,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          178.0,
+          280.0,
+          229.0,
+          317.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "bca26705313a4644_16165.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\bca26705313a4644_16165.jpg",
+      "video": "bca26705313a4644",
+      "frame": 16165,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          72.0,
+          293.0,
+          127.0,
+          332.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "bca26705313a4644_16171.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\bca26705313a4644_16171.jpg",
+      "video": "bca26705313a4644",
+      "frame": 16171,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          131.0,
+          203.0,
+          175.0,
+          243.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "bca26705313a4644_16395.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\bca26705313a4644_16395.jpg",
+      "video": "bca26705313a4644",
+      "frame": 16395,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          202.0,
+          43.0,
+          241.0,
+          78.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "bca26705313a4644_16405.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\bca26705313a4644_16405.jpg",
+      "video": "bca26705313a4644",
+      "frame": 16405,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          281.0,
+          36.0,
+          314.0,
+          69.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "bca26705313a4644_18111.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\bca26705313a4644_18111.jpg",
+      "video": "bca26705313a4644",
+      "frame": 18111,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          1.0,
+          148.0,
+          22.0,
+          219.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "bca26705313a4644_18134.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\bca26705313a4644_18134.jpg",
+      "video": "bca26705313a4644",
+      "frame": 18134,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          66.0,
+          127.0,
+          88.0,
+          161.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "bca26705313a4644_18189.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\bca26705313a4644_18189.jpg",
+      "video": "bca26705313a4644",
+      "frame": 18189,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          20.0,
+          119.0,
+          55.0,
+          170.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "bca26705313a4644_20404.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\bca26705313a4644_20404.jpg",
+      "video": "bca26705313a4644",
+      "frame": 20404,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          230.0,
+          165.0,
+          279.0,
+          223.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "8ebf0e483cac48d6_1208.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Blood - hematin\\8ebf0e483cac48d6_1208.jpg",
+      "video": "8ebf0e483cac48d6",
+      "frame": 1208,
+      "classes": [
+        "Blood - hematin"
+      ],
+      "boxes": [
+        [
+          308.0,
+          67.0,
+          334.0,
+          101.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "8ebf0e483cac48d6_11667.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\8ebf0e483cac48d6_11667.jpg",
+      "video": "8ebf0e483cac48d6",
+      "frame": 11667,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          95.0,
+          170.0,
+          159.0,
+          239.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "8ebf0e483cac48d6_1209.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Blood - hematin\\8ebf0e483cac48d6_1209.jpg",
+      "video": "8ebf0e483cac48d6",
+      "frame": 1209,
+      "classes": [
+        "Blood - hematin"
+      ],
+      "boxes": [
+        [
+          290.0,
+          62.0,
+          322.0,
+          99.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "8ebf0e483cac48d6_11680.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\8ebf0e483cac48d6_11680.jpg",
+      "video": "8ebf0e483cac48d6",
+      "frame": 11680,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          35.0,
+          196.0,
+          147.0,
+          288.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "8ebf0e483cac48d6_1210.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Blood - hematin\\8ebf0e483cac48d6_1210.jpg",
+      "video": "8ebf0e483cac48d6",
+      "frame": 1210,
+      "classes": [
+        "Blood - hematin"
+      ],
+      "boxes": [
+        [
+          274.0,
+          58.0,
+          308.0,
+          84.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "8ebf0e483cac48d6_11693.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\8ebf0e483cac48d6_11693.jpg",
+      "video": "8ebf0e483cac48d6",
+      "frame": 11693,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          43.0,
+          198.0,
+          211.0,
+          336
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "8ebf0e483cac48d6_1211.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Blood - hematin\\8ebf0e483cac48d6_1211.jpg",
+      "video": "8ebf0e483cac48d6",
+      "frame": 1211,
+      "classes": [
+        "Blood - hematin"
+      ],
+      "boxes": [
+        [
+          261.0,
+          48.0,
+          306.0,
+          80.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "8ebf0e483cac48d6_13420.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\8ebf0e483cac48d6_13420.jpg",
+      "video": "8ebf0e483cac48d6",
+      "frame": 13420,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          292.0,
+          249.0,
+          334.0,
+          311.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "8ebf0e483cac48d6_1212.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Blood - hematin\\8ebf0e483cac48d6_1212.jpg",
+      "video": "8ebf0e483cac48d6",
+      "frame": 1212,
+      "classes": [
+        "Blood - hematin"
+      ],
+      "boxes": [
+        [
+          252.0,
+          33.0,
+          299.0,
+          68.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "8ebf0e483cac48d6_13433.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\8ebf0e483cac48d6_13433.jpg",
+      "video": "8ebf0e483cac48d6",
+      "frame": 13433,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          260.0,
+          148.0,
+          335.0,
+          239.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "8ebf0e483cac48d6_1213.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Blood - hematin\\8ebf0e483cac48d6_1213.jpg",
+      "video": "8ebf0e483cac48d6",
+      "frame": 1213,
+      "classes": [
+        "Blood - hematin"
+      ],
+      "boxes": [
+        [
+          233.0,
+          27.0,
+          284.0,
+          65.0
+        ]
+      ],
+      "split": "train"
+    },
+    {
+      "filename": "8ebf0e483cac48d6_13446.jpg",
+      "path": "<WORKSPACE>\\Fetal-congetinal-heart-disease-main-current-20261015\\data\\kvasir\\labelled_images\\Erosion\\8ebf0e483cac48d6_13446.jpg",
+      "video": "8ebf0e483cac48d6",
+      "frame": 13446,
+      "classes": [
+        "Erosion"
+      ],
+      "boxes": [
+        [
+          279.0,
+          168.0,
+          333.0,
+          267.0
+        ]
+      ],
+      "split": "train"
+    }
+  ],
+  "counts": {
+    "train": {
+      "images": 156,
+      "videos": 13
+    },
+    "val": {
+      "images": 36,
+      "videos": 3
+    },
+    "test": {
+      "images": 59,
+      "videos": 5
+    }
+  }
+}

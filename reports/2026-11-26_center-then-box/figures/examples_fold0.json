@@ -1,0 +1,47 @@
+{
+  "fold": 0,
+  "algo": "dqn",
+  "rule": "middle frame of each test video",
+  "examples": [
+    {
+      "name": "48579eec79784294_1606.jpg",
+      "video": "48579eec79784294",
+      "cls": "Foreign Body",
+      "centre_err_px": 255.87741088867188,
+      "rl_iou": 0.0,
+      "baseline_iou": 0.0
+    },
+    {
+      "name": "7a47e8eacea04e64_52157.jpg",
+      "video": "7a47e8eacea04e64",
+      "cls": "Ulcer",
+      "centre_err_px": 64.28257751464844,
+      "rl_iou": 0.0647483542561531,
+      "baseline_iou": 0.3071
+    },
+    {
+      "name": "7ad22d50ebaf4596_27506.jpg",
+      "video": "7ad22d50ebaf4596",
+      "cls": "Lymphangiectasia",
+      "centre_err_px": 6.184658527374268,
+      "rl_iou": 0.3330453336238861,
+      "baseline_iou": 0.7932
+    },
+    {
+      "name": "8ebf0e483cac48d6_13447.jpg",
+      "video": "8ebf0e483cac48d6",
+      "cls": "Erosion",
+      "centre_err_px": 24.041629791259766,
+      "rl_iou": 0.5435082912445068,
+      "baseline_iou": 0.6559
+    },
+    {
+      "name": "b2134f4a6f864613_21034.jpg",
+      "video": "b2134f4a6f864613",
+      "cls": "Angiectasia",
+      "centre_err_px": 10.0,
+      "rl_iou": 0.3420232832431793,
+      "baseline_iou": 0.3179
+    }
+  ]
+}

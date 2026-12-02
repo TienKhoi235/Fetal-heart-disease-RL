@@ -1,0 +1,6 @@
+{
+  "iteration": 1000,
+  "delta": 0.1,
+  "validation_net": 6,
+  "fallback": false
+}

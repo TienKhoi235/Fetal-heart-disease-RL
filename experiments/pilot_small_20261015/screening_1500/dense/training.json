@@ -1,0 +1,121 @@
+{
+  "method": "dense",
+  "curve": [
+    {
+      "n": 36,
+      "mean_iou": 0.03365646782681546,
+      "success_05": 0.0,
+      "hits_05": 0,
+      "video_macro_iou": 0.033656467826815466,
+      "per_video": {
+        "7ad22d50ebaf4596": {
+          "n": 12,
+          "mean_iou": 0.07993342534315385,
+          "success_05": 0.0
+        },
+        "b2134f4a6f864613": {
+          "n": 12,
+          "mean_iou": 0.004274022108843537,
+          "success_05": 0.0
+        },
+        "dac1e27f7e4d4ef5": {
+          "n": 12,
+          "mean_iou": 0.016761956028448998,
+          "success_05": 0.0
+        }
+      },
+      "episode": 0,
+      "steps": 0,
+      "updates": 0,
+      "seconds": 0.7894349098205566
+    },
+    {
+      "n": 36,
+      "mean_iou": 0.013305861047434194,
+      "success_05": 0.0,
+      "hits_05": 0,
+      "video_macro_iou": 0.013305861047434196,
+      "per_video": {
+        "7ad22d50ebaf4596": {
+          "n": 12,
+          "mean_iou": 0.039917583142302586,
+          "success_05": 0.0
+        },
+        "b2134f4a6f864613": {
+          "n": 12,
+          "mean_iou": 0.0,
+          "success_05": 0.0
+        },
+        "dac1e27f7e4d4ef5": {
+          "n": 12,
+          "mean_iou": 0.0,
+          "success_05": 0.0
+        }
+      },
+      "episode": 500,
+      "steps": 1513,
+      "updates": 315,
+      "seconds": 5.910839319229126
+    },
+    {
+      "n": 36,
+      "mean_iou": 0.01162954381614212,
+      "success_05": 0.0,
+      "hits_05": 0,
+      "video_macro_iou": 0.01162954381614212,
+      "per_video": {
+        "7ad22d50ebaf4596": {
+          "n": 12,
+          "mean_iou": 0.01460799618403365,
+          "success_05": 0.0
+        },
+        "b2134f4a6f864613": {
+          "n": 12,
+          "mean_iou": 0.02028063526439271,
+          "success_05": 0.0
+        },
+        "dac1e27f7e4d4ef5": {
+          "n": 12,
+          "mean_iou": 0.0,
+          "success_05": 0.0
+        }
+      },
+      "episode": 1000,
+      "steps": 2525,
+      "updates": 568,
+      "seconds": 10.007574081420898
+    },
+    {
+      "n": 36,
+      "mean_iou": 0.08500319489224388,
+      "success_05": 0.027777777777777776,
+      "hits_05": 1,
+      "video_macro_iou": 0.08500319489224388,
+      "per_video": {
+        "7ad22d50ebaf4596": {
+          "n": 12,
+          "mean_iou": 0.1344112201220686,
+          "success_05": 0.08333333333333333
+        },
+        "b2134f4a6f864613": {
+          "n": 12,
+          "mean_iou": 0.0986559803582663,
+          "success_05": 0.0
+        },
+        "dac1e27f7e4d4ef5": {
+          "n": 12,
+          "mean_iou": 0.021942384196396686,
+          "success_05": 0.0
+        }
+      },
+      "episode": 1500,
+      "steps": 3625,
+      "updates": 843,
+      "seconds": 14.605594635009766
+    }
+  ],
+  "best_episode": 1500,
+  "seconds": 14.611775398254395,
+  "demo_transitions": 0,
+  "episodes": 1500
+}

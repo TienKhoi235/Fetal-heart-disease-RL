@@ -1,0 +1,5 @@
+dense_demo ep 0 val IoU 0.034 success 0.0% step 0 updates 0 elapsed 2.5s
+dense_demo ep 2000 val IoU 0.109 success 2.8% step 9060 updates 2365 elapsed 52.7s
+dense_demo ep 4000 val IoU 0.105 success 2.8% step 17441 updates 4460 elapsed 100.1s
+dense_demo ep 6000 val IoU 0.100 success 2.8% step 25622 updates 6505 elapsed 143.5s
+TRAIN COMPLETE dense_demo

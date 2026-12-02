@@ -1,0 +1,5 @@
+# CPU-tested pair. For NVIDIA, install the matching CUDA wheels explicitly first.
+torch==2.7.1
+torchvision==0.22.1
+numpy>=1.26,<3
+Pillow>=10,<13

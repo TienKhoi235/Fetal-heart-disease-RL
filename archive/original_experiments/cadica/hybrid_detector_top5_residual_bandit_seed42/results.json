@@ -1,0 +1,271 @@
+{
+  "metadata": {
+    "architecture": "frozen_detector_topk_rl_bandit",
+    "top_k": 5,
+    "selected_on_validation": "detector_top1",
+    "best_stage": "top1",
+    "seed": 42,
+    "training_minutes": 1.27
+  },
+  "top1": {
+    "val": {
+      "frames": 120,
+      "positive_frames": 120,
+      "gt_boxes": 131,
+      "tp": 50,
+      "fp": 60,
+      "fn": 81,
+      "missing": 10,
+      "precision": 0.45454545454545453,
+      "recall": 0.3816793893129771,
+      "mean_positive_iou": 0.35355682677278916
+    },
+    "test": {
+      "frames": 40,
+      "positive_frames": 40,
+      "gt_boxes": 56,
+      "tp": 16,
+      "fp": 17,
+      "fn": 40,
+      "missing": 7,
+      "precision": 0.48484848484848486,
+      "recall": 0.2857142857142857,
+      "mean_positive_iou": 0.29086767248809337
+    }
+  },
+  "top_k_oracle_tp": {
+    "val": 68,
+    "test": 21
+  },
+  "selected_validation": {
+    "frames": 120,
+    "positive_frames": 120,
+    "gt_boxes": 131,
+    "tp": 50,
+    "fp": 60,
+    "fn": 81,
+    "missing": 10,
+    "precision": 0.45454545454545453,
+    "recall": 0.3816793893129771,
+    "mean_positive_iou": 0.35355682677278916
+  },
+  "selected_test": {
+    "frames": 40,
+    "positive_frames": 40,
+    "gt_boxes": 56,
+    "tp": 16,
+    "fp": 17,
+    "fn": 40,
+    "missing": 7,
+    "precision": 0.48484848484848486,
+    "recall": 0.2857142857142857,
+    "mean_positive_iou": 0.29086767248809337
+  },
+  "history": [
+    {
+      "stage": "imitation",
+      "epoch": 1,
+      "loss": 0.9258009430223898,
+      "val": {
+        "frames": 120,
+        "positive_frames": 120,
+        "gt_boxes": 131,
+        "tp": 47,
+        "fp": 63,
+        "fn": 84,
+        "missing": 10,
+        "precision": 0.42727272727272725,
+        "recall": 0.35877862595419846,
+        "mean_positive_iou": 0.3122267674965163
+      }
+    },
+    {
+      "stage": "imitation",
+      "epoch": 2,
+      "loss": 0.9123599815562149,
+      "val": {
+        "frames": 120,
+        "positive_frames": 120,
+        "gt_boxes": 131,
+        "tp": 43,
+        "fp": 67,
+        "fn": 88,
+        "missing": 10,
+        "precision": 0.39090909090909093,
+        "recall": 0.3282442748091603,
+        "mean_positive_iou": 0.2899682155655076
+      }
+    },
+    {
+      "stage": "imitation",
+      "epoch": 3,
+      "loss": 0.8614739193070268,
+      "val": {
+        "frames": 120,
+        "positive_frames": 120,
+        "gt_boxes": 131,
+        "tp": 38,
+        "fp": 72,
+        "fn": 93,
+        "missing": 10,
+        "precision": 0.34545454545454546,
+        "recall": 0.2900763358778626,
+        "mean_positive_iou": 0.2559679241385311
+      }
+    },
+    {
+      "stage": "imitation",
+      "epoch": 4,
+      "loss": 0.8769413841679203,
+      "val": {
+        "frames": 120,
+        "positive_frames": 120,
+        "gt_boxes": 131,
+        "tp": 37,
+        "fp": 73,
+        "fn": 94,
+        "missing": 10,
+        "precision": 0.33636363636363636,
+        "recall": 0.2824427480916031,
+        "mean_positive_iou": 0.27075707451440395
+      }
+    },
+    {
+      "stage": "imitation",
+      "epoch": 5,
+      "loss": 0.8124760320480425,
+      "val": {
+        "frames": 120,
+        "positive_frames": 120,
+        "gt_boxes": 131,
+        "tp": 35,
+        "fp": 75,
+        "fn": 96,
+        "missing": 10,
+        "precision": 0.3181818181818182,
+        "recall": 0.26717557251908397,
+        "mean_positive_iou": 0.23795456696922582
+      }
+    },
+    {
+      "stage": "imitation",
+      "epoch": 6,
+      "loss": 0.8182209937516727,
+      "val": {
+        "frames": 120,
+        "positive_frames": 120,
+        "gt_boxes": 131,
+        "tp": 38,
+        "fp": 72,
+        "fn": 93,
+        "missing": 10,
+        "precision": 0.34545454545454546,
+        "recall": 0.2900763358778626,
+        "mean_positive_iou": 0.2567591953634595
+      }
+    },
+    {
+      "stage": "bandit_rl",
+      "epoch": 1,
+      "loss": -1.605880715109464,
+      "val": {
+        "frames": 120,
+        "positive_frames": 120,
+        "gt_boxes": 131,
+        "tp": 32,
+        "fp": 78,
+        "fn": 99,
+        "missing": 10,
+        "precision": 0.2909090909090909,
+        "recall": 0.24427480916030533,
+        "mean_positive_iou": 0.21225537520561677
+      }
+    },
+    {
+      "stage": "bandit_rl",
+      "epoch": 2,
+      "loss": -1.6191711893688108,
+      "val": {
+        "frames": 120,
+        "positive_frames": 120,
+        "gt_boxes": 131,
+        "tp": 34,
+        "fp": 76,
+        "fn": 97,
+        "missing": 10,
+        "precision": 0.3090909090909091,
+        "recall": 0.2595419847328244,
+        "mean_positive_iou": 0.22309662363841198
+      }
+    },
+    {
+      "stage": "bandit_rl",
+      "epoch": 3,
+      "loss": -1.6391495140134587,
+      "val": {
+        "frames": 120,
+        "positive_frames": 120,
+        "gt_boxes": 131,
+        "tp": 34,
+        "fp": 76,
+        "fn": 97,
+        "missing": 10,
+        "precision": 0.3090909090909091,
+        "recall": 0.2595419847328244,
+        "mean_positive_iou": 0.22408475937360586
+      }
+    },
+    {
+      "stage": "bandit_rl",
+      "epoch": 4,
+      "loss": -1.6471518513311072,
+      "val": {
+        "frames": 120,
+        "positive_frames": 120,
+        "gt_boxes": 131,
+        "tp": 35,
+        "fp": 75,
+        "fn": 96,
+        "missing": 10,
+        "precision": 0.3181818181818182,
+        "recall": 0.26717557251908397,
+        "mean_positive_iou": 0.22246561707967583
+      }
+    },
+    {
+      "stage": "bandit_rl",
+      "epoch": 5,
+      "loss": -1.654874758504839,
+      "val": {
+        "frames": 120,
+        "positive_frames": 120,
+        "gt_boxes": 131,
+        "tp": 36,
+        "fp": 74,
+        "fn": 95,
+        "missing": 10,
+        "precision": 0.32727272727272727,
+        "recall": 0.2748091603053435,
+        "mean_positive_iou": 0.21936796220058266
+      }
+    },
+    {
+      "stage": "bandit_rl",
+      "epoch": 6,
+      "loss": -1.659967325608373,
+      "val": {
+        "frames": 120,
+        "positive_frames": 120,
+        "gt_boxes": 131,
+        "tp": 35,
+        "fp": 75,
+        "fn": 96,
+        "missing": 10,
+        "precision": 0.3181818181818182,
+        "recall": 0.26717557251908397,
+        "mean_positive_iou": 0.23272164887069569
+      }
+    }
+  ],
+  "predictions": []
+}

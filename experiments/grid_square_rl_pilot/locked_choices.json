@@ -1,0 +1,42 @@
+{
+  "grid": {
+    "epoch": 10,
+    "threshold": 0.3,
+    "validation": {
+      "n": 48,
+      "hits": 10,
+      "success": 0.2083333432674408,
+      "mean_iou": 0.28018468618392944
+    }
+  },
+  "rl": {
+    "dqn": {
+      "iteration": 1500,
+      "margin": 1.0,
+      "validation": {
+        "n": 48,
+        "hits": 12,
+        "success": 0.25,
+        "mean_iou": 0.26082906126976013,
+        "fixed": 3,
+        "broken": 1,
+        "net": 2
+      },
+      "fallback": false
+    },
+    "warm_dqn": {
+      "iteration": 0,
+      "margin": 0.5,
+      "validation": {
+        "n": 48,
+        "hits": 10,
+        "success": 0.2083333432674408,
+        "mean_iou": 0.28018468618392944,
+        "fixed": 0,
+        "broken": 0,
+        "net": 0
+      },
+      "fallback": true
+    }
+  }
+}

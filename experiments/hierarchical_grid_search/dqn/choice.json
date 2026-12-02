@@ -1,0 +1,10 @@
+{
+  "iteration": 0,
+  "margin": 0.5,
+  "validation": {
+    "n": 48,
+    "hits": 13,
+    "success": 0.2708333432674408,
+    "mean_iou": 0.23815791308879852
+  }
+}

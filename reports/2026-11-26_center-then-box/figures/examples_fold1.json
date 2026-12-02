@@ -1,0 +1,39 @@
+{
+  "fold": 1,
+  "algo": "dqn",
+  "rule": "middle frame of each test video",
+  "examples": [
+    {
+      "name": "0728084c8da942d9_28754.jpg",
+      "video": "0728084c8da942d9",
+      "cls": "Erosion",
+      "centre_err_px": 39.9061393737793,
+      "rl_iou": 0.27952659130096436,
+      "baseline_iou": 0.3417
+    },
+    {
+      "name": "131368cc17e44240_28982.jpg",
+      "video": "131368cc17e44240",
+      "cls": "Polyp",
+      "centre_err_px": 146.74127197265625,
+      "rl_iou": 0.010323792695999146,
+      "baseline_iou": 0.0298
+    },
+    {
+      "name": "2fc3db471f9d44c0_5448.jpg",
+      "video": "2fc3db471f9d44c0",
+      "cls": "Ulcer",
+      "centre_err_px": 10.547511100769043,
+      "rl_iou": 0.6370231509208679,
+      "baseline_iou": 0.8488
+    },
+    {
+      "name": "64440803f87b4843_18752.jpg",
+      "video": "64440803f87b4843",
+      "cls": "Angiectasia",
+      "centre_err_px": 18.74166488647461,
+      "rl_iou": 0.5213422775268555,
+      "baseline_iou": 0.4105
+    }
+  ]
+}

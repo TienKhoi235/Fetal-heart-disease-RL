@@ -1,0 +1,5 @@
+dense ep 0 val IoU 0.034 success 0.0% step 0 updates 0 elapsed 0.8s
+dense ep 500 val IoU 0.013 success 0.0% step 1513 updates 315 elapsed 5.9s
+dense ep 1000 val IoU 0.012 success 0.0% step 2525 updates 568 elapsed 10.0s
+dense ep 1500 val IoU 0.085 success 2.8% step 3625 updates 843 elapsed 14.6s
+TRAIN COMPLETE dense

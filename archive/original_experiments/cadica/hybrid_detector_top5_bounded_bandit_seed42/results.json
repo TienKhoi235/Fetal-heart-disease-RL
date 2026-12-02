@@ -1,0 +1,203 @@
+{
+  "metadata": {
+    "architecture": "frozen_detector_topk_rl_bandit",
+    "top_k": 5,
+    "selected_on_validation": "detector_top1",
+    "best_stage": "top1",
+    "seed": 42,
+    "training_minutes": 1.19
+  },
+  "top1": {
+    "val": {
+      "frames": 120,
+      "positive_frames": 120,
+      "gt_boxes": 131,
+      "tp": 50,
+      "fp": 60,
+      "fn": 81,
+      "missing": 10,
+      "precision": 0.45454545454545453,
+      "recall": 0.3816793893129771,
+      "mean_positive_iou": 0.35355682677278916
+    },
+    "test": {
+      "frames": 40,
+      "positive_frames": 40,
+      "gt_boxes": 56,
+      "tp": 16,
+      "fp": 17,
+      "fn": 40,
+      "missing": 7,
+      "precision": 0.48484848484848486,
+      "recall": 0.2857142857142857,
+      "mean_positive_iou": 0.29086767248809337
+    }
+  },
+  "top_k_oracle_tp": {
+    "val": 68,
+    "test": 21
+  },
+  "selected_validation": {
+    "frames": 120,
+    "positive_frames": 120,
+    "gt_boxes": 131,
+    "tp": 50,
+    "fp": 60,
+    "fn": 81,
+    "missing": 10,
+    "precision": 0.45454545454545453,
+    "recall": 0.3816793893129771,
+    "mean_positive_iou": 0.35355682677278916
+  },
+  "selected_test": {
+    "frames": 40,
+    "positive_frames": 40,
+    "gt_boxes": 56,
+    "tp": 16,
+    "fp": 17,
+    "fn": 40,
+    "missing": 7,
+    "precision": 0.48484848484848486,
+    "recall": 0.2857142857142857,
+    "mean_positive_iou": 0.29086767248809337
+  },
+  "history": [
+    {
+      "stage": "imitation",
+      "epoch": 1,
+      "loss": 0.9464262310782663,
+      "val": {
+        "frames": 120,
+        "positive_frames": 120,
+        "gt_boxes": 131,
+        "tp": 50,
+        "fp": 60,
+        "fn": 81,
+        "missing": 10,
+        "precision": 0.45454545454545453,
+        "recall": 0.3816793893129771,
+        "mean_positive_iou": 0.34614778716738026
+      }
+    },
+    {
+      "stage": "imitation",
+      "epoch": 2,
+      "loss": 0.8956560887471091,
+      "val": {
+        "frames": 120,
+        "positive_frames": 120,
+        "gt_boxes": 131,
+        "tp": 48,
+        "fp": 62,
+        "fn": 83,
+        "missing": 10,
+        "precision": 0.43636363636363634,
+        "recall": 0.366412213740458,
+        "mean_positive_iou": 0.33652133255576094
+      }
+    },
+    {
+      "stage": "imitation",
+      "epoch": 3,
+      "loss": 0.8773321338201543,
+      "val": {
+        "frames": 120,
+        "positive_frames": 120,
+        "gt_boxes": 131,
+        "tp": 49,
+        "fp": 61,
+        "fn": 82,
+        "missing": 10,
+        "precision": 0.44545454545454544,
+        "recall": 0.37404580152671757,
+        "mean_positive_iou": 0.3409299513635536
+      }
+    },
+    {
+      "stage": "imitation",
+      "epoch": 4,
+      "loss": 0.8759323433940969,
+      "val": {
+        "frames": 120,
+        "positive_frames": 120,
+        "gt_boxes": 131,
+        "tp": 48,
+        "fp": 62,
+        "fn": 83,
+        "missing": 10,
+        "precision": 0.43636363636363634,
+        "recall": 0.366412213740458,
+        "mean_positive_iou": 0.3366815388823549
+      }
+    },
+    {
+      "stage": "bandit_rl",
+      "epoch": 1,
+      "loss": -1.466140399099854,
+      "val": {
+        "frames": 120,
+        "positive_frames": 120,
+        "gt_boxes": 131,
+        "tp": 48,
+        "fp": 62,
+        "fn": 83,
+        "missing": 10,
+        "precision": 0.43636363636363634,
+        "recall": 0.366412213740458,
+        "mean_positive_iou": 0.32828912818804384
+      }
+    },
+    {
+      "stage": "bandit_rl",
+      "epoch": 2,
+      "loss": -1.4716840647674947,
+      "val": {
+        "frames": 120,
+        "positive_frames": 120,
+        "gt_boxes": 131,
+        "tp": 48,
+        "fp": 62,
+        "fn": 83,
+        "missing": 10,
+        "precision": 0.43636363636363634,
+        "recall": 0.366412213740458,
+        "mean_positive_iou": 0.33230805229395627
+      }
+    },
+    {
+      "stage": "bandit_rl",
+      "epoch": 3,
+      "loss": -1.4759801740012128,
+      "val": {
+        "frames": 120,
+        "positive_frames": 120,
+        "gt_boxes": 131,
+        "tp": 48,
+        "fp": 62,
+        "fn": 83,
+        "missing": 10,
+        "precision": 0.43636363636363634,
+        "recall": 0.366412213740458,
+        "mean_positive_iou": 0.32831353476891917
+      }
+    },
+    {
+      "stage": "bandit_rl",
+      "epoch": 4,
+      "loss": -1.4804626882098066,
+      "val": {
+        "frames": 120,
+        "positive_frames": 120,
+        "gt_boxes": 131,
+        "tp": 48,
+        "fp": 62,
+        "fn": 83,
+        "missing": 10,
+        "precision": 0.43636363636363634,
+        "recall": 0.366412213740458,
+        "mean_positive_iou": 0.32831353476891917
+      }
+    }
+  ],
+  "predictions": []
+}

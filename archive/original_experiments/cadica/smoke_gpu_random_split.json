@@ -1,0 +1,39 @@
+{
+  "status": "passed",
+  "purpose": "preflight_only_not_accuracy",
+  "torch": "2.7.1+cu128",
+  "cuda_runtime": "12.8",
+  "gpu": "NVIDIA GeForce RTX 5050",
+  "mixed_precision": "float16",
+  "peak_allocated_mib": 972.27685546875,
+  "peak_reserved_mib": 1026.0,
+  "elapsed_seconds": 1.9552371000027051,
+  "updates": [
+    {
+      "frame_path": "selectedVideos\\p1\\v10\\input\\p1_v10_00014.png",
+      "annotation_status": "positive",
+      "ground_truth_boxes": 1,
+      "loss": 1.1643953323364258,
+      "gradient_norm_before_clip": 24.428714752197266,
+      "loss_components": {
+        "loss_classifier": 0.8576512336730957,
+        "loss_box_reg": 0.0021423231810331345,
+        "loss_objectness": 0.2979888319969177,
+        "loss_rpn_box_reg": 0.006613054312765598
+      }
+    },
+    {
+      "frame_path": "selectedVideos\\p1\\v1\\input\\p1_v1_00026.png",
+      "annotation_status": "negative",
+      "ground_truth_boxes": 0,
+      "loss": 0.7605918645858765,
+      "gradient_norm_before_clip": 10.449707984924316,
+      "loss_components": {
+        "loss_classifier": 0.7414193153381348,
+        "loss_box_reg": 0.0,
+        "loss_objectness": 0.019172560423612595,
+        "loss_rpn_box_reg": 0.0
+      }
+    }
+  ]
+}

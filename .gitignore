@@ -1,0 +1,15 @@
+# Model weights and cached features (reproducible by re-running the scripts)
+*.pt
+*.pth
+*.h5
+*.npz
+*.npy
+*.tar
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+# Data and pretrained models not distributed here (see datasets/README.md)
+datasets/cadica/
+datasets/kvasir_capsule/original_archives/
+models/pretrained/

@@ -1,0 +1,7 @@
+ORIGINAL TRAIN FUNCTION <WORKSPACE>\Fetal-congetinal-heart-disease-main-current-20261015\vg_fixmiss3.py
+temporal0 iter 0 VAL fixed 0 broken 0 net +0 delta 0.10 | chưa học
+temporal0 iter 250 VAL fixed 5 broken 0 net +5 delta 0.00 | eps 0.38 | return TB 0.69 | 8s
+temporal0 iter 500 VAL fixed 6 broken 2 net +4 delta 0.25 | eps 0.05 | return TB 1.26 | 17s
+temporal0 iter 750 VAL fixed 7 broken 3 net +4 delta 0.10 | eps 0.05 | return TB 1.42 | 27s
+temporal0 iter 1000 VAL fixed 7 broken 1 net +6 delta 0.10 | eps 0.05 | return TB 1.40 | 36s
+TRAIN COMPLETE temporal0

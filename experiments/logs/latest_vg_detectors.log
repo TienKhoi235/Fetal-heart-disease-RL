@@ -1,0 +1,16 @@
+DETECTOR main epoch 1/3 loss 0.271 elapsed 22.3s
+DETECTOR main epoch 2/3 loss 0.191 elapsed 41.8s
+DETECTOR main epoch 3/3 loss 0.154 elapsed 61.3s
+DETECTOR oof0 epoch 1/3 loss 0.303 elapsed 15.0s
+DETECTOR oof0 epoch 2/3 loss 0.207 elapsed 29.6s
+DETECTOR oof0 epoch 3/3 loss 0.181 elapsed 44.3s
+DETECTOR oof1 epoch 1/3 loss 0.261 elapsed 15.1s
+DETECTOR oof1 epoch 2/3 loss 0.197 elapsed 29.7s
+DETECTOR oof1 epoch 3/3 loss 0.160 elapsed 44.4s
+DETECTOR oof2 epoch 1/3 loss 0.282 elapsed 15.2s
+DETECTOR oof2 epoch 2/3 loss 0.173 elapsed 29.9s
+DETECTOR oof2 epoch 3/3 loss 0.137 elapsed 44.6s
+DETECTOR oof3 epoch 1/3 loss 0.275 elapsed 15.1s
+DETECTOR oof3 epoch 2/3 loss 0.182 elapsed 29.7s
+DETECTOR oof3 epoch 3/3 loss 0.165 elapsed 44.4s
+DETECTORS COMPLETE

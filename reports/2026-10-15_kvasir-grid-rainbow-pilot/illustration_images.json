@@ -1,0 +1,62 @@
+{
+  "validation": [
+    {
+      "index": 65,
+      "filename": "7ad22d50ebaf4596_27594.jpg",
+      "classes": [
+        "Lymphangiectasia"
+      ]
+    },
+    {
+      "index": 77,
+      "filename": "b2134f4a6f864613_21036.jpg",
+      "classes": [
+        "Angiectasia"
+      ]
+    },
+    {
+      "index": 89,
+      "filename": "dac1e27f7e4d4ef5_3391.jpg",
+      "classes": [
+        "Erosion"
+      ]
+    }
+  ],
+  "test": [
+    {
+      "index": 41,
+      "filename": "0531325b64674948_240.jpg",
+      "classes": [
+        "Erosion"
+      ]
+    },
+    {
+      "index": 6,
+      "filename": "64440803f87b4843_18547.jpg",
+      "classes": [
+        "Angiectasia"
+      ]
+    },
+    {
+      "index": 53,
+      "filename": "8885668afb844852_8210.jpg",
+      "classes": [
+        "Foreign Body"
+      ]
+    },
+    {
+      "index": 17,
+      "filename": "ad91cf7ca91440aa_5956.jpg",
+      "classes": [
+        "Angiectasia"
+      ]
+    },
+    {
+      "index": 29,
+      "filename": "fb86bc87d3874cd7_686.jpg",
+      "classes": [
+        "Erosion"
+      ]
+    }
+  ]
+}

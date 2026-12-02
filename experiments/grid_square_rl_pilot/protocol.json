@@ -1,0 +1,26 @@
+{
+  "grid": 14,
+  "cell_px": 24,
+  "thresholds": [
+    0.3,
+    0.5,
+    0.7
+  ],
+  "rl_margins": [
+    0.0,
+    0.1,
+    0.25,
+    0.5,
+    1.0
+  ],
+  "grid_epochs": 80,
+  "rl_iters": 1500,
+  "warm_steps": 400,
+  "seed": 0,
+  "selection": "validation hits, then mean IoU; earliest exact tie; no test tuning",
+  "normalization": "RL train only",
+  "encoder": "frozen ImageNet ResNet18 layer2+layer3",
+  "train": 143,
+  "val": 48,
+  "test": 52
+}

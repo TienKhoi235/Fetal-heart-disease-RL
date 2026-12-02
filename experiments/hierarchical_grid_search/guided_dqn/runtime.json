@@ -1,0 +1,5 @@
+{
+  "seconds": 41.13338017463684,
+  "dqn_iterations": 2000,
+  "warm_updates": 400
+}

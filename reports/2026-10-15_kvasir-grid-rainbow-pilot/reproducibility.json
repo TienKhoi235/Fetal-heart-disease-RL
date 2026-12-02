@@ -1,0 +1,17 @@
+{
+  "versions": {
+    "torch": "2.7.1+cu128",
+    "torchvision": "0.22.1+cu128",
+    "numpy": "2.3.5",
+    "Pillow": "12.3.0",
+    "h5py": "3.16.0",
+    "matplotlib": "3.11.2"
+  },
+  "source_sha256": {
+    "rl_localize_grid.py": "7ce5ea75b1cf9de37a088133068c1c218bf213f2fc39c73dcc9ac5b9d2bbc296",
+    "pilot_kvasir_rl.py": "271e8f5a17a2360a485c27a9c1cebc59c3103a8daf2470ba72f02911fab1ac6f",
+    "report_pilot_kvasir.py": "b345c81ed26959d3ac0e511e48928fb7db00473dfbbe818b214ea89e26f41d14"
+  },
+  "gpu": "NVIDIA GeForce RTX 5050",
+  "seed": 0
+}

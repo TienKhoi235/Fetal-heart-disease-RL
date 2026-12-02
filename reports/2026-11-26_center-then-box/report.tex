@@ -1,0 +1,199 @@
+% Biên dịch bằng pdfLaTeX (Overleaf: Menu -> Compiler -> pdfLaTeX). Thư mục figures/ nằm cạnh tệp này.
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T5]{fontenc}
+\usepackage[vietnamese]{babel}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage{amsmath,amssymb,graphicx,booktabs,float,caption}
+\usepackage[hidelinks]{hyperref}
+\captionsetup{font=small,labelfont=bf}
+\setlength{\parskip}{4pt}
+
+\title{\textbf{Định vị tổn thương trên Kvasir Capsule:\\học tăng cường so với học có giám sát}\\[3pt]\large Báo cáo tiến độ}
+\author{Nhóm nghiên cứu khoa học}
+\date{26/11/2026}
+
+\begin{document}
+\maketitle
+\vspace{-1.2em}
+
+\section{Tóm tắt}
+Em thử nghiệm định vị tổn thương trên bộ Kvasir Capsule. Với mỗi ảnh nội soi có tổn thương, mô hình phải đưa ra một
+bounding box, và em tính là đúng khi box đó có $\mathrm{IoU}\ge0{,}5$ so với box chuẩn (GT). Dữ liệu gồm 4.224 ảnh có box,
+lấy từ 21 video thuộc 9 loại bệnh. Kết quả chính được đo bằng kiểm định chéo 5 phần chia theo video, nghĩa là mô hình
+luôn được kiểm tra trên những video nó chưa thấy lúc huấn luyện.
+
+Em so sánh một mô hình học có giám sát (gọi là baseline) với một chuỗi học tăng cường (RL) gồm hai agent: agent thứ nhất
+tìm tâm tổn thương, agent thứ hai chỉnh kích thước box quanh tâm đó. Hai agent được huấn luyện bằng DQN và PCL. Chuỗi thuần
+RL đạt 39{,}0\%, thấp hơn baseline (41{,}1\%) một chút. Kết quả tốt nhất hiện có là 45{,}7\%, thu được khi ghép tâm của ba
+mô hình theo đồng thuận rồi để agent RL chỉnh kích thước. Mục~\ref{sec:why} giải thích vì sao agent chỉnh box của RL chưa
+cho kết quả tốt: khi được cho tâm đúng thì nó làm tốt hơn baseline, nhưng nó phụ thuộc hoàn toàn vào tâm được đưa vào.
+
+\section{Các phương pháp}
+\subsection{Baseline có giám sát hoạt động thế nào}
+Baseline là một mạng kiểu CenterNet. Phần thân là ResNet18 đã huấn luyện trước trên ImageNet, nối với FPN. Mạng nhìn toàn
+bộ ảnh một lần và chia ảnh thành lưới $84\times84$ ô, mỗi ô rộng 4 pixel. Với mỗi ô, mạng dự đoán ba thứ. Thứ nhất là
+heatmap, tức xác suất ô đó là tâm của tổn thương; phần này học bằng focal loss, với đích là một đốm Gaussian đặt quanh tâm
+GT. Thứ hai là phần lẻ của tâm bên trong ô, để vị trí tâm mịn hơn 4 pixel. Thứ ba là $\log$ của chiều rộng và chiều cao
+box. Hai phần sau học bằng L1.
+
+Khi suy luận, em lấy ô có heatmap cao nhất làm tâm rồi đọc chiều rộng và chiều cao tại ô đó để ra box. Baseline không có
+chính sách và không có bước di chuyển nào.
+
+\subsection{Chuỗi RL gồm hai agent nối tiếp}
+Agent tìm tâm là một điểm di chuyển trên ảnh. Nó có bốn hành động là sang trái, sang phải, lên và xuống, và không có hành
+động dừng. Bước đi có ba mức: 32, 12 rồi 4 pixel. Khi agent bắt đầu đi qua đi lại một chỗ, hoặc khi dùng hết số bước cho
+phép ở một mức, môi trường tự chuyển nó sang mức bước nhỏ hơn. Hết mức cuối thì lượt đi kết thúc và vị trí lúc đó là tâm
+dự đoán. Phần thưởng ở mỗi bước là quãng đường rút ngắn được tới tâm GT, chia cho cỡ bước và cắt về $[-1,1]$.
+
+Agent chỉnh box nhận tâm đó và giữ nguyên, chỉ thay đổi kích thước. Bốn hành động của nó là làm box hẹp lại, rộng ra,
+thấp xuống hoặc cao lên. Mỗi bước nhân cạnh box với khoảng $1{,}43$, $1{,}13$ hoặc $1{,}04$ lần, tùy đang ở mức thô, vừa
+hay mịn. Phần thưởng là mức tăng của $\log\mathrm{IoU}$ chia cho độ dài bước. Nếu box còn nằm lọt trong tổn thương mà
+được nới ra thì phần thưởng gần $+1$. Nếu box đã trùm quá tổn thương mà vẫn nới tiếp thì phần thưởng gần $-1$, vì phần
+nền lấy thừa làm IoU giảm. Nhờ vậy việc lấy thừa nền tự động bị phạt.
+
+Cả hai agent đều không được nhìn nhãn. Chúng quan sát các cửa sổ đặc trưng lấy quanh vị trí hoặc quanh box hiện tại, dùng
+một mạng $Q_\theta$ đặt trên ResNet18 + FPN, và chỉ học từ phần thưởng.
+
+\subsection{Thuật toán và chính sách}
+DQN và PCL đều là phương pháp dựa trên giá trị. Không có mạng chính sách riêng, chính sách được đọc thẳng từ mạng
+$Q_\theta$. Mạng được tối ưu bằng một loss kiểu sai phân thời gian (TD) với bộ tối ưu AdamW. Em không dùng policy
+gradient hay MCTS. Bảng~\ref{tab:algo} tóm tắt hai thuật toán.
+
+\begin{table}[H]\centering
+\caption{Hai thuật toán RL được so sánh (cùng mạng, cùng dữ liệu, cùng 3.000 vòng cập nhật).}\label{tab:algo}
+\begin{tabular}{p{3.2cm}p{5.6cm}p{5.6cm}}\toprule
+ & DQN (Double + Dueling) & PCL (Path Consistency Learning)\\\midrule
+Chính sách khi học & $\varepsilon$-greedy: xác suất $\varepsilon$ chọn ngẫu nhiên, còn lại chọn $\arg\max_a Q$;
+$\varepsilon$: $1{,}0\to0{,}05$ & Softmax: $\pi(a|s)\propto e^{Q(s,a)/\tau}$, $\tau=0{,}05$; khai phá bằng entropy\\
+Loss & TD một bước: $Q(s,a)\leftarrow r+\gamma\,Q_{\text{đích}}(s',\arg\max_{a'}Q(s',a'))$ &
+Nhất quán trên đoạn 5 bước: $V(s_t)=\sum_{j<5}\gamma^j(r_{t+j}-\tau\log\pi)+\gamma^5V(s_{t+5})$\\
+Mạng đích & Có, đồng bộ mỗi 200 vòng & Không cần\\
+Chính sách khi chạy thật & Tham lam theo $Q$ & Tham lam theo $Q$\\\bottomrule
+\end{tabular}\end{table}
+
+Trong PCL, $V(s)=\tau\log\sum_a e^{Q(s,a)/\tau}$. Hệ số chiết khấu $\gamma=0{,}9$ dùng cho cả hai thuật toán.
+
+Nói nôm na, DQN thỉnh thoảng đi bừa một bước để khám phá, rồi sửa điểm $Q$ sau từng bước. PCL thì chọn hướng theo mức tự
+tin của chính nó: hướng nào điểm cao thì hay được chọn hơn, hướng điểm thấp vẫn có cơ hội nhỏ. Nó sửa điểm cho cả một
+đoạn 5 bước cùng lúc.
+
+\section{Kết quả}
+Các con số dưới đây gộp cả 5 phần, tức 4.224 ảnh và mỗi ảnh làm ảnh kiểm tra đúng một lần. Mỗi cấu hình mới chạy một seed.
+
+\subsection{Bước tìm tâm}
+\begin{table}[H]\centering
+\caption{Chất lượng tâm. Cột ``Đúng với cỡ GT'' đặt một box có kích thước của GT tại tâm dự đoán rồi xét
+$\mathrm{IoU}\ge0{,}5$, nên chỉ phản ánh chất lượng của tâm.}\label{tab:centre}
+\begin{tabular}{lrr}\toprule
+Phương pháp & Đúng với cỡ GT & Tâm lệch $\le8$ px\\\midrule
+Baseline có giám sát & 58{,}0\% & 31{,}0\%\\
+RL, DQN ($\varepsilon$-greedy) & 58{,}0\% & 21{,}9\%\\
+RL, PCL (softmax) & 56{,}8\% & 24{,}6\%\\
+Ghép 3 mô hình theo đồng thuận & \textbf{62{,}3\%} & \textbf{33{,}9\%}\\\bottomrule
+\end{tabular}\end{table}
+
+Ở mức tìm đúng vùng tổn thương, hai agent RL ngang với baseline (58{,}0\% và 56{,}8\% so với 58{,}0\%). Khi đòi tâm lệch
+không quá 8 pixel thì baseline tốt hơn rõ: 31{,}0\% so với 21{,}9\% của DQN và 24{,}6\% của PCL.
+
+DQN và PCL gần như tương đương. DQN hơn ở 3 phần, PCL hơn ở 2 phần. PCL kết thúc lượt đi gọn hơn, khoảng 14 bước, còn
+DQN cần từ 14 đến 19 bước.
+
+Ba mô hình này sai ở những ảnh khác nhau, nên em thử ghép chúng lại. Cách ghép như sau: tìm nhóm tâm đông nhất nằm trong
+vòng 16 pixel của nhau và lấy trung bình của nhóm; nếu không có hai mô hình nào đồng thuận thì dùng tâm của baseline. Cách
+này nâng tỉ lệ đúng tâm lên 62{,}3\%.
+
+\subsection{Box hoàn chỉnh}
+\begin{table}[H]\centering
+\caption{Tỉ lệ box đúng ($\mathrm{IoU}\ge0{,}5$) khi đổi nguồn của tâm và nguồn của kích thước.}\label{tab:box}
+\begin{tabular}{lrr}\toprule
+Nguồn tâm & Kích thước của baseline & Kích thước của agent RL (DQN)\\\midrule
+Baseline & 41{,}1\%~(baseline thuần) & 41{,}7\%\\
+Agent DQN & 33{,}4\% & 39{,}0\%~(chuỗi thuần RL)\\
+Ghép 3 mô hình theo đồng thuận & 43{,}0\% & \textbf{45{,}7\%}\\\midrule
+Tâm GT (chỉ để chẩn đoán) & 57{,}0\% & 70{,}1\%\\\bottomrule
+\end{tabular}\end{table}
+
+Baseline thuần đạt 41{,}1\% và chuỗi thuần RL đạt 39{,}0\%. Chuỗi box của PCL chưa chạy xong, nên các số RL trong
+bảng~\ref{tab:box} là của DQN.
+
+Từ bảng này em rút ra hai điều. Với cùng một nguồn tâm, kích thước do agent RL chỉnh luôn cho kết quả cao hơn kích thước
+của baseline. Tâm ghép theo đồng thuận lại tốt hơn tâm của từng mô hình, nên tổ hợp tâm ghép cộng kích thước RL cho kết
+quả cao nhất, 45{,}7\%. Riêng ở những ảnh mà cả ba mô hình đồng thuận về tâm (37{,}3\% số ảnh), box đúng tới 76{,}9\%.
+
+Kết quả dao động mạnh giữa các phần. Baseline đạt lần lượt 34{,}1 / 46{,}0 / 32{,}5 / 63{,}3 / 26{,}6\%, còn tổ hợp tốt
+nhất đạt 30{,}9 / 61{,}5 / 32{,}8 / 71{,}0 / 24{,}4\%, tức hơn baseline ở 3 phần và kém ở 2 phần.
+
+\subsection{Kiểm tra trong cùng video}
+Em cũng thử một cách chia khác để xem việc thiếu video ảnh hưởng tới đâu. Với mỗi video và mỗi loại bệnh, 65\% số frame
+đầu dùng để huấn luyện và 20\% frame cuối dùng để kiểm tra. Cách chia này chỉ đo khả năng với những ca mô hình đã gặp, nên
+không thay được kết quả trên video mới.
+
+Khi đó tỉ lệ đúng tâm tăng lên 85{,}4\% với baseline, 72{,}3\% với DQN và 76{,}7\% với PCL. Box của baseline tăng từ
+41{,}1\% lên 72{,}7\%. Như vậy phần lớn sai số ở kết quả chính đến từ việc dữ liệu có quá ít video.
+
+\section{Hình minh họa}
+Các ảnh dưới đây là frame giữa của từng video kiểm tra. Em lấy theo quy tắc cố định này, nên trong hình có cả những ca sai.
+
+\begin{figure}[H]\centering
+\includegraphics[width=\textwidth]{figures/baseline_vs_rl_fold1.png}
+\caption{Baseline (hàng trên) và chuỗi RL (hàng dưới) trên cùng ảnh, phần 1. Ở hàng trên, heatmap được phủ lên ảnh, dấu X
+là đỉnh heatmap (tâm) và khung xanh dương là box. Ở hàng dưới, đường đỏ, cam, vàng là các bước 32, 12, 4 pixel của agent
+tìm tâm đi từ giữa ảnh, ngôi sao là tâm, khung đỏ là box sau khi agent thứ hai chỉnh kích thước. Khung xanh lá là GT.}\label{fig:compare}
+\end{figure}
+
+\begin{figure}[H]\centering
+\includegraphics[width=\textwidth]{figures/size_search_fold0.png}
+\caption{Agent RL chỉnh box quanh tâm đã tìm (phần 0). Nét chấm trắng là box xuất phát, nét đứt là box sau mức thô và mức
+vừa, nét đỏ liền là box cuối, xanh lá là GT. Ở ảnh thứ nhất và thứ hai, tâm nằm ngoài tổn thương nên box không thể đúng dù
+chỉnh thế nào. Ở ảnh thứ ba, tâm đúng nhưng box bị nới quá rộng.}\label{fig:size}
+\end{figure}
+
+\section{Vì sao RL điều chỉnh box chưa tốt}\label{sec:why}
+Khi được cho tâm đúng, agent chỉnh box đạt 70{,}1\%, cao hơn đầu ra kích thước của baseline (57{,}0\%). Vậy mà chuỗi RL
+vẫn thua baseline, 39{,}0\% so với 41{,}1\%. Em thấy có các nguyên nhân sau.
+
+Nguyên nhân lớn nhất là box phụ thuộc hoàn toàn vào tâm, trong khi tâm của agent hay lệch. Bảng~\ref{tab:err} cho thấy
+box gần như chỉ đúng khi tâm lệch dưới 16 pixel. Có tới 43{,}2\% số ảnh tâm lệch trên 32 pixel, và ở nhóm này box chỉ
+đúng 2{,}7\%.
+
+\begin{table}[H]\centering
+\caption{Chuỗi DQN: tỉ lệ box đúng theo sai số của tâm.}\label{tab:err}
+\begin{tabular}{lrrr}\toprule
+Sai số tâm & Tỉ lệ ảnh & Box đúng & Box đúng nếu cho tâm GT\\\midrule
+Dưới 8 px & 17{,}8\% & 80{,}4\% & 82{,}1\%\\
+Từ 8 đến 16 px & 24{,}2\% & 73{,}9\% & 85{,}0\%\\
+Từ 16 đến 32 px & 14{,}8\% & 38{,}1\% & 85{,}1\%\\
+Trên 32 px & 43{,}2\% & 2{,}7\% & 51{,}8\%\\\bottomrule
+\end{tabular}\end{table}
+
+Thứ hai, agent chỉ đổi được chiều rộng và chiều cao chứ không dịch được box. Một khi tâm đã lệch, muốn phủ được tổn thương
+thì phải nới box ra cả hai phía, kéo theo nhiều nền và IoU thấp (hình~\ref{fig:size}). Sai số của bước tìm tâm vì thế
+không sửa được ở bước chỉnh box.
+
+Thứ ba, điều kiện lúc học khác lúc dùng. Khi huấn luyện, em cho tâm lệch tối đa 30\% cạnh box. Trên tập kiểm tra có
+43{,}3\% số ảnh mà tâm lệch nhiều hơn mức đó, tức agent gặp tình huống nó chưa từng được luyện.
+
+Thứ tư là nhóm tổn thương lớn hoặc lan tỏa (Blood-fresh, Polyp, Foreign Body). Ngay cả khi cho tâm GT, agent chỉ đúng
+42{,}1\% ở nhóm này, so với 82{,}3\% ở nhóm tổn thương khu trú. Mỗi lớp trong nhóm chỉ có 1 hoặc 2 video, nên mô hình hầu
+như không được thấy chúng lúc học.
+
+Thứ năm, agent học thuộc các video huấn luyện. Với tâm GT nó đạt từ 92 đến 97\% trên tập huấn luyện nhưng chỉ 70{,}1\%
+trên video mới. Số ca đúng trên validation cũng dao động mạnh giữa các lần đo, ví dụ ở phần 0 là từ 349 đến 650 trên 1.092
+ảnh, nên checkpoint được chọn phần nào do may rủi.
+
+Cuối cùng, RL không có thêm thông tin nào so với baseline, vì phần thưởng được tính từ chính nhãn GT. Baseline nhận nhãn
+ở cả 7.056 ô của ảnh trong mỗi lần cập nhật. Agent chỉ nhận phần thưởng ở vài vị trí nó đã đi qua, và phải đi đúng liên
+tiếp hàng chục bước. Em đã thử cho PCL chạy dài gấp đôi nhưng kết quả chỉ tăng 1{,}7 điểm.
+
+Em cũng đã kiểm tra xem vấn đề có nằm ở khâu khai phá không. Hai cách khai phá khác hẳn nhau là $\varepsilon$-greedy và
+entropy cho kết quả tương đương, nên em cho rằng khai phá không phải là chỗ nghẽn.
+
+\section{Hạn chế và hướng tiếp theo}
+Các kết quả trên mới chạy một seed cho mỗi cấu hình. Em mới đánh giá trên ảnh có tổn thương, mỗi ảnh một box, và chưa có
+thí nghiệm nào trên siêu âm tim thai.
+
+Bước tiếp theo em dự định cho agent chỉnh box được dịch cả vị trí và luyện nó với sai số tâm thực tế, dùng đỉnh heatmap
+của baseline làm điểm xuất phát cho agent tìm tâm, chạy nhiều seed và ghép nhiều mô hình hơn, và bổ sung dữ liệu có nhiều
+video độc lập.
+\end{document}

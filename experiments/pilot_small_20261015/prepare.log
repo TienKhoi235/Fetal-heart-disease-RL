@@ -1,0 +1,7 @@
+MANIFEST {'train': {'images': 156, 'videos': 13}, 'val': {'images': 36, 'videos': 3}, 'test': {'images': 59, 'videos': 5}}
+DETECTOR epoch 1 loss 0.293 val IoU 0.118 success 11.1% elapsed 31.6s
+DETECTOR epoch 2 loss 0.203 val IoU 0.279 success 33.3% elapsed 60.5s
+DETECTOR epoch 3 loss 0.163 val IoU 0.366 success 44.4% elapsed 88.2s
+DETECTOR epoch 4 loss 0.146 val IoU 0.344 success 47.2% elapsed 118.7s
+DETECTOR epoch 5 loss 0.130 val IoU 0.326 success 38.9% elapsed 151.2s
+PREPARE COMPLETE

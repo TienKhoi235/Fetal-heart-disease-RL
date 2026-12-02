@@ -1,0 +1,35 @@
+{
+  "method": "hierarchical overlapping square-window search",
+  "depth": 4,
+  "side_lengths": [
+    336,
+    168,
+    84,
+    42,
+    21
+  ],
+  "nodes": 1245,
+  "actions": 11,
+  "horizon": 12,
+  "feature": "frozen ImageNet ResNet18, each original-image crop resized to 112; layer3 spatial + layer4 global",
+  "seed": 0,
+  "train": 143,
+  "validation": 48,
+  "test": 52,
+  "iterations": 2000,
+  "variants": [
+    "dqn",
+    "guided_dqn"
+  ],
+  "margins": [
+    0.0,
+    0.1,
+    0.25,
+    0.5
+  ],
+  "selection": "validation hits, then mean IoU; earliest tie",
+  "teacher": "train-only descendant value heuristic; 400 value-regression warm updates and 0.1 auxiliary loss during DQN",
+  "reward": "terminal IoU + 0.5*[IoU>=0.5]; non-STOP cost 0.01; potential shaping gamma*Phi(next)-Phi(current), Phi=0.2*GIoU, terminal Phi=0",
+  "normalization": "all crop features of RL-train images only",
+  "test_reuse": "exploratory test previously used; not a fresh final holdout"
+}

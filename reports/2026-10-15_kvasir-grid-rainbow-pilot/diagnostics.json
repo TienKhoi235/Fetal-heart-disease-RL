@@ -1,0 +1,9 @@
+{
+  "zero_positive_cells": {
+    "train": 15,
+    "val": 7,
+    "test": 2
+  },
+  "selected_mean_test_steps": 4.796610169491525,
+  "selected_single_cell_test_images": 23
+}

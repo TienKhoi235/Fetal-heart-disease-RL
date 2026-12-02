@@ -1,0 +1,5 @@
+{
+  "seconds": 20.953692197799683,
+  "dqn_iterations": 1500,
+  "imitation_updates": 400
+}

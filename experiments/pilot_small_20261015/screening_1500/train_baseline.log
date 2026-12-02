@@ -1,0 +1,5 @@
+baseline ep 0 val IoU 0.034 success 0.0% step 0 updates 0 elapsed 0.9s
+baseline ep 500 val IoU 0.008 success 0.0% step 1546 updates 323 elapsed 6.2s
+baseline ep 1000 val IoU 0.005 success 0.0% step 2561 updates 577 elapsed 10.5s
+baseline ep 1500 val IoU 0.060 success 0.0% step 3577 updates 831 elapsed 15.0s
+TRAIN COMPLETE baseline

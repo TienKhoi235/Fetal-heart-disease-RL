@@ -1,0 +1,48 @@
+{
+  "baseline": {
+    "centre_ok": 0.5793087121212122,
+    "near8": 0.31013257575757575,
+    "box_ok": 0.4114583333333333
+  },
+  "dqn": {
+    "centre_ok": 0.5804924242424242,
+    "near8": 0.21898674242424243,
+    "box_ok": 0.3338068181818182
+  },
+  "pcl": {
+    "centre_ok": 0.5677083333333334,
+    "near8": 0.24597537878787878,
+    "box_ok": 0.3477746212121212
+  },
+  "fuse R=8 fallback=baseline": {
+    "centre_ok": 0.6053503787878788,
+    "near8": 0.3319128787878788,
+    "box_ok": 0.4225852272727273
+  },
+  "fuse R=8 fallback=dqn": {
+    "centre_ok": 0.6048768939393939,
+    "near8": 0.28551136363636365,
+    "box_ok": 0.3712121212121212
+  },
+  "fuse R=16 fallback=baseline": {
+    "centre_ok": 0.6226325757575758,
+    "near8": 0.33948863636363635,
+    "box_ok": 0.43016098484848486
+  },
+  "fuse R=16 fallback=dqn": {
+    "centre_ok": 0.6209753787878788,
+    "near8": 0.3115530303030303,
+    "box_ok": 0.3972537878787879
+  },
+  "fuse R=32 fallback=baseline": {
+    "centre_ok": 0.6283143939393939,
+    "near8": 0.32954545454545453,
+    "box_ok": 0.4225852272727273
+  },
+  "fuse R=32 fallback=dqn": {
+    "centre_ok": 0.6285511363636364,
+    "near8": 0.31273674242424243,
+    "box_ok": 0.4015151515151515
+  },
+  "_rule": "largest group of centres within R px of the leader; mean of the group; fallback when nobody agrees. R=16, fallback=baseline fixed in advance."
+}

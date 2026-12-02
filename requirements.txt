@@ -1,0 +1,10 @@
+# Core imports for the current Kvasir pilot scripts. Not a full legacy-repo lockfile.
+# Python 3.12; install PyTorch separately with the correct CUDA wheel source.
+# Existing working environment: torch 2.7.1+cu128 / torchvision 0.22.1+cu128.
+torch==2.7.1
+torchvision==0.22.1
+numpy==2.3.5
+h5py==3.16.0
+matplotlib==3.11.2
+pandas==3.0.1
+Pillow>=10

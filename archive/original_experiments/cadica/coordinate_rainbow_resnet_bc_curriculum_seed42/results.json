@@ -1,0 +1,1371 @@
+{
+  "metadata": {
+    "architecture": "active_box_search_rainbow_dqn",
+    "action_names": [
+      "up_left",
+      "up_right",
+      "down_left",
+      "down_right",
+      "left",
+      "right",
+      "up",
+      "down",
+      "expand",
+      "trigger"
+    ],
+    "manifest_sha256": "74bc318a4da77227f74c84e03adb3ae3d7b8aaad976221d15c70015055733ce8",
+    "split_unit": "patient",
+    "group_splits": {
+      "p14": "train",
+      "p16": "train",
+      "p25": "train",
+      "p34": "train",
+      "p36": "train",
+      "p39": "train",
+      "p8": "train",
+      "p9": "train",
+      "p23": "val",
+      "p30": "val",
+      "p11": "test",
+      "p20": "test"
+    },
+    "best_episode": 100,
+    "max_steps": 16,
+    "training_seed": 42,
+    "sampling_seed": 42,
+    "positive_only": true,
+    "imitation_weight": 1.0,
+    "bc_updates": 1500,
+    "bc_temperature": 0.35,
+    "curriculum_episodes": 800,
+    "image_mode": "L",
+    "observation_size": 96,
+    "encoder": "resnet18",
+    "encoder_weights": "..\\work\\torch-cache\\hub\\checkpoints\\resnet18-f37072fd.pth",
+    "freeze_encoder": true,
+    "min_trigger_steps": 4,
+    "min_abstain_steps": 0,
+    "reward_profile": "shaped",
+    "persistent_demos": true,
+    "demo_fraction": 0.5,
+    "training_minutes": 4.58,
+    "scope": "verified labelled frames only; one predicted box per frame"
+  },
+  "sample_counts": {
+    "train": 120,
+    "val": 40,
+    "test": 40
+  },
+  "test": {
+    "frames": 40,
+    "positive_frames": 40,
+    "negative_frames": 0,
+    "gt_boxes": 56,
+    "tp": 0,
+    "fp": 40,
+    "fn": 56,
+    "abstain_positive": 0,
+    "abstain_negative": 0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "mean_reward": -1.336127324278992,
+    "mean_steps": 9.825,
+    "mean_positive_iou": 0.024947162543926035
+  },
+  "random": [
+    {
+      "seed": 0,
+      "tp": 0,
+      "fp": 40,
+      "recall": 0.0
+    },
+    {
+      "seed": 1,
+      "tp": 0,
+      "fp": 40,
+      "recall": 0.0
+    },
+    {
+      "seed": 2,
+      "tp": 0,
+      "fp": 40,
+      "recall": 0.0
+    },
+    {
+      "seed": 3,
+      "tp": 0,
+      "fp": 40,
+      "recall": 0.0
+    },
+    {
+      "seed": 4,
+      "tp": 0,
+      "fp": 40,
+      "recall": 0.0
+    },
+    {
+      "seed": 5,
+      "tp": 0,
+      "fp": 40,
+      "recall": 0.0
+    },
+    {
+      "seed": 6,
+      "tp": 0,
+      "fp": 40,
+      "recall": 0.0
+    },
+    {
+      "seed": 7,
+      "tp": 0,
+      "fp": 40,
+      "recall": 0.0
+    },
+    {
+      "seed": 8,
+      "tp": 0,
+      "fp": 40,
+      "recall": 0.0
+    },
+    {
+      "seed": 9,
+      "tp": 0,
+      "fp": 40,
+      "recall": 0.0
+    }
+  ],
+  "faster_rcnn_reference": null,
+  "history": [
+    {
+      "episode": 0,
+      "stage": "behavior_cloning",
+      "bc_loss": 0.020300073362886906,
+      "val_tp": 0,
+      "val_fp": 40,
+      "val_recall": 0.0,
+      "val_precision": 0.0,
+      "val_mean_reward": -1.3786042891384482,
+      "val_mean_positive_iou": 0.01247297302024397
+    },
+    {
+      "episode": 100,
+      "transitions": 736,
+      "train_return": -0.9093161483102064,
+      "loss": 2.816504955291748,
+      "val_tp": 0,
+      "val_fp": 40,
+      "val_recall": 0.0,
+      "val_precision": 0.0,
+      "val_mean_reward": -1.3337485785598673,
+      "val_mean_positive_iou": 0.022200542171408922
+    },
+    {
+      "episode": 200,
+      "transitions": 1386,
+      "train_return": 6.018673286151187,
+      "loss": 2.5068243741989136,
+      "val_tp": 0,
+      "val_fp": 40,
+      "val_recall": 0.0,
+      "val_precision": 0.0,
+      "val_mean_reward": -1.4151105129492776,
+      "val_mean_positive_iou": 0.008796510006474233
+    },
+    {
+      "episode": 300,
+      "transitions": 2059,
+      "train_return": -0.2700514951157905,
+      "loss": 2.3268847465515137,
+      "val_tp": 0,
+      "val_fp": 40,
+      "val_recall": 0.0,
+      "val_precision": 0.0,
+      "val_mean_reward": -1.37199484197377,
+      "val_mean_positive_iou": 0.018922979486712226
+    },
+    {
+      "episode": 400,
+      "transitions": 2818,
+      "train_return": -1.8646584713561376,
+      "loss": 2.043309450149536,
+      "val_tp": 0,
+      "val_fp": 40,
+      "val_recall": 0.0,
+      "val_precision": 0.0,
+      "val_mean_reward": -1.3070794603557698,
+      "val_mean_positive_iou": 0.018806925501322087
+    },
+    {
+      "episode": 500,
+      "transitions": 3606,
+      "train_return": 0.18768577465506298,
+      "loss": 1.8300883769989014,
+      "val_tp": 0,
+      "val_fp": 40,
+      "val_recall": 0.0,
+      "val_precision": 0.0,
+      "val_mean_reward": -1.334503817481545,
+      "val_mean_positive_iou": 0.015447704325666334
+    },
+    {
+      "episode": 600,
+      "transitions": 4430,
+      "train_return": -1.7643982346508238,
+      "loss": 1.8821042776107788,
+      "val_tp": 0,
+      "val_fp": 40,
+      "val_recall": 0.0,
+      "val_precision": 0.0,
+      "val_mean_reward": -1.4047375424874164,
+      "val_mean_positive_iou": 0.007501469991041012
+    },
+    {
+      "episode": 700,
+      "transitions": 5292,
+      "train_return": -1.3641892308178436,
+      "loss": 2.007009506225586,
+      "val_tp": 0,
+      "val_fp": 40,
+      "val_recall": 0.0,
+      "val_precision": 0.0,
+      "val_mean_reward": -1.3213765694251414,
+      "val_mean_positive_iou": 0.02138187512176295
+    },
+    {
+      "episode": 800,
+      "transitions": 6177,
+      "train_return": -1.5601512538146078,
+      "loss": 1.4858756363391876,
+      "val_tp": 0,
+      "val_fp": 40,
+      "val_recall": 0.0,
+      "val_precision": 0.0,
+      "val_mean_reward": -1.367718204909509,
+      "val_mean_positive_iou": 0.012376743407535078
+    },
+    {
+      "episode": 900,
+      "transitions": 7010,
+      "train_return": 0.6419681638821836,
+      "loss": 1.2378662526607513,
+      "val_tp": 0,
+      "val_fp": 40,
+      "val_recall": 0.0,
+      "val_precision": 0.0,
+      "val_mean_reward": -1.4351688938631428,
+      "val_mean_positive_iou": 0.01376601057120995
+    },
+    {
+      "episode": 1000,
+      "transitions": 7908,
+      "train_return": 6.283649393348811,
+      "loss": 1.335666298866272,
+      "val_tp": 0,
+      "val_fp": 40,
+      "val_recall": 0.0,
+      "val_precision": 0.0,
+      "val_mean_reward": -1.3377740453138498,
+      "val_mean_positive_iou": 0.019507250541654534
+    },
+    {
+      "episode": 1100,
+      "transitions": 8843,
+      "train_return": 6.582092241261197,
+      "loss": 0.9950160384178162,
+      "val_tp": 0,
+      "val_fp": 40,
+      "val_recall": 0.0,
+      "val_precision": 0.0,
+      "val_mean_reward": -1.3155955261140142,
+      "val_mean_positive_iou": 0.022055896550080806
+    },
+    {
+      "episode": 1200,
+      "transitions": 9734,
+      "train_return": 6.582092241261197,
+      "loss": 1.1026359796524048,
+      "val_tp": 0,
+      "val_fp": 40,
+      "val_recall": 0.0,
+      "val_precision": 0.0,
+      "val_mean_reward": -1.3614550616525882,
+      "val_mean_positive_iou": 0.015550521437902264
+    }
+  ],
+  "predictions": [
+    {
+      "patient_id": "p11",
+      "frame_path": "selectedVideos\\p11\\v22\\input\\p11_v22_00023.png",
+      "gt_count": 1,
+      "pred_box": [
+        396.666259765625,
+        57.283695220947266,
+        501.760009765625,
+        162.37744140625
+      ],
+      "best_iou": 0.0,
+      "tp": 0,
+      "fp": 1,
+      "steps": 8,
+      "actions": [
+        6,
+        3,
+        1,
+        6,
+        6,
+        1,
+        1,
+        9
+      ]
+    },
+    {
+      "patient_id": "p20",
+      "frame_path": "selectedVideos\\p20\\v8\\input\\p20_v8_00020.png",
+      "gt_count": 1,
+      "pred_box": [
+        10.239990234375,
+        132.42510986328125,
+        115.33373260498047,
+        237.51885986328125
+      ],
+      "best_iou": 0.0,
+      "tp": 0,
+      "fp": 1,
+      "steps": 5,
+      "actions": [
+        0,
+        0,
+        2,
+        2,
+        9
+      ]
+    },
+    {
+      "patient_id": "p11",
+      "frame_path": "selectedVideos\\p11\\v22\\input\\p11_v22_00022.png",
+      "gt_count": 1,
+      "pred_box": [
+        323.93701171875,
+        116.5992431640625,
+        395.4007568359375,
+        188.06298828125
+      ],
+      "best_iou": 0.0,
+      "tp": 0,
+      "fp": 1,
+      "steps": 6,
+      "actions": [
+        1,
+        1,
+        2,
+        1,
+        2,
+        9
+      ]
+    },
+    {
+      "patient_id": "p11",
+      "frame_path": "selectedVideos\\p11\\v5\\input\\p11_v5_00023.png",
+      "gt_count": 1,
+      "pred_box": [
+        0.0,
+        10.239990234375,
+        491.52001953125,
+        501.760009765625
+      ],
+      "best_iou": 0.003120965179790504,
+      "tp": 0,
+      "fp": 1,
+      "steps": 16,
+      "actions": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "patient_id": "p20",
+      "frame_path": "selectedVideos\\p20\\v19\\input\\p20_v19_00026.png",
+      "gt_count": 1,
+      "pred_box": [
+        93.32586669921875,
+        139.4676513671875,
+        141.9212188720703,
+        188.06298828125
+      ],
+      "best_iou": 0.0,
+      "tp": 0,
+      "fp": 1,
+      "steps": 7,
+      "actions": [
+        0,
+        0,
+        2,
+        1,
+        3,
+        2,
+        9
+      ]
+    },
+    {
+      "patient_id": "p11",
+      "frame_path": "selectedVideos\\p11\\v16\\input\\p11_v16_00028.png",
+      "gt_count": 1,
+      "pred_box": [
+        82.96923828125,
+        116.5992431640625,
+        116.01408386230469,
+        149.64407348632812
+      ],
+      "best_iou": 0.0,
+      "tp": 0,
+      "fp": 1,
+      "steps": 8,
+      "actions": [
+        0,
+        0,
+        3,
+        0,
+        2,
+        0,
+        0,
+        9
+      ]
+    },
+    {
+      "patient_id": "p11",
+      "frame_path": "selectedVideos\\p11\\v18\\input\\p11_v18_00031.png",
+      "gt_count": 2,
+      "pred_box": [
+        10.239990234375,
+        59.695865631103516,
+        115.33373260498047,
+        164.78961181640625
+      ],
+      "best_iou": 0.0,
+      "tp": 0,
+      "fp": 1,
+      "steps": 5,
+      "actions": [
+        0,
+        0,
+        0,
+        2,
+        9
+      ]
+    },
+    {
+      "patient_id": "p11",
+      "frame_path": "selectedVideos\\p11\\v17\\input\\p11_v17_00044.png",
+      "gt_count": 2,
+      "pred_box": [
+        93.32586669921875,
+        279.4344177246094,
+        141.9212188720703,
+        328.0297546386719
+      ],
+      "best_iou": 0.25201691668662674,
+      "tp": 0,
+      "fp": 1,
+      "steps": 10,
+      "actions": [
+        2,
+        2,
+        0,
+        3,
+        6,
+        1,
+        0,
+        6,
+        6,
+        9
+      ]
+    },
+    {
+      "patient_id": "p20",
+      "frame_path": "selectedVideos\\p20\\v2\\input\\p20_v2_00018.png",
+      "gt_count": 2,
+      "pred_box": [
+        10.239990234375,
+        0.0,
+        344.4736022949219,
+        334.2336120605469
+      ],
+      "best_iou": 0.009211177048425135,
+      "tp": 0,
+      "fp": 1,
+      "steps": 16,
+      "actions": [
+        0,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "patient_id": "p11",
+      "frame_path": "selectedVideos\\p11\\v22\\input\\p11_v22_00032.png",
+      "gt_count": 1,
+      "pred_box": [
+        274.48114013671875,
+        0.0,
+        429.03076171875,
+        154.54962158203125
+      ],
+      "best_iou": 0.0,
+      "tp": 0,
+      "fp": 1,
+      "steps": 16,
+      "actions": [
+        1,
+        1,
+        0,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "patient_id": "p20",
+      "frame_path": "selectedVideos\\p20\\v19\\input\\p20_v19_00028.png",
+      "gt_count": 1,
+      "pred_box": [
+        167.5263671875,
+        10.239990234375,
+        238.9901123046875,
+        81.7037353515625
+      ],
+      "best_iou": 0.0,
+      "tp": 0,
+      "fp": 1,
+      "steps": 6,
+      "actions": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        9
+      ]
+    },
+    {
+      "patient_id": "p20",
+      "frame_path": "selectedVideos\\p20\\v19\\input\\p20_v19_00023.png",
+      "gt_count": 1,
+      "pred_box": [
+        48.658905029296875,
+        200.28060913085938,
+        81.7037353515625,
+        233.325439453125
+      ],
+      "best_iou": 0.0,
+      "tp": 0,
+      "fp": 1,
+      "steps": 8,
+      "actions": [
+        0,
+        2,
+        0,
+        2,
+        2,
+        1,
+        1,
+        9
+      ]
+    },
+    {
+      "patient_id": "p20",
+      "frame_path": "selectedVideos\\p20\\v19\\input\\p20_v19_00022.png",
+      "gt_count": 1,
+      "pred_box": [
+        43.86998748779297,
+        166.65060424804688,
+        92.46533966064453,
+        215.24594116210938
+      ],
+      "best_iou": 0.0,
+      "tp": 0,
+      "fp": 1,
+      "steps": 7,
+      "actions": [
+        0,
+        2,
+        0,
+        2,
+        1,
+        0,
+        9
+      ]
+    },
+    {
+      "patient_id": "p20",
+      "frame_path": "selectedVideos\\p20\\v21\\input\\p20_v21_00021.png",
+      "gt_count": 1,
+      "pred_box": [
+        59.695865631103516,
+        132.64968872070312,
+        164.78961181640625,
+        237.74343872070312
+      ],
+      "best_iou": 0.0,
+      "tp": 0,
+      "fp": 1,
+      "steps": 6,
+      "actions": [
+        0,
+        2,
+        0,
+        6,
+        3,
+        9
+      ]
+    },
+    {
+      "patient_id": "p11",
+      "frame_path": "selectedVideos\\p11\\v5\\input\\p11_v5_00028.png",
+      "gt_count": 1,
+      "pred_box": [
+        0.0,
+        10.239990234375,
+        491.52001953125,
+        501.760009765625
+      ],
+      "best_iou": 0.002793967501801844,
+      "tp": 0,
+      "fp": 1,
+      "steps": 16,
+      "actions": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "patient_id": "p20",
+      "frame_path": "selectedVideos\\p20\\v19\\input\\p20_v19_00024.png",
+      "gt_count": 1,
+      "pred_box": [
+        10.239988327026367,
+        223.14901733398438,
+        58.83533477783203,
+        271.7443542480469
+      ],
+      "best_iou": 0.0,
+      "tp": 0,
+      "fp": 1,
+      "steps": 7,
+      "actions": [
+        0,
+        2,
+        0,
+        2,
+        2,
+        2,
+        9
+      ]
+    },
+    {
+      "patient_id": "p20",
+      "frame_path": "selectedVideos\\p20\\v2\\input\\p20_v2_00024.png",
+      "gt_count": 2,
+      "pred_box": [
+        250.61224365234375,
+        61.86452865600586,
+        322.07598876953125,
+        133.32827758789062
+      ],
+      "best_iou": 0.0,
+      "tp": 0,
+      "fp": 1,
+      "steps": 12,
+      "actions": [
+        3,
+        2,
+        6,
+        6,
+        6,
+        6,
+        0,
+        1,
+        6,
+        6,
+        3,
+        9
+      ]
+    },
+    {
+      "patient_id": "p11",
+      "frame_path": "selectedVideos\\p11\\v18\\input\\p11_v18_00035.png",
+      "gt_count": 2,
+      "pred_box": [
+        0.0,
+        10.239990234375,
+        491.52001953125,
+        501.760009765625
+      ],
+      "best_iou": 0.009611248206198342,
+      "tp": 0,
+      "fp": 1,
+      "steps": 16,
+      "actions": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "patient_id": "p20",
+      "frame_path": "selectedVideos\\p20\\v22\\input\\p20_v22_00027.png",
+      "gt_count": 2,
+      "pred_box": [
+        274.48114013671875,
+        0.0,
+        501.760009765625,
+        227.27886962890625
+      ],
+      "best_iou": 0.0018857997350843756,
+      "tp": 0,
+      "fp": 1,
+      "steps": 16,
+      "actions": [
+        1,
+        1,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "patient_id": "p20",
+      "frame_path": "selectedVideos\\p20\\v8\\input\\p20_v8_00028.png",
+      "gt_count": 1,
+      "pred_box": [
+        117.19473266601562,
+        10.239990234375,
+        188.65847778320312,
+        81.7037353515625
+      ],
+      "best_iou": 0.22585574933012575,
+      "tp": 0,
+      "fp": 1,
+      "steps": 6,
+      "actions": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        9
+      ]
+    },
+    {
+      "patient_id": "p11",
+      "frame_path": "selectedVideos\\p11\\v9\\input\\p11_v9_00028.png",
+      "gt_count": 2,
+      "pred_box": [
+        347.21038818359375,
+        93.32586669921875,
+        380.25518798828125,
+        126.37071228027344
+      ],
+      "best_iou": 0.0,
+      "tp": 0,
+      "fp": 1,
+      "steps": 8,
+      "actions": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        0,
+        0,
+        9
+      ]
+    },
+    {
+      "patient_id": "p20",
+      "frame_path": "selectedVideos\\p20\\v2\\input\\p20_v2_00025.png",
+      "gt_count": 2,
+      "pred_box": [
+        167.5263671875,
+        0.0,
+        394.80523681640625,
+        227.27886962890625
+      ],
+      "best_iou": 0.02855445653268894,
+      "tp": 0,
+      "fp": 1,
+      "steps": 16,
+      "actions": [
+        1,
+        0,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "patient_id": "p20",
+      "frame_path": "selectedVideos\\p20\\v8\\input\\p20_v8_00032.png",
+      "gt_count": 1,
+      "pred_box": [
+        167.5263671875,
+        0.0,
+        501.760009765625,
+        334.2336120605469
+      ],
+      "best_iou": 0.003640509073910144,
+      "tp": 0,
+      "fp": 1,
+      "steps": 16,
+      "actions": [
+        1,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "patient_id": "p20",
+      "frame_path": "selectedVideos\\p20\\v19\\input\\p20_v19_00016.png",
+      "gt_count": 1,
+      "pred_box": [
+        167.5263671875,
+        10.239990234375,
+        238.9901123046875,
+        81.7037353515625
+      ],
+      "best_iou": 0.0,
+      "tp": 0,
+      "fp": 1,
+      "steps": 6,
+      "actions": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        9
+      ]
+    },
+    {
+      "patient_id": "p11",
+      "frame_path": "selectedVideos\\p11\\v9\\input\\p11_v9_00025.png",
+      "gt_count": 2,
+      "pred_box": [
+        345.32672119140625,
+        10.239990234375,
+        393.92205810546875,
+        58.83533477783203
+      ],
+      "best_iou": 0.0,
+      "tp": 0,
+      "fp": 1,
+      "steps": 13,
+      "actions": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        4,
+        4,
+        1,
+        4,
+        4,
+        4,
+        4,
+        9
+      ]
+    },
+    {
+      "patient_id": "p20",
+      "frame_path": "selectedVideos\\p20\\v4\\input\\p20_v4_00027.png",
+      "gt_count": 1,
+      "pred_box": [
+        116.5992431640625,
+        77.75659942626953,
+        188.06298828125,
+        149.2203369140625
+      ],
+      "best_iou": 0.05882622188364356,
+      "tp": 0,
+      "fp": 1,
+      "steps": 8,
+      "actions": [
+        0,
+        0,
+        3,
+        0,
+        6,
+        3,
+        6,
+        9
+      ]
+    },
+    {
+      "patient_id": "p11",
+      "frame_path": "selectedVideos\\p11\\v4\\input\\p11_v4_00027.png",
+      "gt_count": 1,
+      "pred_box": [
+        10.239990234375,
+        10.239990234375,
+        115.33373260498047,
+        115.33373260498047
+      ],
+      "best_iou": 0.0,
+      "tp": 0,
+      "fp": 1,
+      "steps": 5,
+      "actions": [
+        0,
+        0,
+        0,
+        0,
+        9
+      ]
+    },
+    {
+      "patient_id": "p11",
+      "frame_path": "selectedVideos\\p11\\v10\\input\\p11_v10_00021.png",
+      "gt_count": 2,
+      "pred_box": [
+        289.4361572265625,
+        173.57449340820312,
+        322.48095703125,
+        206.61932373046875
+      ],
+      "best_iou": 0.0,
+      "tp": 0,
+      "fp": 1,
+      "steps": 10,
+      "actions": [
+        1,
+        2,
+        1,
+        0,
+        1,
+        2,
+        7,
+        3,
+        7,
+        9
+      ]
+    },
+    {
+      "patient_id": "p11",
+      "frame_path": "selectedVideos\\p11\\v16\\input\\p11_v16_00012.png",
+      "gt_count": 1,
+      "pred_box": [
+        263.19464111328125,
+        192.95977783203125,
+        311.78997802734375,
+        241.55511474609375
+      ],
+      "best_iou": 0.0,
+      "tp": 0,
+      "fp": 1,
+      "steps": 11,
+      "actions": [
+        1,
+        2,
+        1,
+        0,
+        3,
+        7,
+        7,
+        0,
+        7,
+        4,
+        9
+      ]
+    },
+    {
+      "patient_id": "p11",
+      "frame_path": "selectedVideos\\p11\\v9\\input\\p11_v9_00026.png",
+      "gt_count": 2,
+      "pred_box": [
+        380.9442443847656,
+        0.0,
+        452.4079895019531,
+        71.4637451171875
+      ],
+      "best_iou": 0.0,
+      "tp": 0,
+      "fp": 1,
+      "steps": 8,
+      "actions": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        4,
+        6,
+        9
+      ]
+    },
+    {
+      "patient_id": "p11",
+      "frame_path": "selectedVideos\\p11\\v10\\input\\p11_v10_00027.png",
+      "gt_count": 2,
+      "pred_box": [
+        240.255615234375,
+        140.06314086914062,
+        288.8509521484375,
+        188.65847778320312
+      ],
+      "best_iou": 0.0,
+      "tp": 0,
+      "fp": 1,
+      "steps": 7,
+      "actions": [
+        1,
+        2,
+        1,
+        0,
+        0,
+        2,
+        9
+      ]
+    },
+    {
+      "patient_id": "p20",
+      "frame_path": "selectedVideos\\p20\\v19\\input\\p20_v19_00029.png",
+      "gt_count": 1,
+      "pred_box": [
+        59.695865631103516,
+        10.239990234375,
+        164.78961181640625,
+        115.33373260498047
+      ],
+      "best_iou": 0.011994789980471291,
+      "tp": 0,
+      "fp": 1,
+      "steps": 5,
+      "actions": [
+        0,
+        0,
+        0,
+        1,
+        9
+      ]
+    },
+    {
+      "patient_id": "p20",
+      "frame_path": "selectedVideos\\p20\\v2\\input\\p20_v2_00027.png",
+      "gt_count": 2,
+      "pred_box": [
+        166.05511474609375,
+        36.09001922607422,
+        214.65045166015625,
+        84.68536376953125
+      ],
+      "best_iou": 0.28280502043165245,
+      "tp": 0,
+      "fp": 1,
+      "steps": 12,
+      "actions": [
+        0,
+        0,
+        3,
+        6,
+        6,
+        3,
+        6,
+        6,
+        3,
+        6,
+        0,
+        9
+      ]
+    },
+    {
+      "patient_id": "p20",
+      "frame_path": "selectedVideos\\p20\\v19\\input\\p20_v19_00017.png",
+      "gt_count": 1,
+      "pred_box": [
+        155.29351806640625,
+        155.29351806640625,
+        188.33834838867188,
+        188.33834838867188
+      ],
+      "best_iou": 0.0,
+      "tp": 0,
+      "fp": 1,
+      "steps": 8,
+      "actions": [
+        0,
+        0,
+        3,
+        3,
+        0,
+        3,
+        0,
+        9
+      ]
+    },
+    {
+      "patient_id": "p11",
+      "frame_path": "selectedVideos\\p11\\v16\\input\\p11_v16_00023.png",
+      "gt_count": 1,
+      "pred_box": [
+        239.37985229492188,
+        155.5457305908203,
+        344.4736022949219,
+        260.63946533203125
+      ],
+      "best_iou": 0.0,
+      "tp": 0,
+      "fp": 1,
+      "steps": 6,
+      "actions": [
+        0,
+        1,
+        3,
+        3,
+        7,
+        9
+      ]
+    },
+    {
+      "patient_id": "p11",
+      "frame_path": "selectedVideos\\p11\\v7\\input\\p11_v7_00021.png",
+      "gt_count": 1,
+      "pred_box": [
+        263.1240234375,
+        74.00824737548828,
+        296.1688232421875,
+        107.0530776977539
+      ],
+      "best_iou": 0.0,
+      "tp": 0,
+      "fp": 1,
+      "steps": 16,
+      "actions": [
+        1,
+        0,
+        1,
+        0,
+        2,
+        3,
+        0,
+        7,
+        7,
+        6,
+        7,
+        6,
+        7,
+        6,
+        7,
+        6
+      ]
+    },
+    {
+      "patient_id": "p20",
+      "frame_path": "selectedVideos\\p20\\v19\\input\\p20_v19_00020.png",
+      "gt_count": 1,
+      "pred_box": [
+        82.96923828125,
+        189.92398071289062,
+        131.56459045410156,
+        238.51931762695312
+      ],
+      "best_iou": 0.0,
+      "tp": 0,
+      "fp": 1,
+      "steps": 7,
+      "actions": [
+        0,
+        2,
+        3,
+        0,
+        0,
+        0,
+        9
+      ]
+    },
+    {
+      "patient_id": "p11",
+      "frame_path": "selectedVideos\\p11\\v14\\input\\p11_v14_00006.png",
+      "gt_count": 2,
+      "pred_box": [
+        216.98223876953125,
+        166.65060424804688,
+        265.57757568359375,
+        215.24594116210938
+      ],
+      "best_iou": 0.0,
+      "tp": 0,
+      "fp": 1,
+      "steps": 7,
+      "actions": [
+        1,
+        2,
+        0,
+        3,
+        0,
+        0,
+        9
+      ]
+    },
+    {
+      "patient_id": "p11",
+      "frame_path": "selectedVideos\\p11\\v8\\input\\p11_v8_00021.png",
+      "gt_count": 2,
+      "pred_box": [
+        173.40155029296875,
+        116.19427490234375,
+        206.44638061523438,
+        149.23910522460938
+      ],
+      "best_iou": 0.0,
+      "tp": 0,
+      "fp": 1,
+      "steps": 11,
+      "actions": [
+        0,
+        1,
+        1,
+        2,
+        2,
+        2,
+        4,
+        4,
+        4,
+        1,
+        9
+      ]
+    },
+    {
+      "patient_id": "p20",
+      "frame_path": "selectedVideos\\p20\\v3\\input\\p20_v3_00028.png",
+      "gt_count": 2,
+      "pred_box": [
+        189.92398071289062,
+        0.0,
+        344.4736022949219,
+        154.54962158203125
+      ],
+      "best_iou": 0.10756968016662236,
+      "tp": 0,
+      "fp": 1,
+      "steps": 16,
+      "actions": [
+        0,
+        1,
+        1,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ]
+    }
+  ],
+  "note": "Test is used only after validation checkpoint selection; direct RL predicts at most one box per frame."
+}

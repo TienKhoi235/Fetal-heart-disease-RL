@@ -1,0 +1,93 @@
+{
+  "images": 4224,
+  "videos": 21,
+  "cost": 0.5160383853777377,
+  "multi_box_images": 1,
+  "folds": [
+    {
+      "fold": 0,
+      "videos": 5,
+      "images": 740,
+      "large_box_images": 123,
+      "classes": {
+        "Angiectasia": 39,
+        "Blood - fresh": 0,
+        "Blood - hematin": 12,
+        "Erosion": 144,
+        "Erythema": 9,
+        "Foreign Body": 23,
+        "Lymphangiectasia": 368,
+        "Polyp": 0,
+        "Ulcer": 145
+      }
+    },
+    {
+      "fold": 1,
+      "videos": 4,
+      "images": 1092,
+      "large_box_images": 81,
+      "classes": {
+        "Angiectasia": 652,
+        "Blood - fresh": 0,
+        "Blood - hematin": 0,
+        "Erosion": 81,
+        "Erythema": 27,
+        "Foreign Body": 0,
+        "Lymphangiectasia": 150,
+        "Polyp": 55,
+        "Ulcer": 127
+      }
+    },
+    {
+      "fold": 2,
+      "videos": 5,
+      "images": 690,
+      "large_box_images": 400,
+      "classes": {
+        "Angiectasia": 67,
+        "Blood - fresh": 424,
+        "Blood - hematin": 0,
+        "Erosion": 118,
+        "Erythema": 81,
+        "Foreign Body": 0,
+        "Lymphangiectasia": 0,
+        "Polyp": 0,
+        "Ulcer": 0
+      }
+    },
+    {
+      "fold": 3,
+      "videos": 3,
+      "images": 837,
+      "large_box_images": 178,
+      "classes": {
+        "Angiectasia": 0,
+        "Blood - fresh": 0,
+        "Blood - hematin": 0,
+        "Erosion": 75,
+        "Erythema": 0,
+        "Foreign Body": 180,
+        "Lymphangiectasia": 0,
+        "Polyp": 0,
+        "Ulcer": 582
+      }
+    },
+    {
+      "fold": 4,
+      "videos": 4,
+      "images": 865,
+      "large_box_images": 199,
+      "classes": {
+        "Angiectasia": 108,
+        "Blood - fresh": 22,
+        "Blood - hematin": 0,
+        "Erosion": 88,
+        "Erythema": 0,
+        "Foreign Body": 573,
+        "Lymphangiectasia": 74,
+        "Polyp": 0,
+        "Ulcer": 0
+      }
+    }
+  ]
+}

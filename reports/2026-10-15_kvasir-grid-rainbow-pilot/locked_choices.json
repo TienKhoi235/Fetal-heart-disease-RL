@@ -1,0 +1,13 @@
+{
+  "episodes": {
+    "baseline": 6000,
+    "dense": 4000,
+    "dense_demo": 2000
+  },
+  "validation_scores": {
+    "baseline": 0.12726305199475368,
+    "dense": 0.13827611992827726,
+    "dense_demo": 0.10912857531404083
+  },
+  "selected_method": "dense"
+}

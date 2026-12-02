@@ -1,0 +1,310 @@
+{
+  "metric_note": "one box per image; hit = IoU>=0.5 with best-matching GT; success_if_gt_centre = same size prediction placed at the GT centre",
+  "tables": {
+    "supervised heatmap (main)": {
+      "all": {
+        "n": 4224,
+        "hits": 1738,
+        "success": 0.4114583333333333,
+        "mean_iou": 0.3614884706439394,
+        "success_if_gt_centre": 0.5696022727272727
+      },
+      "focal classes": {
+        "n": 2947,
+        "hits": 1557,
+        "success": 0.5283338988802172,
+        "mean_iou": 0.4383160502205633,
+        "success_if_gt_centre": 0.6963013233797082
+      },
+      "large/diffuse classes": {
+        "n": 1277,
+        "hits": 181,
+        "success": 0.1417384494909945,
+        "mean_iou": 0.1841894283476899,
+        "success_if_gt_centre": 0.27721221613155833
+      },
+      "fold 0": {
+        "n": 740,
+        "hits": 252,
+        "success": 0.34054054054054056,
+        "mean_iou": 0.3031322972972973,
+        "success_if_gt_centre": 0.5445945945945946
+      },
+      "fold 1": {
+        "n": 1092,
+        "hits": 502,
+        "success": 0.4597069597069597,
+        "mean_iou": 0.4140837912087912,
+        "success_if_gt_centre": 0.6282051282051282
+      },
+      "fold 2": {
+        "n": 690,
+        "hits": 224,
+        "success": 0.32463768115942027,
+        "mean_iou": 0.28260695652173917,
+        "success_if_gt_centre": 0.3652173913043478
+      },
+      "fold 3": {
+        "n": 837,
+        "hits": 530,
+        "success": 0.6332138590203107,
+        "mean_iou": 0.5207545997610514,
+        "success_if_gt_centre": 0.7586618876941458
+      },
+      "fold 4": {
+        "n": 865,
+        "hits": 230,
+        "success": 0.2658959537572254,
+        "mean_iou": 0.2538260115606936,
+        "success_if_gt_centre": 0.49710982658959535
+      }
+    },
+    "dqn: RL centre + RL size": {
+      "all": {
+        "n": 4224,
+        "hits": 1647,
+        "success": 0.3899147727272727,
+        "mean_iou": 0.3617541666666666,
+        "success_if_gt_centre": 0.701467803030303
+      },
+      "focal classes": {
+        "n": 2947,
+        "hits": 1495,
+        "success": 0.507295554801493,
+        "mean_iou": 0.43409731930777057,
+        "success_if_gt_centre": 0.822870715982355
+      },
+      "large/diffuse classes": {
+        "n": 1277,
+        "hits": 152,
+        "success": 0.11902897415818324,
+        "mean_iou": 0.1948040720438528,
+        "success_if_gt_centre": 0.42129992169146435
+      },
+      "fold 0": {
+        "n": 740,
+        "hits": 219,
+        "success": 0.2959459459459459,
+        "mean_iou": 0.31775662162162166,
+        "success_if_gt_centre": 0.6662162162162162
+      },
+      "fold 1": {
+        "n": 1092,
+        "hits": 640,
+        "success": 0.5860805860805861,
+        "mean_iou": 0.4920526556776557,
+        "success_if_gt_centre": 0.8681318681318682
+      },
+      "fold 2": {
+        "n": 690,
+        "hits": 224,
+        "success": 0.32463768115942027,
+        "mean_iou": 0.3302173913043478,
+        "success_if_gt_centre": 0.518840579710145
+      },
+      "fold 3": {
+        "n": 837,
+        "hits": 438,
+        "success": 0.5232974910394266,
+        "mean_iou": 0.46031529271206695,
+        "success_if_gt_centre": 0.8375149342891278
+      },
+      "fold 4": {
+        "n": 865,
+        "hits": 126,
+        "success": 0.14566473988439307,
+        "mean_iou": 0.1646870520231214,
+        "success_if_gt_centre": 0.5352601156069364
+      }
+    }
+  },
+  "fold_runs": {
+    "dqn": [
+      {
+        "fold": 0,
+        "selected_iter": 2250,
+        "val": {
+          "n": 1092,
+          "hits": 650,
+          "success": 0.5952380895614624,
+          "mean_iou": 0.4634869396686554,
+          "mean_steps": 13.298230171203613,
+          "ended_by_step_cap": 0.020451771095395088
+        },
+        "train_probe_gt_centre": {
+          "n": 500,
+          "hits": 464,
+          "success": 0.9280000329017639,
+          "mean_iou": 0.7542948126792908,
+          "mean_steps": 14.031332969665527,
+          "ended_by_step_cap": 0.0279999990016222
+        },
+        "test": {
+          "n": 740,
+          "hits": 219,
+          "success": 0.295945942401886,
+          "mean_iou": 0.31775590777397156,
+          "mean_steps": 13.99459457397461,
+          "ended_by_step_cap": 0.0486486479640007
+        },
+        "test_gt_centre": {
+          "n": 740,
+          "hits": 493,
+          "success": 0.666216254234314,
+          "mean_iou": 0.587358295917511,
+          "mean_steps": 13.454955101013184,
+          "ended_by_step_cap": 0.030180180445313454
+        },
+        "seconds": 560
+      },
+      {
+        "fold": 1,
+        "selected_iter": 1000,
+        "val": {
+          "n": 690,
+          "hits": 229,
+          "success": 0.3318840563297272,
+          "mean_iou": 0.31864503026008606,
+          "mean_steps": 12.389371871948242,
+          "ended_by_step_cap": 0.03140096366405487
+        },
+        "train_probe_gt_centre": {
+          "n": 500,
+          "hits": 462,
+          "success": 0.9240000247955322,
+          "mean_iou": 0.7433725595474243,
+          "mean_steps": 12.354666709899902,
+          "ended_by_step_cap": 0.0033333334140479565
+        },
+        "test": {
+          "n": 1092,
+          "hits": 640,
+          "success": 0.5860806107521057,
+          "mean_iou": 0.4920535683631897,
+          "mean_steps": 12.171550750732422,
+          "ended_by_step_cap": 0.004884005058556795
+        },
+        "test_gt_centre": {
+          "n": 1092,
+          "hits": 948,
+          "success": 0.8681318759918213,
+          "mean_iou": 0.6725540161132812,
+          "mean_steps": 12.2350435256958,
+          "ended_by_step_cap": 0.004273504484444857
+        },
+        "seconds": 537
+      },
+      {
+        "fold": 2,
+        "selected_iter": 1500,
+        "val": {
+          "n": 837,
+          "hits": 613,
+          "success": 0.7323775291442871,
+          "mean_iou": 0.5663890838623047,
+          "mean_steps": 12.322978973388672,
+          "ended_by_step_cap": 0.005973715800791979
+        },
+        "train_probe_gt_centre": {
+          "n": 500,
+          "hits": 472,
+          "success": 0.9440000653266907,
+          "mean_iou": 0.7670013308525085,
+          "mean_steps": 12.046666145324707,
+          "ended_by_step_cap": 0.005333333276212215
+        },
+        "test": {
+          "n": 690,
+          "hits": 224,
+          "success": 0.32463768124580383,
+          "mean_iou": 0.3302172124385834,
+          "mean_steps": 12.395651817321777,
+          "ended_by_step_cap": 0.02753623202443123
+        },
+        "test_gt_centre": {
+          "n": 690,
+          "hits": 357,
+          "success": 0.5173913240432739,
+          "mean_iou": 0.4938252866268158,
+          "mean_steps": 12.284541130065918,
+          "ended_by_step_cap": 0.04057971015572548
+        },
+        "seconds": 550
+      },
+      {
+        "fold": 3,
+        "selected_iter": 750,
+        "val": {
+          "n": 865,
+          "hits": 241,
+          "success": 0.2786127030849457,
+          "mean_iou": 0.2911774814128876,
+          "mean_steps": 11.830058097839355,
+          "ended_by_step_cap": 0.005009633954614401
+        },
+        "train_probe_gt_centre": {
+          "n": 500,
+          "hits": 469,
+          "success": 0.9380000233650208,
+          "mean_iou": 0.7471352815628052,
+          "mean_steps": 11.83133316040039,
+          "ended_by_step_cap": 0.0006666666595265269
+        },
+        "test": {
+          "n": 837,
+          "hits": 438,
+          "success": 0.5232974886894226,
+          "mean_iou": 0.4603164792060852,
+          "mean_steps": 11.67662239074707,
+          "ended_by_step_cap": 0.002787733916193247
+        },
+        "test_gt_centre": {
+          "n": 837,
+          "hits": 701,
+          "success": 0.8375148773193359,
+          "mean_iou": 0.6688554286956787,
+          "mean_steps": 11.7913179397583,
+          "ended_by_step_cap": 0.0023894861806184053
+        },
+        "seconds": 555
+      },
+      {
+        "fold": 4,
+        "selected_iter": 3000,
+        "val": {
+          "n": 740,
+          "hits": 337,
+          "success": 0.45540541410446167,
+          "mean_iou": 0.4088074564933777,
+          "mean_steps": 16.6977481842041,
+          "ended_by_step_cap": 0.30855855345726013
+        },
+        "train_probe_gt_centre": {
+          "n": 500,
+          "hits": 484,
+          "success": 0.968000054359436,
+          "mean_iou": 0.7981811165809631,
+          "mean_steps": 16.071332931518555,
+          "ended_by_step_cap": 0.18199999630451202
+        },
+        "test": {
+          "n": 865,
+          "hits": 126,
+          "success": 0.1456647366285324,
+          "mean_iou": 0.16468697786331177,
+          "mean_steps": 16.86936378479004,
+          "ended_by_step_cap": 0.40115606784820557
+        },
+        "test_gt_centre": {
+          "n": 865,
+          "hits": 463,
+          "success": 0.5352600812911987,
+          "mean_iou": 0.5276090502738953,
+          "mean_steps": 17.374181747436523,
+          "ended_by_step_cap": 0.3190751373767853
+        },
+        "seconds": 545
+      }
+    ]
+  }
+}

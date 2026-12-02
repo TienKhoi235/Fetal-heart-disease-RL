@@ -1,0 +1,1318 @@
+{
+  "metadata": {
+    "architecture": "active_box_search_rainbow_dqn",
+    "action_names": [
+      "up_left",
+      "up_right",
+      "down_left",
+      "down_right",
+      "left",
+      "right",
+      "up",
+      "down",
+      "expand",
+      "trigger"
+    ],
+    "manifest_sha256": "0df87965eb2314622fb7f5939c977bdc4c588597c60b3401a977c772bd98efd4",
+    "split_unit": "video",
+    "group_splits": {
+      "64440803f87b4843": "test",
+      "8ebf0e483cac48d6": "test",
+      "48579eec79784294": "test",
+      "5e59c7fdb16c4228": "val",
+      "eb0203196e284797": "val",
+      "dac1e27f7e4d4ef5": "val",
+      "d369e4f163df4aba": "train",
+      "8885668afb844852": "train",
+      "7ad22d50ebaf4596": "train",
+      "0531325b64674948": "train",
+      "0728084c8da942d9": "train",
+      "bca26705313a4644": "train",
+      "fb86bc87d3874cd7": "train",
+      "3ada4222967f421d": "train",
+      "b2134f4a6f864613": "train",
+      "04a78ef00c5245e0": "train",
+      "131368cc17e44240": "train"
+    },
+    "best_episode": 1200,
+    "max_steps": 16,
+    "positive_only": true,
+    "imitation_weight": 1.0,
+    "image_mode": "RGB",
+    "observation_size": 96,
+    "min_trigger_steps": 4,
+    "min_abstain_steps": 0,
+    "reward_profile": "shaped",
+    "persistent_demos": true,
+    "demo_fraction": 0.5,
+    "training_minutes": 1.47,
+    "scope": "verified labelled frames only; one predicted box per frame"
+  },
+  "sample_counts": {
+    "train": 300,
+    "val": 40,
+    "test": 40
+  },
+  "test": {
+    "frames": 40,
+    "positive_frames": 40,
+    "negative_frames": 0,
+    "gt_boxes": 40,
+    "tp": 1,
+    "fp": 39,
+    "fn": 39,
+    "abstain_positive": 0,
+    "abstain_negative": 0,
+    "precision": 0.025,
+    "recall": 0.025,
+    "mean_reward": -1.329244707773121,
+    "mean_steps": 7.65,
+    "mean_positive_iou": 0.08441157121582557
+  },
+  "random": [
+    {
+      "seed": 0,
+      "tp": 0,
+      "fp": 40,
+      "recall": 0.0
+    },
+    {
+      "seed": 1,
+      "tp": 1,
+      "fp": 39,
+      "recall": 0.025
+    },
+    {
+      "seed": 2,
+      "tp": 0,
+      "fp": 40,
+      "recall": 0.0
+    },
+    {
+      "seed": 3,
+      "tp": 1,
+      "fp": 39,
+      "recall": 0.025
+    },
+    {
+      "seed": 4,
+      "tp": 0,
+      "fp": 40,
+      "recall": 0.0
+    },
+    {
+      "seed": 5,
+      "tp": 0,
+      "fp": 40,
+      "recall": 0.0
+    },
+    {
+      "seed": 6,
+      "tp": 0,
+      "fp": 40,
+      "recall": 0.0
+    },
+    {
+      "seed": 7,
+      "tp": 0,
+      "fp": 40,
+      "recall": 0.0
+    },
+    {
+      "seed": 8,
+      "tp": 0,
+      "fp": 40,
+      "recall": 0.0
+    },
+    {
+      "seed": 9,
+      "tp": 0,
+      "fp": 40,
+      "recall": 0.0
+    }
+  ],
+  "faster_rcnn_reference": null,
+  "history": [
+    {
+      "episode": 100,
+      "transitions": 663,
+      "train_return": 4.939995207244895,
+      "loss": 3.7882637977600098,
+      "val_tp": 0,
+      "val_fp": 40,
+      "val_recall": 0.0,
+      "val_precision": 0.0,
+      "val_mean_reward": -1.8913614529979579,
+      "val_mean_positive_iou": 0.0060607952701191795
+    },
+    {
+      "episode": 200,
+      "transitions": 1269,
+      "train_return": -2.942716363911134,
+      "loss": 3.5796691179275513,
+      "val_tp": 0,
+      "val_fp": 40,
+      "val_recall": 0.0,
+      "val_precision": 0.0,
+      "val_mean_reward": -1.940023734499865,
+      "val_mean_positive_iou": 0.00029418913989060657
+    },
+    {
+      "episode": 300,
+      "transitions": 1901,
+      "train_return": -1.439333879648952,
+      "loss": 2.822734832763672,
+      "val_tp": 0,
+      "val_fp": 40,
+      "val_recall": 0.0,
+      "val_precision": 0.0,
+      "val_mean_reward": -1.9303064929195048,
+      "val_mean_positive_iou": 0.004438053735013317
+    },
+    {
+      "episode": 400,
+      "transitions": 2483,
+      "train_return": -1.6463765750209542,
+      "loss": 3.956066370010376,
+      "val_tp": 0,
+      "val_fp": 40,
+      "val_recall": 0.0,
+      "val_precision": 0.0,
+      "val_mean_reward": -2.06412292038331,
+      "val_mean_positive_iou": 0.0036462091053930516
+    },
+    {
+      "episode": 500,
+      "transitions": 3069,
+      "train_return": 6.652405563143753,
+      "loss": 3.3361120223999023,
+      "val_tp": 0,
+      "val_fp": 40,
+      "val_recall": 0.0,
+      "val_precision": 0.0,
+      "val_mean_reward": -1.8799811592428468,
+      "val_mean_positive_iou": 0.004345559604047143
+    },
+    {
+      "episode": 600,
+      "transitions": 3693,
+      "train_return": -2.191380150865861,
+      "loss": 3.5330655574798584,
+      "val_tp": 0,
+      "val_fp": 40,
+      "val_recall": 0.0,
+      "val_precision": 0.0,
+      "val_mean_reward": -1.9767152500302032,
+      "val_mean_positive_iou": 0.0007237878054405793
+    },
+    {
+      "episode": 700,
+      "transitions": 4285,
+      "train_return": 3.1521268075066855,
+      "loss": 2.738229751586914,
+      "val_tp": 0,
+      "val_fp": 40,
+      "val_recall": 0.0,
+      "val_precision": 0.0,
+      "val_mean_reward": -2.0861533792388314,
+      "val_mean_positive_iou": 0.006011724224541309
+    },
+    {
+      "episode": 800,
+      "transitions": 4868,
+      "train_return": -2.4315187377361864,
+      "loss": 3.400086522102356,
+      "val_tp": 0,
+      "val_fp": 40,
+      "val_recall": 0.0,
+      "val_precision": 0.0,
+      "val_mean_reward": -1.8962268360247598,
+      "val_mean_positive_iou": 0.0019354326729243312
+    },
+    {
+      "episode": 900,
+      "transitions": 5499,
+      "train_return": -2.236623748321723,
+      "loss": 3.1212777296702066,
+      "val_tp": 0,
+      "val_fp": 40,
+      "val_recall": 0.0,
+      "val_precision": 0.0,
+      "val_mean_reward": -1.8974255925849768,
+      "val_mean_positive_iou": 0.0036217717986065643
+    },
+    {
+      "episode": 1000,
+      "transitions": 6122,
+      "train_return": -1.7961282544865265,
+      "loss": 3.167217254638672,
+      "val_tp": 0,
+      "val_fp": 40,
+      "val_recall": 0.0,
+      "val_precision": 0.0,
+      "val_mean_reward": -1.843590461712046,
+      "val_mean_positive_iou": 0.010451599461044379
+    },
+    {
+      "episode": 1100,
+      "transitions": 6792,
+      "train_return": -2.348019890515403,
+      "loss": 2.492563247680664,
+      "val_tp": 0,
+      "val_fp": 40,
+      "val_recall": 0.0,
+      "val_precision": 0.0,
+      "val_mean_reward": -1.754271998671204,
+      "val_mean_positive_iou": 0.018857823800571348
+    },
+    {
+      "episode": 1200,
+      "transitions": 7460,
+      "train_return": -1.0436710702968084,
+      "loss": 2.417683243751526,
+      "val_tp": 1,
+      "val_fp": 39,
+      "val_recall": 0.025,
+      "val_precision": 0.025,
+      "val_mean_reward": -1.6879076232474142,
+      "val_mean_positive_iou": 0.022692761762585098
+    },
+    {
+      "episode": 1300,
+      "transitions": 8086,
+      "train_return": 0.55342818804169,
+      "loss": 2.1908464431762695,
+      "val_tp": 0,
+      "val_fp": 40,
+      "val_recall": 0.0,
+      "val_precision": 0.0,
+      "val_mean_reward": -1.8961832268710554,
+      "val_mean_positive_iou": 0.004345559604047143
+    },
+    {
+      "episode": 1400,
+      "transitions": 8734,
+      "train_return": -1.9619832070684828,
+      "loss": 2.371895670890808,
+      "val_tp": 0,
+      "val_fp": 40,
+      "val_recall": 0.0,
+      "val_precision": 0.0,
+      "val_mean_reward": -1.6550014826483443,
+      "val_mean_positive_iou": 0.022730228821208343
+    },
+    {
+      "episode": 1500,
+      "transitions": 9394,
+      "train_return": -0.5872244349201465,
+      "loss": 2.2973647117614746,
+      "val_tp": 0,
+      "val_fp": 40,
+      "val_recall": 0.0,
+      "val_precision": 0.0,
+      "val_mean_reward": -1.927905970671079,
+      "val_mean_positive_iou": 0.002938097601880363
+    },
+    {
+      "episode": 1600,
+      "transitions": 10071,
+      "train_return": 0.27953814235218766,
+      "loss": 2.227225422859192,
+      "val_tp": 0,
+      "val_fp": 40,
+      "val_recall": 0.0,
+      "val_precision": 0.0,
+      "val_mean_reward": -1.7801049597409786,
+      "val_mean_positive_iou": 0.011481342786169298
+    }
+  ],
+  "predictions": [
+    {
+      "patient_id": "8ebf0e483cac48d6",
+      "frame_path": "images\\erosion\\8ebf0e483cac48d6_21587.jpg",
+      "gt_count": 1,
+      "pred_box": [
+        260.3122253417969,
+        6.719993591308594,
+        329.2799987792969,
+        75.68775939941406
+      ],
+      "best_iou": 0.0,
+      "tp": 0,
+      "fp": 1,
+      "steps": 5,
+      "actions": [
+        1,
+        1,
+        1,
+        1,
+        9
+      ]
+    },
+    {
+      "patient_id": "8ebf0e483cac48d6",
+      "frame_path": "images\\erosion\\8ebf0e483cac48d6_13446.jpg",
+      "gt_count": 1,
+      "pred_box": [
+        275.1389465332031,
+        6.719994068145752,
+        289.88519287109375,
+        21.466251373291016
+      ],
+      "best_iou": 0.0,
+      "tp": 0,
+      "fp": 1,
+      "steps": 9,
+      "actions": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        9
+      ]
+    },
+    {
+      "patient_id": "48579eec79784294",
+      "frame_path": "images\\foreign_body\\48579eec79784294_1599.jpg",
+      "gt_count": 1,
+      "pred_box": [
+        180.1282501220703,
+        180.1282501220703,
+        249.0960235595703,
+        249.0960235595703
+      ],
+      "best_iou": 0.0,
+      "tp": 0,
+      "fp": 1,
+      "steps": 5,
+      "actions": [
+        3,
+        3,
+        0,
+        0,
+        9
+      ]
+    },
+    {
+      "patient_id": "8ebf0e483cac48d6",
+      "frame_path": "images\\erosion\\8ebf0e483cac48d6_13469.jpg",
+      "gt_count": 1,
+      "pred_box": [
+        260.3122253417969,
+        6.719993591308594,
+        329.2799987792969,
+        75.68775939941406
+      ],
+      "best_iou": 0.2806708771412892,
+      "tp": 0,
+      "fp": 1,
+      "steps": 5,
+      "actions": [
+        1,
+        1,
+        1,
+        1,
+        9
+      ]
+    },
+    {
+      "patient_id": "48579eec79784294",
+      "frame_path": "images\\erythema\\48579eec79784294_29039.jpg",
+      "gt_count": 1,
+      "pred_box": [
+        260.3122253417969,
+        260.3122253417969,
+        329.2799987792969,
+        329.2799987792969
+      ],
+      "best_iou": 0.0,
+      "tp": 0,
+      "fp": 1,
+      "steps": 5,
+      "actions": [
+        3,
+        3,
+        3,
+        3,
+        9
+      ]
+    },
+    {
+      "patient_id": "8ebf0e483cac48d6",
+      "frame_path": "images\\erosion\\8ebf0e483cac48d6_13476.jpg",
+      "gt_count": 1,
+      "pred_box": [
+        260.3122253417969,
+        6.719993591308594,
+        329.2799987792969,
+        75.68775939941406
+      ],
+      "best_iou": 0.4396374146646734,
+      "tp": 0,
+      "fp": 1,
+      "steps": 5,
+      "actions": [
+        1,
+        1,
+        1,
+        1,
+        9
+      ]
+    },
+    {
+      "patient_id": "48579eec79784294",
+      "frame_path": "images\\erythema\\48579eec79784294_28679.jpg",
+      "gt_count": 1,
+      "pred_box": [
+        274.21185302734375,
+        327.6000061035156,
+        282.6118469238281,
+        336.0
+      ],
+      "best_iou": 0.0,
+      "tp": 0,
+      "fp": 1,
+      "steps": 16,
+      "actions": [
+        3,
+        3,
+        3,
+        2,
+        3,
+        3,
+        3,
+        2,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "patient_id": "48579eec79784294",
+      "frame_path": "images\\erythema\\48579eec79784294_29036.jpg",
+      "gt_count": 1,
+      "pred_box": [
+        260.3122253417969,
+        260.3122253417969,
+        329.2799987792969,
+        329.2799987792969
+      ],
+      "best_iou": 0.0,
+      "tp": 0,
+      "fp": 1,
+      "steps": 5,
+      "actions": [
+        3,
+        3,
+        3,
+        3,
+        9
+      ]
+    },
+    {
+      "patient_id": "8ebf0e483cac48d6",
+      "frame_path": "images\\blood_hematin\\8ebf0e483cac48d6_1213.jpg",
+      "gt_count": 1,
+      "pred_box": [
+        157.09303283691406,
+        86.90397644042969,
+        226.06080627441406,
+        155.8717498779297
+      ],
+      "best_iou": 0.0,
+      "tp": 0,
+      "fp": 1,
+      "steps": 5,
+      "actions": [
+        0,
+        1,
+        3,
+        3,
+        9
+      ]
+    },
+    {
+      "patient_id": "48579eec79784294",
+      "frame_path": "images\\foreign_body\\48579eec79784294_1609.jpg",
+      "gt_count": 1,
+      "pred_box": [
+        171.2735595703125,
+        171.2735595703125,
+        179.67355346679688,
+        179.67355346679688
+      ],
+      "best_iou": 0.0,
+      "tp": 0,
+      "fp": 1,
+      "steps": 16,
+      "actions": [
+        3,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "patient_id": "64440803f87b4843",
+      "frame_path": "images\\angiectasia\\64440803f87b4843_18564.jpg",
+      "gt_count": 1,
+      "pred_box": [
+        305.6790771484375,
+        260.20220947265625,
+        314.0790710449219,
+        268.6022033691406
+      ],
+      "best_iou": 0.0,
+      "tp": 0,
+      "fp": 1,
+      "steps": 16,
+      "actions": [
+        3,
+        3,
+        3,
+        1,
+        1,
+        1,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "patient_id": "64440803f87b4843",
+      "frame_path": "images\\lymphangiectasia\\64440803f87b4843_21766.jpg",
+      "gt_count": 1,
+      "pred_box": [
+        76.90904235839844,
+        0.0,
+        226.06080627441406,
+        149.15176391601562
+      ],
+      "best_iou": 0.0,
+      "tp": 0,
+      "fp": 1,
+      "steps": 5,
+      "actions": [
+        0,
+        1,
+        6,
+        6,
+        9
+      ]
+    },
+    {
+      "patient_id": "64440803f87b4843",
+      "frame_path": "images\\angiectasia\\64440803f87b4843_19370.jpg",
+      "gt_count": 1,
+      "pred_box": [
+        282.3819274902344,
+        212.19285583496094,
+        329.2799987792969,
+        259.0909423828125
+      ],
+      "best_iou": 0.0,
+      "tp": 0,
+      "fp": 1,
+      "steps": 6,
+      "actions": [
+        3,
+        1,
+        3,
+        3,
+        3,
+        9
+      ]
+    },
+    {
+      "patient_id": "48579eec79784294",
+      "frame_path": "images\\foreign_body\\48579eec79784294_1594.jpg",
+      "gt_count": 1,
+      "pred_box": [
+        190.1231689453125,
+        260.3122253417969,
+        259.0909423828125,
+        329.2799987792969
+      ],
+      "best_iou": 0.0,
+      "tp": 0,
+      "fp": 1,
+      "steps": 5,
+      "actions": [
+        3,
+        2,
+        3,
+        3,
+        9
+      ]
+    },
+    {
+      "patient_id": "8ebf0e483cac48d6",
+      "frame_path": "images\\erosion\\8ebf0e483cac48d6_13429.jpg",
+      "gt_count": 1,
+      "pred_box": [
+        282.45654296875,
+        5.929328918457031,
+        290.8565368652344,
+        14.329328536987305
+      ],
+      "best_iou": 0.0,
+      "tp": 0,
+      "fp": 1,
+      "steps": 11,
+      "actions": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        9
+      ]
+    },
+    {
+      "patient_id": "64440803f87b4843",
+      "frame_path": "images\\angiectasia\\64440803f87b4843_18527.jpg",
+      "gt_count": 1,
+      "pred_box": [
+        260.3122253417969,
+        227.8568115234375,
+        329.2799987792969,
+        296.8245849609375
+      ],
+      "best_iou": 0.0,
+      "tp": 0,
+      "fp": 1,
+      "steps": 5,
+      "actions": [
+        3,
+        3,
+        3,
+        1,
+        9
+      ]
+    },
+    {
+      "patient_id": "64440803f87b4843",
+      "frame_path": "images\\lymphangiectasia\\64440803f87b4843_17839.jpg",
+      "gt_count": 1,
+      "pred_box": [
+        275.1389465332031,
+        307.5943603515625,
+        296.8245849609375,
+        329.2799987792969
+      ],
+      "best_iou": 0.0,
+      "tp": 0,
+      "fp": 1,
+      "steps": 8,
+      "actions": [
+        3,
+        3,
+        3,
+        2,
+        3,
+        3,
+        3,
+        9
+      ]
+    },
+    {
+      "patient_id": "48579eec79784294",
+      "frame_path": "images\\erythema\\48579eec79784294_29038.jpg",
+      "gt_count": 1,
+      "pred_box": [
+        260.3122253417969,
+        260.3122253417969,
+        329.2799987792969,
+        329.2799987792969
+      ],
+      "best_iou": 0.0,
+      "tp": 0,
+      "fp": 1,
+      "steps": 5,
+      "actions": [
+        3,
+        3,
+        3,
+        3,
+        9
+      ]
+    },
+    {
+      "patient_id": "64440803f87b4843",
+      "frame_path": "images\\angiectasia\\64440803f87b4843_18559.jpg",
+      "gt_count": 1,
+      "pred_box": [
+        190.1231689453125,
+        142.39459228515625,
+        259.0909423828125,
+        211.36236572265625
+      ],
+      "best_iou": 0.4349372381988419,
+      "tp": 0,
+      "fp": 1,
+      "steps": 5,
+      "actions": [
+        3,
+        0,
+        1,
+        3,
+        9
+      ]
+    },
+    {
+      "patient_id": "48579eec79784294",
+      "frame_path": "images\\erythema\\48579eec79784294_29037.jpg",
+      "gt_count": 1,
+      "pred_box": [
+        260.3122253417969,
+        260.3122253417969,
+        329.2799987792969,
+        329.2799987792969
+      ],
+      "best_iou": 0.0,
+      "tp": 0,
+      "fp": 1,
+      "steps": 5,
+      "actions": [
+        3,
+        3,
+        3,
+        3,
+        9
+      ]
+    },
+    {
+      "patient_id": "64440803f87b4843",
+      "frame_path": "images\\lymphangiectasia\\64440803f87b4843_17865.jpg",
+      "gt_count": 1,
+      "pred_box": [
+        260.3122253417969,
+        227.8568115234375,
+        329.2799987792969,
+        296.8245849609375
+      ],
+      "best_iou": 0.5556721697343844,
+      "tp": 1,
+      "fp": 0,
+      "steps": 5,
+      "actions": [
+        3,
+        3,
+        3,
+        1,
+        9
+      ]
+    },
+    {
+      "patient_id": "48579eec79784294",
+      "frame_path": "images\\foreign_body\\48579eec79784294_1603.jpg",
+      "gt_count": 1,
+      "pred_box": [
+        0.0,
+        180.1282501220703,
+        149.15176391601562,
+        329.2799987792969
+      ],
+      "best_iou": 0.4601923820714843,
+      "tp": 0,
+      "fp": 1,
+      "steps": 5,
+      "actions": [
+        2,
+        2,
+        4,
+        4,
+        9
+      ]
+    },
+    {
+      "patient_id": "64440803f87b4843",
+      "frame_path": "images\\angiectasia\\64440803f87b4843_18896.jpg",
+      "gt_count": 1,
+      "pred_box": [
+        227.8568115234375,
+        6.719993591308594,
+        296.8245849609375,
+        75.68775939941406
+      ],
+      "best_iou": 0.0,
+      "tp": 0,
+      "fp": 1,
+      "steps": 5,
+      "actions": [
+        1,
+        1,
+        1,
+        0,
+        9
+      ]
+    },
+    {
+      "patient_id": "64440803f87b4843",
+      "frame_path": "images\\lymphangiectasia\\64440803f87b4843_13738.jpg",
+      "gt_count": 1,
+      "pred_box": [
+        109.93917846679688,
+        234.57681274414062,
+        211.36236572265625,
+        336.0
+      ],
+      "best_iou": 0.4486729568383609,
+      "tp": 0,
+      "fp": 1,
+      "steps": 16,
+      "actions": [
+        3,
+        2,
+        2,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7
+      ]
+    },
+    {
+      "patient_id": "64440803f87b4843",
+      "frame_path": "images\\angiectasia\\64440803f87b4843_18853.jpg",
+      "gt_count": 1,
+      "pred_box": [
+        109.93917846679688,
+        260.3122253417969,
+        178.90695190429688,
+        329.2799987792969
+      ],
+      "best_iou": 0.0,
+      "tp": 0,
+      "fp": 1,
+      "steps": 5,
+      "actions": [
+        3,
+        2,
+        2,
+        2,
+        9
+      ]
+    },
+    {
+      "patient_id": "8ebf0e483cac48d6",
+      "frame_path": "images\\erosion\\8ebf0e483cac48d6_29203.jpg",
+      "gt_count": 1,
+      "pred_box": [
+        227.8568115234375,
+        132.2522735595703,
+        329.2799987792969,
+        233.67547607421875
+      ],
+      "best_iou": 0.0,
+      "tp": 0,
+      "fp": 1,
+      "steps": 5,
+      "actions": [
+        3,
+        1,
+        1,
+        7,
+        9
+      ]
+    },
+    {
+      "patient_id": "48579eec79784294",
+      "frame_path": "images\\foreign_body\\48579eec79784294_1601.jpg",
+      "gt_count": 1,
+      "pred_box": [
+        248.2728271484375,
+        236.61460876464844,
+        256.6728210449219,
+        245.0146026611328
+      ],
+      "best_iou": 0.0,
+      "tp": 0,
+      "fp": 1,
+      "steps": 16,
+      "actions": [
+        3,
+        0,
+        3,
+        3,
+        3,
+        3,
+        3,
+        1,
+        1,
+        0,
+        3,
+        0,
+        3,
+        0,
+        3,
+        0
+      ]
+    },
+    {
+      "patient_id": "8ebf0e483cac48d6",
+      "frame_path": "images\\erosion\\8ebf0e483cac48d6_29199.jpg",
+      "gt_count": 1,
+      "pred_box": [
+        314.53375244140625,
+        38.87181854248047,
+        329.2799987792969,
+        53.61807632446289
+      ],
+      "best_iou": 0.0,
+      "tp": 0,
+      "fp": 1,
+      "steps": 9,
+      "actions": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        3,
+        3,
+        9
+      ]
+    },
+    {
+      "patient_id": "48579eec79784294",
+      "frame_path": "images\\foreign_body\\48579eec79784294_1596.jpg",
+      "gt_count": 1,
+      "pred_box": [
+        109.93917846679688,
+        116.65917205810547,
+        329.2799987792969,
+        336.0
+      ],
+      "best_iou": 0.20358543980981142,
+      "tp": 0,
+      "fp": 1,
+      "steps": 5,
+      "actions": [
+        3,
+        7,
+        7,
+        7,
+        9
+      ]
+    },
+    {
+      "patient_id": "64440803f87b4843",
+      "frame_path": "images\\angiectasia\\64440803f87b4843_18822.jpg",
+      "gt_count": 1,
+      "pred_box": [
+        249.926513671875,
+        6.719993591308594,
+        296.8245849609375,
+        53.61807632446289
+      ],
+      "best_iou": 0.0,
+      "tp": 0,
+      "fp": 1,
+      "steps": 6,
+      "actions": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        9
+      ]
+    },
+    {
+      "patient_id": "64440803f87b4843",
+      "frame_path": "images\\angiectasia\\64440803f87b4843_18518.jpg",
+      "gt_count": 1,
+      "pred_box": [
+        164.4642791748047,
+        109.93917846679688,
+        211.36236572265625,
+        156.83726501464844
+      ],
+      "best_iou": 0.0,
+      "tp": 0,
+      "fp": 1,
+      "steps": 6,
+      "actions": [
+        3,
+        0,
+        0,
+        1,
+        1,
+        9
+      ]
+    },
+    {
+      "patient_id": "8ebf0e483cac48d6",
+      "frame_path": "images\\erosion\\8ebf0e483cac48d6_29555.jpg",
+      "gt_count": 1,
+      "pred_box": [
+        319.2525634765625,
+        50.652915954589844,
+        329.2799987792969,
+        60.68037414550781
+      ],
+      "best_iou": 0.0,
+      "tp": 0,
+      "fp": 1,
+      "steps": 10,
+      "actions": [
+        1,
+        1,
+        1,
+        1,
+        3,
+        1,
+        3,
+        3,
+        3,
+        9
+      ]
+    },
+    {
+      "patient_id": "64440803f87b4843",
+      "frame_path": "images\\angiectasia\\64440803f87b4843_18649.jpg",
+      "gt_count": 1,
+      "pred_box": [
+        116.65917205810547,
+        109.93917846679688,
+        336.0,
+        329.2799987792969
+      ],
+      "best_iou": 0.02261465431447752,
+      "tp": 0,
+      "fp": 1,
+      "steps": 5,
+      "actions": [
+        3,
+        5,
+        5,
+        5,
+        9
+      ]
+    },
+    {
+      "patient_id": "48579eec79784294",
+      "frame_path": "images\\foreign_body\\48579eec79784294_1595.jpg",
+      "gt_count": 1,
+      "pred_box": [
+        61.68419647216797,
+        116.65917205810547,
+        281.0250244140625,
+        336.0
+      ],
+      "best_iou": 0.3640399915397656,
+      "tp": 0,
+      "fp": 1,
+      "steps": 16,
+      "actions": [
+        3,
+        4,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7
+      ]
+    },
+    {
+      "patient_id": "48579eec79784294",
+      "frame_path": "images\\foreign_body\\48579eec79784294_1606.jpg",
+      "gt_count": 1,
+      "pred_box": [
+        212.28009033203125,
+        212.28009033203125,
+        227.02633666992188,
+        227.02633666992188
+      ],
+      "best_iou": 0.0,
+      "tp": 0,
+      "fp": 1,
+      "steps": 9,
+      "actions": [
+        3,
+        3,
+        0,
+        0,
+        0,
+        3,
+        3,
+        3,
+        9
+      ]
+    },
+    {
+      "patient_id": "8ebf0e483cac48d6",
+      "frame_path": "images\\erosion\\8ebf0e483cac48d6_11702.jpg",
+      "gt_count": 1,
+      "pred_box": [
+        260.3122253417969,
+        227.8568115234375,
+        329.2799987792969,
+        296.8245849609375
+      ],
+      "best_iou": 0.0,
+      "tp": 0,
+      "fp": 1,
+      "steps": 5,
+      "actions": [
+        3,
+        3,
+        3,
+        1,
+        9
+      ]
+    },
+    {
+      "patient_id": "64440803f87b4843",
+      "frame_path": "images\\angiectasia\\64440803f87b4843_18880.jpg",
+      "gt_count": 1,
+      "pred_box": [
+        205.54371643066406,
+        54.44856262207031,
+        306.9669189453125,
+        155.8717498779297
+      ],
+      "best_iou": 0.1664397243199345,
+      "tp": 0,
+      "fp": 1,
+      "steps": 5,
+      "actions": [
+        1,
+        1,
+        3,
+        4,
+        9
+      ]
+    },
+    {
+      "patient_id": "8ebf0e483cac48d6",
+      "frame_path": "images\\blood_hematin\\8ebf0e483cac48d6_1216.jpg",
+      "gt_count": 1,
+      "pred_box": [
+        109.93917846679688,
+        109.93917846679688,
+        178.90695190429688,
+        178.90695190429688
+      ],
+      "best_iou": 0.0,
+      "tp": 0,
+      "fp": 1,
+      "steps": 5,
+      "actions": [
+        3,
+        0,
+        0,
+        0,
+        9
+      ]
+    },
+    {
+      "patient_id": "8ebf0e483cac48d6",
+      "frame_path": "images\\erosion\\8ebf0e483cac48d6_11697.jpg",
+      "gt_count": 1,
+      "pred_box": [
+        260.3122253417969,
+        260.3122253417969,
+        329.2799987792969,
+        329.2799987792969
+      ],
+      "best_iou": 0.0,
+      "tp": 0,
+      "fp": 1,
+      "steps": 5,
+      "actions": [
+        3,
+        3,
+        3,
+        3,
+        9
+      ]
+    },
+    {
+      "patient_id": "8ebf0e483cac48d6",
+      "frame_path": "images\\erosion\\8ebf0e483cac48d6_29550.jpg",
+      "gt_count": 1,
+      "pred_box": [
+        327.6000061035156,
+        53.20746612548828,
+        336.0,
+        61.60746765136719
+      ],
+      "best_iou": 0.0,
+      "tp": 0,
+      "fp": 1,
+      "steps": 16,
+      "actions": [
+        1,
+        1,
+        1,
+        1,
+        3,
+        1,
+        3,
+        3,
+        1,
+        1,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ]
+    }
+  ],
+  "note": "Test is used only after validation checkpoint selection; direct RL predicts at most one box per frame."
+}
